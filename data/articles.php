@@ -8,6 +8,162 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'iphone-imei-check-carrier-settings-update-unlock',
+        'title' => 'iPhone IMEI Check: Can a Carrier Settings Update Unlock It?',
+        'meta_title' => 'iPhone IMEI Check: Carrier Settings vs Unlocking',
+        'excerpt' => 'Separate carrier settings updates from SIM unlocking. Check the right About fields, identify your IMEI and choose the next step for a failed carrier switch.',
+        'date' => '2026-11-29',
+        'tag' => 'Carrier',
+        'body' => <<<'ARTICLE_20261129_1'
+An iPhone IMEI check can help identify the device or retrieve a selected status report, but it cannot install carrier settings or unlock the phone. A carrier settings update changes network configuration. To investigate a failed carrier switch, compare the Carrier version and Carrier Lock fields separately in Settings.
+
+**Key takeaways**
+
+- Open **Settings > General > About**: Carrier and Carrier Lock answer different questions.
+- Use the complete **15-digit IMEI** for an IMEI lookup; do not substitute an EID or Apple Serial Number.
+- A free basic model lookup identifies the device family; paid status reports have separate scopes.
+- Record the failed action and exact error before asking the carrier to investigate.
+
+## What does a carrier settings update actually change?
+
+Carrier settings configure how the iPhone works with a mobile network. They can improve connectivity and enable supported network features, but the version number is not an unlock certificate. Treat a successful update as one completed troubleshooting step, then test the specific service that previously failed.
+
+Apple describes the purpose and installation process in its [carrier settings update guide](https://support.apple.com/en-ng/109324). A new SIM or eSIM may require settings for the new carrier. The update does not turn an unsupported phone into compatible hardware.
+
+For example, an update notification followed by another failed activation does not establish that the update failed. The activation attempt and configuration installation are different events. Record each result rather than purchasing the same lookup repeatedly.
+
+## Which About fields and reports should you compare?
+
+Compare the field that matches your question: Carrier shows configuration information, Carrier Lock describes the network restriction, and IMEI identifies cellular equipment. A model lookup cannot read the configuration installed on your handset. Keep local observations beside any purchased report instead of treating either as a complete diagnosis.
+
+| Evidence | Useful question | Boundary |
+| --- | --- | --- |
+| Carrier name and version | Which carrier configuration is displayed? | Not proof of unlock approval |
+| Carrier Lock field | Does the phone show a carrier restriction? | Not proof that a plan is active |
+| Free basic TAC lookup | Which device family matches the identifier prefix? | No installed-settings inspection |
+| Paid SIM Lock report | What carrier-lock information is returned? | No settings installation or unlocking |
+| Paid GSMA Blacklist report | What blacklist status is returned? | Separate from network configuration |
+
+[IMEIHub's service catalog](https://imeihub.net/services.php) separates free basic identification from paid reports. Buy only the report addressing an unresolved status question. Find My / Activation Lock is another separate restriction; neither an IMEI lookup nor a configuration update removes it.
+
+## How should you investigate a failed carrier switch?
+
+Start with the iPhone and the attempted switch, not a guessed software version from another handset. Capture the current fields, check for an offered update, and distinguish a restriction from an activation or service problem. Give support the identifier it requests and the exact outcome of each step.
+
+**1. Record the starting point.** Open **Settings > General > About** and note the model, iOS version, Carrier version and Carrier Lock field. Apple's [About screen guide](https://support.apple.com/en-ie/guide/iphone/iph3dd5fc7e/ios) explains the displayed identifiers.
+
+**2. Check for the offered update.** Connect to Wi-Fi or cellular data, reopen About, and follow an update prompt if one appears. Ask your carrier to verify the installed version if uncertain; another user's screenshot is not a universal target.
+
+**3. Read the lock result separately.** Apple's [unlock instructions](https://support.apple.com/en-us/109316) explain that “No SIM restrictions” indicates an unlocked iPhone. If a restriction remains, the carrier must handle an unlock request; Apple cannot grant it.
+
+**4. Match the identifier.** Copy the IMEI from About, or display identifiers with `*#06#` where available. If IMEI2 appears, keep both labels and ask which number support requires. EID identifies the embedded SIM component; MEID and Apple Serial Number are not interchangeable with the requested IMEI.
+
+**5. Follow the symptom.** For a missing eSIM, use Apple's [eSIM activation troubleshooting](https://support.apple.com/en-md/102478). For SOS or No Service, ask the carrier about the account, coverage and barring using Apple's [service troubleshooting](https://support.apple.com/en-ae/120000). Avoid treating every failed switch as a lock.
+
+## Frequently Asked Questions
+
+These questions separate evidence of a configuration update from evidence of a usable cellular line. Keep the distinction when speaking to support: identify the phone, describe the attempted action, and quote the displayed result. That gives the carrier a concrete problem to investigate without assuming the cause.
+
+### Does a carrier settings update unlock my iPhone?
+
+No. Installing network configuration is not a carrier unlock approval. Check Carrier Lock separately and contact the carrier responsible for a restriction. An update may help a supported network feature work, but its installation alone does not establish permission to use a different carrier.
+
+### Why did the carrier version change but my SIM still fail?
+
+The changed version only records a configuration change. A SIM failure still needs its own diagnosis, including the displayed error, plan status and any carrier restriction. Tell support whether the failure occurs during activation, registration on the network, or use of a particular service.
+
+### Which IMEI should I give the carrier?
+
+Give the identifier the carrier requests for the line being investigated. If About displays IMEI and IMEI2, preserve their labels rather than guessing from the order alone. Copy the complete 15-digit value and keep the EID available if support specifically requests it for eSIM assistance.
+
+### Can a free IMEI checker confirm my carrier settings?
+
+A basic model lookup cannot inspect the carrier configuration installed on your iPhone. Read the Carrier version on the device and ask your carrier whether it is appropriate. Use a lookup for its stated identification purpose, not as evidence that an update was installed successfully.
+
+## What should you check next?
+
+Use the Carrier version to discuss configuration and the Carrier Lock field to discuss restrictions. Then investigate the actual activation or service error with the carrier. If device identification is still unclear, begin with the [IMEIHub basic lookup](https://imeihub.net/) and select a paid report only for a separate status question.
+ARTICLE_20261129_1
+    ],
+    [
+        'slug' => 'iphone-serial-number-check-apple-repair-guarantee',
+        'title' => 'iPhone Serial Number Check: Is Your Apple Repair Still Covered?',
+        'meta_title' => 'iPhone Serial Number Check: Apple Repair Coverage',
+        'excerpt' => 'Learn why a warranty result cannot settle a recent repair claim. Match your serial number, service paperwork and Apple repair guarantee before contacting Apple.',
+        'date' => '2026-11-29',
+        'tag' => 'Apple',
+        'body' => <<<'ARTICLE_20261129_2'
+An iPhone serial number check can identify the device and help you review coverage, but it cannot settle whether a recent repair qualifies for another service. Match the current serial number with your repair paperwork, describe the new fault, and ask Apple or the original service provider to review the repair record.
+
+**Key takeaways**
+
+- Find the Apple Serial Number in **Settings > General > About** and retain the service receipt or repair reference.
+- Apple's published service guarantee is 90 days or the remaining Apple warranty term, whichever is longer, subject to its repair terms.
+- A coverage end date alone does not decide a specific repair claim.
+- IMEIHub's paid warranty report uses a **15-digit IMEI**; free basic identification does not verify a repair guarantee.
+
+## Why can a warranty result be insufficient after a repair?
+
+A product coverage result and a recent service record answer different questions. The former describes available coverage information; the latter identifies the work performed and its associated terms. If a problem returns after repair, ask for a review of that service rather than drawing a conclusion from one expiry field.
+
+Apple's [iPhone repair page](https://support.apple.com/iphone/repair) states that its service and replacement parts are guaranteed for 90 days or the remaining Apple warranty term, whichever is longer. Applicable consumer rights and an active AppleCare plan can also matter. This is not a promise that every later fault receives a free repair.
+
+For example, a coverage screen showing an expired product warranty is a reason to collect the recent repair record, not a final rejection of a repair-related concern. Conversely, a recent repair date does not explain whether a new symptom relates to that work. Present the timeline for review.
+
+## Which records should you compare before contacting support?
+
+Compare device identity, coverage information and service evidence as separate records. The current serial number helps support locate the right product; paperwork identifies the service you are querying. A commercial report can supplement identification or coverage research, but it does not replace the provider's assessment of the reported fault.
+
+| Record or check | What to use it for | What it does not establish |
+| --- | --- | --- |
+| Current Apple Serial Number | Identify the product in your possession | Cause of the new fault |
+| Apple coverage information | Review available warranty or plan details | Automatic approval of a repair claim |
+| Service receipt or repair reference | Identify the work and provider | That every later issue is related |
+| Free basic IMEI/TAC lookup | Identify the device family | Service dates or repair eligibility |
+| Paid warranty report | Review returned coverage fields | A guaranteed repair decision |
+
+The [IMEIHub Apple Warranty & Activation page](https://imeihub.net/service.php?slug=apple-warranty) explicitly treats report fields as dependent on the upstream response. Do not interpret an omitted field as a confirmed denial. Paid GSMA Blacklist, SIM Lock and Find My / Activation Lock reports address different questions and cannot approve service or remove locks.
+
+## How do you prepare a useful repair follow-up?
+
+Prepare a short evidence packet showing which device was serviced, who serviced it, what happened afterwards and what assistance you want. Keep original documents intact and distinguish observations from suspected causes. This makes it easier for the provider to connect your current complaint to the correct service record.
+
+**1. Copy the current serial number.** Open **Settings > General > About**. If the phone will not start, follow Apple's [identifier guide](https://support.apple.com/en-us/108037) for other locations. SIM-tray or back-case markings depend on the iPhone model and may show IMEI rather than serial number.
+
+**2. Match the paperwork.** Locate the service confirmation, receipt and repair reference. If a replacement device was supplied, retain documents connecting the original device and replacement. Ask the provider to reconcile any mismatch rather than changing a number to make the records agree.
+
+**3. Review coverage through Apple.** Open **Settings > General > AppleCare & Warranty**, or use Apple's online coverage route. Apple's [coverage instructions](https://support.apple.com/en-us/102607) also explain how to obtain available proof of coverage through My Support.
+
+**4. Describe the return of the problem.** Record when the symptom first returned, whether it is intermittent, and any visible error. Include a concise example such as the action that triggers it. State any new damage or intervening service accurately so the provider can assess the actual situation.
+
+**5. Use the correct identifier for each form.** A serial-number field needs the Apple Serial Number. An IMEI field needs the complete 15-digit IMEI; IMEI2, EID and MEID are distinct labels, not alternative serial-number formats. Do not buy repeated reports merely because a service claim remains unresolved.
+
+## Frequently Asked Questions
+
+A useful repair follow-up depends on matching the current phone to a documented service and explaining the present symptom. These answers focus on what to collect and what a lookup can establish. The provider still needs to review the relevant records and decide how the service terms apply.
+
+### Does an expired warranty mean my recent Apple repair has no cover?
+
+Not necessarily. Product warranty expiry alone does not resolve a question about recent service. Keep the service confirmation and ask Apple to review that repair and the present fault. Avoid assuming either rejection or a free repeat repair from the expiry date by itself.
+
+### Can a serial number lookup show my repair guarantee?
+
+Do not treat a serial lookup as a complete repair-guarantee record. Use it to identify the correct product and review whatever coverage information the selected service returns. For a specific repair, obtain the provider's service documentation and ask about that work using its repair reference.
+
+### What should I collect before reporting a failed repair?
+
+Collect the current serial number, repair reference, service receipt and a short symptom timeline. Note whether the phone was replaced and whether the problem matches the original complaint. Keep any relevant error messages, but avoid asserting a technical cause you have not established.
+
+### Does every repair shop provide the Apple service guarantee?
+
+No. Do not apply Apple's published service guarantee to every business that repairs an iPhone. Identify the provider and read the terms attached to your actual service. An independent shop's receipt and guarantee need to be reviewed on their own rather than inferred from an Apple coverage result.
+
+## What is the best next step for a recent repair problem?
+
+Take the current serial number and service record to the provider that handled the repair, together with a clear account of the symptom. If you also need a separate coverage report, review [IMEIHub's paid warranty check](https://imeihub.net/service.php?slug=apple-warranty); its returned fields supplement your evidence rather than decide the repair claim.
+ARTICLE_20261129_2
+    ],
+    [
         'slug' => 't-mobile-imei-check-missing-verification-texts',
         'title' => 'T-Mobile IMEI Check: Why Are Verification Texts Missing?',
         'meta_title' => 'T-Mobile IMEI Check: Missing Verification Texts',
