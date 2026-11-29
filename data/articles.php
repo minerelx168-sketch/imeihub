@@ -17542,5 +17542,38 @@ Registering on ceir.gov.mm takes less than ten minutes. The alternative — a pe
 MD,
     ],
 
+    [
+        'slug' => "gsma-tac-core-imei-check-lookup-verification-2026",
+        'title' => "GSMA TAC Verification: What an IMEI Lookup Actually Resolves",
+        'meta_title' => "GSMA TAC & IMEI Verification \u2014 Free Lookup vs Paid Reports",
+        'excerpt' => "How the 8-digit TAC identifies a device model, what the Luhn checksum validates, and which status fields a free lookup cannot return.",
+        'date' => "2026-11-29",
+        'tag' => "IMEI",
+        'body' => <<<'ARTICLE_20261129_ION_2026'
+A 15-digit IMEI resolves into three fields: the 8-digit Type Allocation Code (TAC) that names the make and model, a 6-digit serial, and a Luhn check digit. A free TAC lookup returns the brand and model in under five seconds; paid reports add carrier-lock, blacklist, and warranty status for the specific device.
+
+## What the TAC actually encodes
+
+The GSMA assigns each TAC to one manufacturer and model. The first eight digits of an IMEI are therefore enough to identify a device family, which is why a TAC lookup is the fastest fraud screen when buying used: a mismatch between the TAC-derived model and the seller's description is an immediate red flag.
+
+## How the Luhn checksum validates the number
+
+The final digit is a mod-10 checksum over the previous 14. Passing Luhn only means the number is well-formed; it says nothing about whether the device is blacklisted, financed, or carrier-locked. Those are independent live lookups.
+
+| Check | Source | Returns | Free |
+| --- | --- | --- | --- |
+| Luhn validity | Algorithm | Well-formed 15-digit number | Yes |
+| TAC model match | GSMA TAC registry | Brand and model | Yes |
+| Carrier lock | Carrier database | Locked vs unlocked | No |
+| GSMA blacklist | Device registry | Lost / stolen flag | No |
+| Warranty | Manufacturer | Coverage window | No |
+
+## What a free lookup can and cannot do
+
+A free TAC lookup identifies the device family but does not inspect installed configuration, report a lost/stolen flag, or confirm unlock status. Use the free check to confirm the model, then select a paid report only for the specific status question that remains.
+
+For a free TAC brand-and-model lookup, use [imeihub's IMEI check](https://imeihub.net/). For a live carrier-lock read on an Apple device, [iunlockmobile's carrier-lock check](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status) returns the network restriction status.
+ARTICLE_20261129_ION_2026
+    ],
 ];
 
