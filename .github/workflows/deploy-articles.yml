@@ -27,7 +27,7 @@ jobs:
           host: 34.21.151.235
           username: gha-article-deploy
           key: ${{ secrets.IMEIHUB_DEPLOY_KEY }}
-          fingerprint: SHA256:J2Nbo9UnxgTAsLRV3LigmLX8XJSJCyw/au3kXa7uPR0
+          fingerprint: SHA256:cW2OgKsVMq4g39d8+25lGmWZY8FmbU48GH7cyWMFcbU   # imeihub-prod ECDSA host key (the Go SSH client negotiates ECDSA first)
           script: run
           command_timeout: 6m
       - name: Verify live listing responds
