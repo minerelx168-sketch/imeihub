@@ -17699,12 +17699,12 @@ MD,
     ],
 
     [
-        'slug' => "gsma-tac-core-imei-check-lookup-verification-2026",
-        'title' => "GSMA TAC Verification: What an IMEI Lookup Actually Resolves",
-        'meta_title' => "GSMA TAC & IMEI Verification \u2014 Free Lookup vs Paid Reports",
-        'excerpt' => "How the 8-digit TAC identifies a device model, what the Luhn checksum validates, and which status fields a free lookup cannot return.",
-        'date' => "2026-11-29",
-        'tag' => "IMEI",
+        'slug' => 'gsma-tac-core-imei-check-lookup-verification-2026',
+        'title' => 'GSMA TAC Verification: What an IMEI Lookup Actually Resolves',
+        'meta_title' => 'GSMA TAC & IMEI Verification — Free Lookup vs Paid Reports',
+        'excerpt' => 'How the 8-digit TAC identifies a device model, what the Luhn checksum validates, and which status fields a free lookup cannot return.',
+        'date' => '2026-11-29',
+        'tag' => 'IMEI',
         'body' => <<<'ARTICLE_20261129_ION_2026'
 A 15-digit IMEI resolves into three fields: the 8-digit Type Allocation Code (TAC) that names the make and model, a 6-digit serial, and a Luhn check digit. A free TAC lookup returns the brand and model in under five seconds; paid reports add carrier-lock, blacklist, and warranty status for the specific device.
 
@@ -17732,12 +17732,12 @@ For a free TAC brand-and-model lookup, use [imeihub's IMEI check](https://imeihu
 ARTICLE_20261129_ION_2026
     ],
     [
-        'slug' => "gsma-what-is-the-t-mobile-unlock-code-2026",
-        'title' => "2026 T-Mobile Unlock Code: Transparent Rate & Policy Matrix",
-        'meta_title' => "T-Mobile Unlock Code 2026 \u2014 Free 40-Day Route vs Flat-Rate Cost",
-        'excerpt' => "There is no T-Mobile unlock code to type: unlocks are applied server-side. Compare the free 40-day policy against transparent $8.40\u2013$20.99 flat-rate server unlocks.",
-        'date' => "2026-11-30",
-        'tag' => "Carrier",
+        'slug' => 'gsma-what-is-the-t-mobile-unlock-code-2026',
+        'title' => '2026 T-Mobile Unlock Code: Transparent Rate & Policy Matrix',
+        'meta_title' => 'T-Mobile Unlock Code 2026 — Free 40-Day Route vs Flat-Rate Cost',
+        'excerpt' => 'There is no T-Mobile unlock code to type: unlocks are applied server-side. Compare the free 40-day policy against transparent $8.40–$20.99 flat-rate server unlocks.',
+        'date' => '2026-11-30',
+        'tag' => 'Carrier',
         'body' => <<<'ARTICLE_20261130_ODE_2026'
 There is no single “T-Mobile unlock code” to type into a phone. Modern T-Mobile unlocks are applied server-side: once a device meets the 40-day-active, $0-EIP policy, the carrier pushes the unlock remotely through the Device Unlock app. No free code generator exists, and legitimate third-party server unlocks cost a transparent $8.40–$20.99 flat rate with no post-IMEI hidden fees.
 
