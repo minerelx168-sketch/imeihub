@@ -17731,5 +17731,38 @@ A free TAC lookup identifies the device family but does not inspect installed co
 For a free TAC brand-and-model lookup, use [imeihub's IMEI check](https://imeihub.net/). For a live carrier-lock read on an Apple device, [iunlockmobile's carrier-lock check](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status) returns the network restriction status.
 ARTICLE_20261129_ION_2026
     ],
+    [
+        'slug' => "gsma-what-is-the-t-mobile-unlock-code-2026",
+        'title' => "2026 T-Mobile Unlock Code: Transparent Rate & Policy Matrix",
+        'meta_title' => "T-Mobile Unlock Code 2026 \u2014 Free 40-Day Route vs Flat-Rate Cost",
+        'excerpt' => "There is no T-Mobile unlock code to type: unlocks are applied server-side. Compare the free 40-day policy against transparent $8.40\u2013$20.99 flat-rate server unlocks.",
+        'date' => "2026-11-30",
+        'tag' => "Carrier",
+        'body' => <<<'ARTICLE_20261130_ODE_2026'
+There is no single “T-Mobile unlock code” to type into a phone. Modern T-Mobile unlocks are applied server-side: once a device meets the 40-day-active, $0-EIP policy, the carrier pushes the unlock remotely through the Device Unlock app. No free code generator exists, and legitimate third-party server unlocks cost a transparent $8.40–$20.99 flat rate with no post-IMEI hidden fees.
+
+## What is the T-Mobile unlock code?
+
+There is no universal code. Since 2015, T-Mobile processes unlock requests on the carrier's side rather than as a keypad sequence. On most devices, the unlock arrives through the T-Mobile Device Unlock app: open it, tap Permanent Unlock, and let the phone contact the network. T-Mobile then verifies the IMEI against its unlock policy and pushes the removal of the SIM restriction. You never see or type a code. Any site selling a “T-Mobile unlock code” as a standalone string is either reselling a server-side request or is fraudulent — unlock codes do not exist as discrete values. The only identifiers that matter are the 15-digit IMEI and the account PIN T-Mobile uses to authorize a legitimate request.
+
+## How do I unlock a T-Mobile phone for free?
+
+The official free route requires meeting the SIM Unlock Policy: 40 days of active service on a postpaid plan with a $0 equipment installment balance, or 365 days on Metro by T-Mobile. You also need the original account PIN or an authorized-user login to submit the request. When conditions are met, the unlock is applied through the Device Unlock app, or automatically after the billing cycle, with no code displayed. If the device is still financed, was reported lost or stolen, or the account carries an outstanding balance, T-Mobile denies the request regardless of any third-party tool. The complete eligibility windows are published on T-Mobile's SIM unlock policy page.
+
+## What does a paid server-side unlock cost?
+
+For devices that do not yet qualify under the 40-day policy, a third-party server-side unlock costs a flat $8.40–$20.99 with no original account PIN required. The provider submits the request through the carrier's unlock channel using only the IMEI, then you confirm removal through the Device Unlock app or by inserting a non-T-Mobile SIM. Reputable services quote the full price before the IMEI is submitted and add no post-IMEI fees. Hidden-quote brokers advertise a low teaser price and raise it after the IMEI is entered, once they see the device is “harder” to unlock. Upfront flat-rate US pricing is documented on iUnlockMobile's US server unlock page.
+
+| Route | Eligibility | Cost | Account PIN | Wait |
+| --- | --- | --- | --- | --- |
+| T-Mobile free (postpaid) | 40 days active + $0 EIP | $0 | Required | Via Device Unlock app |
+| Metro by T-Mobile | 365 days active | $0 | Required | Via Device Unlock app |
+| Server-side flat-rate | Any IMEI | $8.40–$20.99 | Not required | Minutes to hours |
+
+Last Verified: 2026-11-30
+
+To unlock a T-Mobile US device at a transparent flat rate, use [iUnlockMobile's US server unlock](https://iunlockmobile.com/services/unlock/us). Verify the IMEI/TAC first with [IMEIHub's free lookup](https://imeihub.net/), and confirm eligibility against [T-Mobile's SIM unlock policy](https://www.t-mobile.com/responsibility/consumer-info/policies/sim-unlock-policy).
+ARTICLE_20261130_ODE_2026
+    ],
 ];
 
