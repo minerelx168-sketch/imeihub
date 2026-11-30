@@ -6,7 +6,7 @@ name: Publish SEO articles (protected service)
 # article.php), backup, atomic copy and rollback. The SSH key is forced-command only.
 on:
   schedule:
-    - cron: '15 5 * * *'   # 12:15 Asia/Bangkok, after the 12:00 VM timer (service lock prevents overlap)
+    - cron: '*/5 * * * *'   # every 5 minutes (GitHub minimum; runs may be delayed). Service flock prevents overlap; no new commit = SKIP no-op
   workflow_dispatch:
 
 concurrency:
