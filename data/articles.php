@@ -8,6 +8,162 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'iphone-imei-check-wired-external-display',
+        'title' => 'iPhone IMEI Check: Will a Cable Connect It to a Monitor?',
+        'meta_title' => 'iPhone IMEI Check: Wired Monitor Compatibility',
+        'excerpt' => 'Identify your iPhone, verify wired display support and test the cable, adapter and monitor. A model lookup does not test video output.',
+        'date' => '2026-11-30',
+        'tag' => 'iPhone',
+        'body' => <<<'ARTICLE_20261130_1'
+An iPhone IMEI check can help identify the model, but wired monitor compatibility depends on that model's display support and the complete cable connection. Check Apple's model requirements, match the adapter to the phone and monitor, then test an ordinary photo before assuming a blank screen means the phone is faulty.
+
+**Key takeaways**
+
+- Start at **Settings > General > About** to identify the exact model.
+- An IMEI lookup requires the complete **15-digit IMEI**, not an EID or Apple Serial Number.
+- Charging, USB data transfer and video output are different capabilities.
+- Free basic model lookup does not test the port; paid lock or blacklist reports do not certify a display connection.
+
+## Does a matching USB-C connector guarantee video output?
+
+A matching connector does not establish that the phone, cable and display support the same video path. Verify the exact iPhone model before buying accessories. A connection that supplies power can still lack a working video link, so charging alone is insufficient evidence that the display setup is compatible.
+
+Apple's [USB-C connection guide](https://support.apple.com/en-in/105099) lists supported models and exceptions. For a concrete example, it lists the iPhone 16 family with an exception for iPhone 16e for wired external displays. Check the current list for the model in your hand rather than generalizing from its connector.
+
+This is a display question, not a file-copy speed test. A faster advertised data cable is not evidence that the entire proposed setup will work. The display's input, cable specifications and any adapter still need to match the intended connection.
+
+## What should you compare before choosing an adapter?
+
+Compare the phone's documented display support with the monitor input and the cable or adapter specifications. Keep device identification separate from the physical connection test. A lookup is useful when the model is unclear, but it cannot inspect your accessories or tell whether a particular monitor input is functioning.
+
+| Check | What it establishes | Remaining question |
+| --- | --- | --- |
+| About screen or basic model lookup | Device identity or family | Does that model support the intended output? |
+| Apple display documentation | Supported connection path | Are the accessories suitable? |
+| Monitor input specification | Available video inputs | Is the correct input selected? |
+| Photo displayed on the monitor | This basic connection works | Does the intended app work too? |
+| Paid SIM Lock or GSMA Blacklist report | Returned device status | Does not test video output |
+
+Apple's [wired-display instructions](https://support.apple.com/guide/iphone/connect-to-a-display-with-a-cable-iph93af723b9/ios) distinguish adapters for different connectors. Avoid selecting an adapter solely because its plug fits. For a USB-C monitor, confirm that the chosen port accepts video input rather than assuming every USB-C socket does. A device lookup does not remove a carrier lock or Find My / Activation Lock.
+
+## How do you test the connection without guessing?
+
+Test one simple connection with one known input, then change only one component at a time if the screen remains blank. First establish the exact model and supported connection. Afterwards, use a local photo to separate basic display output from problems involving a streaming app, account or internet connection.
+
+**1. Identify the phone.** Open **Settings > General > About** and record the model. For a lookup, copy the IMEI from About or use `*#06#` where supported. Apple's [identifier guide](https://support.apple.com/en-gb/108037) explains alternatives when Settings is unavailable.
+
+**2. Keep identifiers distinct.** IMEI2 is another cellular equipment identifier where present; EID and MEID are not interchangeable with the requested IMEI. A SIM-tray or back-case marking is model-dependent, so do not assume every iPhone carries an engraved number.
+
+**3. Match the video path.** Check the model against Apple's display documentation. Choose a cable or adapter specified for that output and the monitor's actual input. Connect any accessory power supply required by its instructions.
+
+**4. Select and test the input.** Select the connected input on the monitor and open a locally saved photo on the iPhone. Record whether the monitor displays it, remains blank or shows an input warning. Charging is a separate observation.
+
+**5. Test the intended app.** Once the photo appears, open the app you plan to use. If only that app fails, investigate its display support separately. If nothing appears, try a suitable known-working cable or another supported display before concluding that the phone needs repair.
+
+## Frequently Asked Questions
+
+These answers distinguish model support from a demonstrated connection. The useful evidence is the exact phone model, the cable and adapter specifications, the selected display input and a simple test result. Neither an IMEI report nor a charging icon replaces that evidence when investigating a blank external screen.
+
+### Does every USB-C iPhone support a wired monitor?
+
+No. Check Apple's model-specific list rather than using the connector as proof. Apple lists exceptions among USB-C iPhones, including iPhone 16e. Establish the exact model first, then confirm the supported connection before purchasing a monitor adapter or treating a blank screen as a defect.
+
+### Why does my iPhone charge from the monitor without showing video?
+
+Charging confirms a power connection, not a complete video path. Check the phone's display support, the monitor's selected input and the cable or adapter specification. A useful first test is a local photo with a documented compatible connection, followed by changing one component at a time.
+
+### Can an IMEI check tell me which HDMI adapter to buy?
+
+A model result can give you a starting point for Apple's compatibility guidance. It does not inspect an adapter or guarantee an accessory purchase. Match the exact phone model, required output and monitor input, then review the adapter manufacturer's specifications before choosing one.
+
+### Does a mirrored screen mean every video app will work?
+
+No. A successful basic display test does not guarantee every app's behavior. Apple notes that some apps provide a second-screen experience instead of ordinary mirroring. Test the intended app separately and consult its support information if the photo test works but its content does not.
+
+## What should you verify before buying accessories?
+
+Confirm the model, supported output and monitor input before choosing a cable or adapter. Then verify the actual connection with a simple test. If you still need device identification, use the [IMEIHub basic lookup](https://imeihub.net/); separate paid reports concern device records and do not test or repair the display path.
+ARTICLE_20261130_1
+    ],
+    [
+        'slug' => 'samsung-tablet-imei-check-smart-switch-missing-data',
+        'title' => 'Samsung Tablet IMEI Check: Why Is Smart Switch Data Missing?',
+        'meta_title' => 'Samsung Tablet IMEI Check: Missing Smart Switch Data',
+        'excerpt' => 'Separate missing Smart Switch content from account sync and app data limits. Identify your Galaxy tablet and verify important files before erasing the source.',
+        'date' => '2026-11-30',
+        'tag' => 'Samsung',
+        'body' => <<<'ARTICLE_20261130_2'
+A Samsung tablet IMEI check identifies cellular hardware; it cannot explain which files Smart Switch transferred. Missing content may belong to a synced account, an unsupported category or private app storage. Identify both devices, review the transfer method and check the missing items individually before erasing the source device.
+
+**Key takeaways**
+
+- Find the model and serial number in **Settings > About tablet**; a Wi-Fi-only tablet has no cellular IMEI.
+- Use a **15-digit IMEI** only when the device has one and the lookup requests it.
+- Separate copied local files, account-synced content and data kept inside apps.
+- A free model lookup or paid Samsung report does not inspect your personal files or certify a completed migration.
+
+## Why can content be missing after Smart Switch finishes?
+
+A completed transfer does not mean every item on the old device was eligible for copying. The source platform, connection method and content category affect what can move. Start with one missing item and determine where it was stored instead of treating all missing data as a single failure.
+
+Samsung's [transferable-content reference](https://www.samsung.com/us/support/answer/ANS10001412/) distinguishes Android transfers from iOS transfers through iCloud or a USB adapter. It also explains that synced-account content and private app storage have different limitations. A transferred app icon is therefore not proof that its previous contents are available.
+
+For a useful investigation, make a short list: one missing photo, one contact and one app record, for example. These may need different recovery paths. Keep the source device available while you determine which category each item belongs to.
+
+## Which evidence answers the missing-data question?
+
+Use the device model to identify the hardware and the transfer summary to investigate the migration. Then check the account or app that originally held the missing item. Device-status reports answer other questions; a clean result cannot confirm that your contacts, documents or app records reached the new tablet.
+
+| Evidence | Useful purpose | Important boundary |
+| --- | --- | --- |
+| Model and serial number | Identify either tablet | Not a list of transferred files |
+| Cellular 15-digit IMEI | Identify cellular equipment for a lookup | Not required to inspect local files |
+| Smart Switch summary | Review selected transfer categories and results | Not proof every app record moved |
+| Account sign-in and sync | Restore supported account-held content | Separate from copying local data |
+| Paid Samsung Info + Knox Guard report | Review available device-status fields | Does not audit migration completeness |
+
+The [IMEIHub service catalog](https://imeihub.net/services.php) separates free basic identification from paid reports. Neither type reads your photos or resolves an app sign-in. An iCloud status report is also not an iCloud backup inventory and does not remove Find My / Activation Lock from a source iPhone.
+
+## How should you investigate missing content safely?
+
+Keep the old device intact while you compare a small set of important items on both devices. Confirm the model and transfer method, review selected categories, and sign into the appropriate accounts. Verify the actual contents rather than using storage totals or the presence of app icons as proof.
+
+**1. Identify both devices.** On the Galaxy tablet, open **Settings > About tablet**. Samsung's [model and serial guide](https://www.samsung.com/uk/support/how-to-find-the-model-and-serial-number/) documents this path. Use the model and serial number for a Wi-Fi-only tablet rather than trying to invent an IMEI.
+
+**2. Record the chosen route.** Note whether the source is Android or iPhone and whether you used a cable, wireless transfer or an available cloud route. Samsung's [tablet setup guide](https://www.samsung.com/us/support/answer/ANS10002015/) explains these options. Review the categories offered for your actual device combination.
+
+**3. Locate the source item.** Determine whether the missing contact or calendar entry belongs to an account. Add that account to the new tablet and check its sync settings where appropriate. Do not repeatedly copy local files to solve an account-sync problem.
+
+**4. Check apps separately.** Open essential apps and verify their contents and sign-in state. Where data is absent, consult that app's own backup or migration instructions. Do not assume an Android app can import an iPhone app's private data merely because their names match.
+
+**5. Verify before erasing.** Open several important documents and photos on the new tablet, inspect key contacts and confirm access to essential accounts. Keep an independent backup where possible. If the transfer itself failed, follow Samsung's [Smart Switch troubleshooting](https://www.samsung.com/us/support/troubleshoot/TSG10001511/) before retrying.
+
+## Frequently Asked Questions
+
+Missing content is best investigated by storage location and transfer method, not by the tablet's cellular status. These answers separate hardware identity from personal data. Keep the original device and any existing backups available until you have checked the records that matter to you on the receiving tablet.
+
+### Does a Wi-Fi tablet need an IMEI for Smart Switch?
+
+No. A Wi-Fi-only Galaxy tablet can be identified by its model and serial number and does not acquire a cellular IMEI for a transfer. Follow the supported Smart Switch setup for the actual devices. Missing an IMEI is not evidence that personal data cannot be moved.
+
+### Why are my Google contacts missing after the transfer?
+
+Contacts held in a Google account need to be distinguished from locally stored contacts. Samsung explains that synced-account data is not copied by Smart Switch in the same way as local content. Check that the correct account is added and its contacts are syncing on the tablet.
+
+### Does transferring an app also transfer everything inside it?
+
+No. App installation and app data are separate checks. Samsung lists private app storage among backup exclusions, and transfer support depends on the devices involved. Open the app on the new tablet and follow its own sign-in, backup or migration process if records are missing.
+
+### Should I erase my old device when Smart Switch finishes?
+
+Wait until you have verified important content and account access on the new tablet. The completion screen is useful, but it is not an inventory of everything you value. Check representative files and essential app records, and retain a usable backup before erasing the source.
+
+## What should you check before buying a device report?
+
+First identify whether the unresolved question concerns hardware identity or missing personal content. Investigate migration through Smart Switch, account settings and the relevant apps. For a cellular tablet whose model is unclear, start with the [IMEIHub basic lookup](https://imeihub.net/); choose paid reports only for a separate device-status question.
+ARTICLE_20261130_2
+    ],
+    [
         'slug' => 'iphone-imei-check-carrier-settings-update-unlock',
         'title' => 'iPhone IMEI Check: Can a Carrier Settings Update Unlock It?',
         'meta_title' => 'iPhone IMEI Check: Carrier Settings vs Unlocking',
