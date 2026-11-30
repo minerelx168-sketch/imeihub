@@ -1,0 +1,37 @@
+name: Publish SEO articles (protected service)
+
+# Lives on main (scheduled workflows only run from the default branch).
+# It never pulls code or builds containers. It only asks the VM to start
+# imeihub-article-deploy.service, which keeps lock, allowlist (data/articles.php,
+# article.php), backup, atomic copy and rollback. The SSH key is forced-command only.
+on:
+  schedule:
+    - cron: '15 5 * * *'   # 12:15 Asia/Bangkok, after the 12:00 VM timer (service lock prevents overlap)
+  workflow_dispatch:
+
+concurrency:
+  group: imeihub-article-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Start protected article deploy service on imeihub-prod
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: 34.21.151.235
+          username: gha-article-deploy
+          key: ${{ secrets.IMEIHUB_DEPLOY_KEY }}
+          fingerprint: SHA256:J2Nbo9UnxgTAsLRV3LigmLX8XJSJCyw/au3kXa7uPR0
+          script: run
+          command_timeout: 6m
+      - name: Verify live listing responds
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' https://imeihub.net/articles.php)
+          echo "articles.php HTTP $code"
+          [ "$code" = "200" ]
