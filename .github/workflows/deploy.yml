@@ -1,0 +1,28 @@
+name: Deploy to Production (Droplet)
+
+on:
+  push:
+    branches: [production]
+
+jobs:
+  deploy:
+    name: SSH deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy via SSH (git pull + rebuild)
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.IMEIHUB_HOST }}
+          username: ${{ secrets.IMEIHUB_SSH_USER }}
+          key: ${{ secrets.IMEIHUB_SSH_KEY }}
+          port: ${{ secrets.IMEIHUB_SSH_PORT || 22 }}
+          script_stop: true
+          script: |
+            set -e
+            cd /opt/imeihub
+            echo "→ git pull origin production"
+            git pull origin production
+            echo "→ rebuild + restart containers"
+            docker compose -f docker-compose.prod.yml up -d --build
+            echo "→ verify"
+            docker compose -f docker-compose.prod.yml ps --format 'table {{.Name}}\t{{.Status}}'
