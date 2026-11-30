@@ -8,185 +8,177 @@ declare(strict_types=1);
 
 return [
     [
-        'slug'    => 'ncc-imei-check-nigeria-verify-phone-315',
-        'title'   => 'NCC IMEI Check Nigeria: Verify Your Phone With *315#',
-        'meta_title' => 'NCC IMEI Check Nigeria: Verify Your Phone With *315# (2026)',
-        'excerpt' => 'Dial *315# or use the NCC Device Checker to verify any phone IMEI in Nigeria, and avoid the 30-day disconnection notice before you buy.',
+        'slug'    => 'cek-imei-kemenperin-check-imei-indonesia-guide',
+        'title'   => 'Cek IMEI Kemenperin: Check Any Phone IMEI in Indonesia',
+        'meta_title' => 'Cek IMEI Kemenperin: Check Any Phone IMEI in Indonesia (2026)',
+        'excerpt' => 'How to check an IMEI on imei.kemenperin.go.id, what "IMEI tidak terdaftar" really means, and how to avoid a blocked ex-inter phone.',
         'date'    => '2026-11-30',
-        'tag'     => 'Regulation',
-        'body'    => <<<'ARTICLE_NOV30_NCC_IMEI_CHECK_NIGERIA'
-To run an **NCC IMEI check** in Nigeria, dial `*#06#` to display your phone's 15-digit IMEI, then dial `*315#` on any Nigerian line or open the NCC Device Checker at `ncc.gov.ng/devicechecker` and enter that number. The result tells you whether the phone model is **Type Approved** by the Nigerian Communications Commission (NCC) and whether that specific device is **verified** for use on Nigerian mobile networks. A phone that fails this check can receive an SMS warning and be disconnected after 30 cumulative days on a Nigerian SIM.
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_NOV30_CEK_IMEI_KEMENPERIN'
+To **check an IMEI in Indonesia**, dial `*#06#` to display the phone's 15-digit IMEI, open `imei.kemenperin.go.id`, type the number into the search box and submit. The Ministry of Industry (Kemenperin) site answers with one of two lines: **IMEI terdaftar di database Kemenperin** (registered) or **IMEI tidak terdaftar di database Kemenperin** (not registered). Registered means the phone was imported or built for the Indonesian market by an official distributor. Not registered does not always mean the phone is illegal, and that gap is where most buyers get confused.
 
-This guide explains how the check works, what each result means, what to do if your phone shows as not verified, and which extra checks the NCC tool does not cover. It reflects publicly reported NCC guidance as of **30 November 2026**. The rollout is still moving, so confirm anything time-sensitive with the NCC on the toll-free line **315** before you act on it.
+This guide walks through the check in English, explains each result, shows the second database most people forget, and covers what to do if a phone has lost signal. It reflects publicly available guidance as of **30 November 2026**. Rules and portal addresses change, so confirm time-sensitive details with Bea Cukai on **1500225** or the Komdigi call centre on **159**.
 
-## Why Nigerians Are Suddenly Checking IMEIs
+## Why Indonesia Checks Every IMEI
 
-Nigeria has required **Type Approval** for telecom equipment for years, but until 2026 nothing stopped an unapproved handset from connecting to a network. That changed with the NCC's **Device Management System (DMS)**, a central registry that matches each phone's IMEI against the list of approved models and registered imports.
+Since **2020**, Indonesian mobile networks have only served phones whose IMEI appears in the national **Centralized Equipment Identity Register (CEIR)**. The system was introduced to shut out black-market handsets that avoided import duty and VAT. Any phone, tablet or cellular laptop that takes a SIM is covered. Wi-Fi-only devices are not.
 
-The key dates, as reported by Nigerian media and the NCC's own notices:
+An IMEI can reach the CEIR through three different doors, each run by a different body:
 
-| Date | What happened |
-|---|---|
-| October 2025 | NCC announces the Device Management System to keep fake, cloned and stolen phones off Nigerian networks |
-| September 2026 | NCC tightens Type Approval compliance for all SIM-enabled devices; importers told to register stock on the DMS |
-| 6 October 2026 | Extended deadline for dealers to register existing stock (moved from 7 September) |
-| 7 October 2026 | Reported start date of DMS verification on live networks |
-| October 2026 | Subscribers with unverified phones begin receiving SMS warnings; `*315#` check goes live |
-| November 2026 | Reports of widespread disconnection notices and user anxiety across the country |
+| Route | Who uses it | Run by | Where to check |
+|---|---|---|---|
+| Official distribution | Phones sold new by authorised brands and distributors | Kemenperin (Ministry of Industry) | `imei.kemenperin.go.id` |
+| Passenger import | Phones bought abroad and carried in by a traveller | Bea Cukai (Customs) | `beacukai.go.id/cek-imei.html` |
+| Tourist registration | Foreign visitors using a local SIM for a short stay | Mobile operators | Operator service centre |
 
-Some outlets give slightly different dates, and the NCC has not published a single nationwide cut-off for full enforcement. Treat the timeline as a guide, not a legal deadline.
-
-## Who Is Affected and Who Is Not
-
-Most Nigerians do not need to do anything. According to the NCC, phones that were **already connected to a Nigerian network before the DMS took effect were verified automatically**. The warnings are aimed at devices that appeared on the network afterwards without a matching import record.
-
-| Your situation | Likely status | What to do |
-|---|---|---|
-| Phone in use on a Nigerian SIM before 7 October 2026 | Verified automatically | Nothing, but run `*315#` once to confirm |
-| New phone bought from an authorised dealer after October 2026 | Should be verified by the importer | Check the IMEI before paying |
-| New or used phone from an informal seller or grey-market import | May be not verified | Check before paying; go back to the seller if it fails |
-| Phone you bought abroad and brought in for personal use | Not verified until you complete the personal-import process | Call 315 and ask for travel-history verification |
-| Visitor using a foreign phone with a Nigerian SIM for a short trip | Reported allowance of 30 cumulative days within a year | Call 315 if you will stay longer |
-| Counterfeit phone or phone with a cloned IMEI | Will not verify | Return it; it cannot be legitimately registered |
+This is the single most important thing to understand: **the Kemenperin website only shows the first route**. A phone that a traveller registered correctly with Customs can show "tidak terdaftar" on the Kemenperin site and still work perfectly.
 
 ## How to Find Your IMEI
 
-You need the IMEI before you can check anything.
-
-- Dial `*#06#` on the phone. The IMEI appears on screen immediately.
+- Dial `*#06#`. The IMEI appears on screen at once.
 - On iPhone, open Settings, then General, then About.
-- On Android, open Settings, then About Phone.
-- Check the SIM tray, the back of the device, or the original box.
+- On Android, open Settings, then About Phone, then Status.
+- Check the SIM tray, the back of the phone, or the label on the original box.
 
-Dual-SIM phones have **two IMEIs**. Check both, because each one is treated as a separate identity on the network. The number shown by `*#06#` should also match the number printed on the box and on the device body. If they differ, walk away from the sale.
+Dual-SIM phones carry **two IMEIs**, and eSIM models list a separate IMEI for the eSIM. Check every one. A phone with only one of its two IMEIs registered will have signal in one slot and none in the other.
 
-## How to Do the NCC IMEI Check
+## How to Cek IMEI on Kemenperin, Step by Step
 
-### Method 1: Dial the USSD code
+- Step 1: Open `imei.kemenperin.go.id` in a browser. Type the address yourself. Copycat sites exist that harvest IMEIs or sell "registration" that has no effect.
+- Step 2: Enter the 15-digit IMEI in the search field. Do not add spaces, slashes or the software version digits that some phones show after the IMEI.
+- Step 3: Press the search button and wait. The site is slow at peak hours and sometimes times out. Reload and try again before assuming a problem.
+- Step 4: Read the result and take a screenshot with the IMEI visible.
+- Step 5: Repeat for the second IMEI on a dual-SIM phone.
 
-- Step 1: Dial `*315#` from any Nigerian line.
-- Step 2: Follow the menu prompts and enter the 15-digit IMEI.
-- Step 3: Read the result on screen and take a screenshot.
+The check is free and needs no account. No official Indonesian service charges a fee to look up an IMEI.
 
-This works on feature phones and needs no data, which makes it the practical option when you are standing in a market stall.
+## What the Kemenperin Result Means
 
-### Method 2: Use the NCC Device Checker website
-
-- Step 1: Open `ncc.gov.ng/devicechecker` in a browser. Type the address yourself instead of following a link from an SMS.
-- Step 2: Enter the IMEI and submit.
-- Step 3: Confirm that the result shows the model as Type Approved **and** the device as verified for Nigerian networks.
-
-The NCC has also promoted an IMEI scanner app for the same purpose. Whichever route you use, never share a one-time code with anyone who calls or texts you claiming to be from the NCC. The check is free and the NCC does not need your OTP to run it.
-
-## What the Results Mean
-
-| Result | Meaning | Next step |
+| Result shown | Plain-English meaning | What to do |
 |---|---|---|
-| Type Approved and verified | Model is approved and this unit is cleared for Nigerian networks | Safe from DMS disconnection; continue with the other checks below |
-| Type Approved but device not verified | Model is approved, but this unit has no import or registration record | Ask the seller or importer to register it; personal importers call 315 |
-| Not Type Approved | The model has never been approved for Nigeria | The manufacturer or importer must obtain approval; an individual cannot fix this alone |
-| IMEI not recognised or invalid | The number is malformed, cloned, or not in the system | Re-check the digits; if it still fails, treat the phone as high risk |
+| IMEI terdaftar di database Kemenperin | The unit was registered by an official manufacturer or importer | Good sign for network access; still run the other checks below |
+| IMEI tidak terdaftar di database Kemenperin | The unit is not in the distributor database | Check the Bea Cukai database before deciding |
+| No result, error or timeout | Server load or a mistyped number | Count the digits, wait, and try again |
 
-One point from the NCC's own FAQ is worth repeating: **a device that cannot be verified is not automatically counterfeit**. It may simply be a genuine phone that entered Nigeria outside the registered import channel.
+A registered result is not proof that the phone is genuine, unlocked or free of a theft report. It only tells you how the unit entered Indonesia.
 
-## What to Do If You Get the 30-Day Warning SMS
+## The Second Check Most Buyers Skip: Bea Cukai
 
-Subscribers with unverified phones have been receiving a text saying the device has **30 cumulative days before disconnection**. Cumulative means the clock only runs on days the phone is actually active on a Nigerian network, so the days do not have to be consecutive.
+If Kemenperin says not registered, look the IMEI up in the Customs database at `beacukai.go.id/cek-imei.html`. Phones carried in from abroad and declared at the airport live here, not at Kemenperin.
 
-- Confirm the message is real by dialling `*315#` yourself. Do not tap links in the SMS.
-- Save the warning message, a screenshot of your result, the model number and both IMEIs.
-- If you bought the phone in Nigeria, contact the seller first. Registering imported stock on the DMS is the importer's responsibility, not the buyer's.
-- If you bought the phone abroad for your own use, call **315** and ask for the personal-import verification process, which relies on your travel history.
-- Keep your receipt. Proof of purchase is the strongest evidence you have if you need a refund or a replacement.
-
-The NCC has not published a step-by-step public procedure or a fee schedule for individuals, so the 315 line is the authoritative source for your specific case.
-
-## Buying a Phone in Nigeria: The Pre-Payment Checklist
-
-Whether you are buying at Computer Village in Ikeja, at Banex Plaza in Abuja, or from a seller on Jiji or Instagram, run these checks **before** money changes hands.
-
-- Dial `*#06#` on the phone itself and compare the IMEI with the box and the body.
-- Run the NCC check with `*315#` and confirm both Type Approved and verified.
-- Confirm the IMEI belongs to the model you are being sold with a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check). A box that says iPhone 15 Pro with an IMEI that decodes to another model is a cloned or swapped device.
-- Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether the phone has been reported lost or stolen in another country. Many used phones sold in Nigeria are imported from the UK, the US and the UAE.
-- For an iPhone, check the [iCloud Find My status](https://imeihub.net/service.php?slug=apple-icloud-status). An iCloud-locked iPhone cannot be activated even if it passes every network check.
-- Ask for a written receipt showing the seller's name, the date and the IMEI.
-
-Used phones remain legal to buy and sell in Nigeria. The NCC simply advises buyers to confirm the device's status before completing the transaction, and warns that previous use on a network is no guarantee that a device will stay connected.
-
-## What the NCC Check Does Not Tell You
-
-The NCC Device Checker answers one question: is this device cleared for Nigerian networks? It was not designed to answer the other questions a used-phone buyer needs answered.
-
-| Question | NCC Device Checker | imeihub |
+| Kemenperin result | Bea Cukai result | What it usually means |
 |---|---|---|
-| Is the model Type Approved for Nigeria? | Yes | No |
-| Is this unit verified on the NCC DMS? | Yes | No |
-| Does the IMEI match the brand and model being sold? | Limited | Yes, free TAC lookup |
+| Registered | Not needed | Official Indonesian unit |
+| Not registered | Registered | Legitimate personal import, declared at Customs |
+| Not registered | Data IMEI Tidak Ditemukan | Not registered anywhere: a grey-market unit, a tourist's phone, or a phone whose registration has not synced yet |
+
+Freshly registered phones can take time to appear, and Customs has acknowledged queues when sending data to the CEIR in the past. If you registered properly and the phone still has no signal after a few days, raise it with Bea Cukai or the Komdigi call centre and keep your registration receipt.
+
+## What "IMEI Tidak Terdaftar" Looks Like on the Phone
+
+A phone that is not in the CEIR still powers on, connects to Wi-Fi and runs every app. The symptoms are on the cellular side only:
+
+- No signal bars, or "No Service", "Emergency calls only" or "SOS" in the status bar
+- A local SIM that works in another phone but not in this one
+- Signal on one SIM slot and not the other
+- Signal that worked for weeks or months and then vanished
+
+That last pattern is the classic sign of an **ex-inter** phone: a unit made for another country and brought in outside the official channel. Some are sold with a temporary IMEI "unlock" that keeps them online for a few months. When the network refreshes its list, the signal disappears and the seller is hard to find.
+
+A factory reset, a software update or a new SIM will not fix it. The block is applied by the network against the IMEI, not by anything on the phone.
+
+## How to Fix an Unregistered IMEI
+
+What you can do depends on how the phone reached Indonesia.
+
+| Your situation | Realistic fix |
+|---|---|
+| You are about to arrive with a phone bought abroad | Register it with Bea Cukai on arrival. The personal exemption of USD 500 applies only when you declare at the airport. Limit of two devices per passenger. |
+| You already left the airport | Register at a Customs office as soon as possible. Sources commonly cite a 60-day window from arrival, and the USD 500 exemption no longer applies. |
+| You are a tourist on a short visit | Ask a mobile operator service centre for tourist registration with your passport. It is commonly valid for up to 90 days. |
+| You bought a new phone from an Indonesian shop and it shows not registered | Return it to the seller with your receipt. Registering stock is the distributor's legal duty, not yours. |
+| You bought a used ex-inter phone locally | There is no official route for a buyer to register a phone someone else imported. Ask the seller for a refund, or use the phone on Wi-Fi only. |
+
+Be very careful with anyone advertising **jasa unlock IMEI** or "IMEI registration" on social media. These services are not official, the results are often temporary, and you have no recourse when the signal drops again. Changing or cloning an IMEI is illegal.
+
+For the tax arithmetic and the airport process in detail, see our Bea Cukai registration guides in the [imeihub articles section](https://imeihub.net/articles.php).
+
+## Buying a Used Phone in Indonesia: Pre-Payment Checklist
+
+Whether you are shopping at ITC Roxy Mas in Jakarta, on Tokopedia or Shopee, or from a seller in a Facebook group in Bali, do these checks before you pay.
+
+- Dial `*#06#` on the phone itself and compare the IMEI with the box and the SIM tray. Any mismatch ends the deal.
+- Check **both** IMEIs on `imei.kemenperin.go.id`, and on the Bea Cukai page if Kemenperin says not registered.
+- Insert your own active SIM, make a call and load a web page on mobile data. Do this in both SIM slots.
+- Confirm the IMEI decodes to the model on sale with a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check). A cloned IMEI often belongs to a completely different, cheaper handset.
+- Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist). Ex-inter stock comes from the US, Japan, Singapore and elsewhere, and a phone reported lost or unpaid abroad can be barred there even if it works in Indonesia.
+- For an iPhone, confirm [Find My is off](https://imeihub.net/service.php?slug=apple-icloud-status) and check the [SIM-lock status](https://imeihub.net/service.php?slug=apple-sim-lock). Many cheap ex-inter iPhones are locked to a foreign carrier.
+- Get a receipt that lists the IMEI, the seller's name and the date.
+
+Listings marked "all operator" or "IMEI aman permanen" are seller claims. Verify them yourself.
+
+## What the Official Checks Do Not Cover
+
+Kemenperin and Bea Cukai answer one question: is this IMEI allowed on Indonesian networks? A used-phone buyer needs more than that.
+
+| Question | Kemenperin / Bea Cukai | imeihub |
+|---|---|---|
+| Is the IMEI registered for Indonesian networks? | Yes | No |
+| Does the IMEI match the brand and model on sale? | No | Yes, free TAC lookup |
 | Is the phone blacklisted as lost or stolen abroad? | No | Yes, from $0.05 |
 | Is an iPhone iCloud locked (Find My ON)? | No | Yes, from $0.01 |
-| Is the phone locked to a foreign carrier? | No | Yes, SIM-lock report |
+| Is it locked to a foreign carrier? | No | Yes, SIM-lock report |
 | Is it still under manufacturer warranty? | No | Yes, warranty report |
 
-The two checks complement each other. Only the NCC can confirm Nigerian network status, and imeihub does not have access to the DMS. But a phone can pass the NCC check and still be blacklisted in the UK, locked to a US carrier, or tied to someone else's Apple ID.
+The two sets of checks complement each other. imeihub has no access to the Indonesian CEIR and cannot tell you whether a phone is registered there. Only the government portals can. But a phone can pass the Kemenperin check and still be carrier locked, iCloud locked or blacklisted overseas.
 
-## What Importers and Dealers Must Do
+## Lost or Stolen Phones in Indonesia
 
-If you sell phones, compliance sits with you. Based on reported NCC requirements:
+Indonesia's IMEI system was built for tax and import control, not theft. The Ministry of Communication and Digital Affairs (Komdigi) has said it is preparing an **optional** service that lets owners request an IMEI block on a lost or stolen phone and reverse it if the phone is found. As reported during 2026, that service was still being designed, so do not count on it yet.
 
-- Obtain NCC Type Approval for every model you import.
-- Upload the IMEIs and the commercial invoice for each shipment to the DMS portal.
-- Pay the per-device validation fee. Reported figures range from about ₦670 per IMEI for entry-level phones to more than ₦3,700 for high-end devices.
-- Receive the pre-authorisation QR code that accompanies the shipment through clearance.
+For now:
 
-Dealer associations have raised concerns about portal capacity and the effect of the fee on retail prices, so expect the process to keep changing. Check the current schedule with the NCC before pricing a shipment.
-
-## If Your Phone Is Lost or Stolen
-
-The Device Checker is not a tracking tool and will not recover a stolen phone. Act through your operator and the police instead.
-
-- Call your network (MTN, Airtel, Glo or T2, formerly 9mobile) and ask them to block the SIM immediately.
+- Ask your operator to block the SIM and issue a replacement.
 - File a police report and keep a copy.
-- Give the operator the IMEI, the police report and proof of ownership so the device can be flagged.
-- Lock or erase the phone remotely with Find My (Apple) or Find My Device (Google).
-- Change the passwords and PINs for your banking and mobile-money apps.
+- Lock or erase the phone with Find My (Apple) or Find My Device (Google).
+- Change the passwords and PINs for banking and e-wallet apps such as GoPay, OVO and DANA.
 
 ## Frequently Asked Questions
 
-### Is the NCC IMEI check free?
+### Is cek IMEI Kemenperin free?
 
-Yes. Dialling `*315#` and using the NCC Device Checker website are free. Anyone asking you to pay a fee to "verify" or "unblock" your personal phone over the phone or by SMS is very likely running a scam.
+Yes. The lookup on `imei.kemenperin.go.id` is free and needs no login. Treat any site or person that charges for a lookup as unofficial.
 
-### My phone has worked in Nigeria for years. Will it be disconnected?
+### Kemenperin says not registered, but my phone has signal. Why?
 
-It should not be. The NCC says devices already connected to Nigerian networks before the system took effect were verified automatically. Dial `*315#` once to confirm.
+The phone was most likely registered through Bea Cukai as a personal import, is on a temporary tourist registration, or was already active on Indonesian networks before enforcement began in 2020. Check the Bea Cukai database to confirm.
 
-### I bought my iPhone in the UK or the US. Can I use it in Nigeria?
+### Can I register an ex-inter phone I bought from a local seller?
 
-Yes, but it will need to be verified. Reports of the NCC guidance say a phone bought abroad for personal use can run on a Nigerian SIM for up to 30 cumulative days within a year before verification is required. Call 315 and ask for the personal-import process, which uses your travel history.
+Not through any official channel. Customs registration is for the traveller who carried the phone in, backed by a passport and travel record. Ask the seller to resolve it or refund you.
 
-### Does "not verified" mean my phone is fake?
+### Does a registered IMEI mean the phone is original?
 
-No. The NCC states that a device that cannot be verified is not automatically counterfeit. It often means a genuine phone came in through an unregistered import channel.
+No. It means the IMEI is in the database. Counterfeit and refurbished phones can carry a cloned IMEI copied from a registered unit, which is why the model match matters.
 
-### Can the NCC read my messages or photos through the Device Checker?
+### Will my phone work in Indonesia as a tourist?
 
-No. The NCC says the system holds device identification data such as the IMEI and does not access the contents of your phone or your personal communications.
+Yes. International roaming on your home SIM is not affected. If you want a local SIM, ask the operator for tourist registration with your passport, or use an eSIM data plan from a travel provider that roams onto Indonesian networks.
 
-### Does passing the NCC check mean the phone is not stolen?
+### Can an IMEI block be removed with a reset or a software flash?
 
-Not necessarily. The NCC check confirms approval and verification status in Nigeria. It does not query foreign lost-and-stolen databases, so run a separate blacklist check on any imported used phone.
+No. The network blocks the IMEI itself. Nothing you change on the phone affects it, and altering the IMEI is illegal.
 
-## Check Your Phone Before You Pay
+## Check the Phone Before You Pay
 
-Run the official NCC check first, then cover what it leaves out:
+Run the official Indonesian checks first, then cover what they leave out:
 
 - [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the brand and model behind any IMEI, with no sign-up
-- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether the phone has been reported lost or stolen abroad
-- [iCloud Find My Check](https://imeihub.net/service.php?slug=apple-icloud-status) to confirm a used iPhone is not activation locked
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether an imported phone has been reported lost or stolen abroad
+- [iCloud ON/OFF Check](https://imeihub.net/service.php?slug=apple-icloud-status) to make sure a used iPhone is not activation locked
 
-Two minutes of checking costs far less than a phone that stops working 30 days after you buy it.
-ARTICLE_NOV30_NCC_IMEI_CHECK_NIGERIA,
+Five minutes of checking is cheaper than a phone that loses signal three months after you buy it.
+ARTICLE_NOV30_CEK_IMEI_KEMENPERIN,
     ],
     [
         'slug' => 'best-free-imei-checker-comparison-2026',
