@@ -8,6 +8,187 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'ncc-imei-check-nigeria-verify-phone-315',
+        'title'   => 'NCC IMEI Check Nigeria: Verify Your Phone With *315#',
+        'meta_title' => 'NCC IMEI Check Nigeria: Verify Your Phone With *315# (2026)',
+        'excerpt' => 'Dial *315# or use the NCC Device Checker to verify any phone IMEI in Nigeria, and avoid the 30-day disconnection notice before you buy.',
+        'date'    => '2026-11-30',
+        'tag'     => 'Regulation',
+        'body'    => <<<'ARTICLE_NOV30_NCC_IMEI_CHECK_NIGERIA'
+To run an **NCC IMEI check** in Nigeria, dial `*#06#` to display your phone's 15-digit IMEI, then dial `*315#` on any Nigerian line or open the NCC Device Checker at `ncc.gov.ng/devicechecker` and enter that number. The result tells you whether the phone model is **Type Approved** by the Nigerian Communications Commission (NCC) and whether that specific device is **verified** for use on Nigerian mobile networks. A phone that fails this check can receive an SMS warning and be disconnected after 30 cumulative days on a Nigerian SIM.
+
+This guide explains how the check works, what each result means, what to do if your phone shows as not verified, and which extra checks the NCC tool does not cover. It reflects publicly reported NCC guidance as of **30 November 2026**. The rollout is still moving, so confirm anything time-sensitive with the NCC on the toll-free line **315** before you act on it.
+
+## Why Nigerians Are Suddenly Checking IMEIs
+
+Nigeria has required **Type Approval** for telecom equipment for years, but until 2026 nothing stopped an unapproved handset from connecting to a network. That changed with the NCC's **Device Management System (DMS)**, a central registry that matches each phone's IMEI against the list of approved models and registered imports.
+
+The key dates, as reported by Nigerian media and the NCC's own notices:
+
+| Date | What happened |
+|---|---|
+| October 2025 | NCC announces the Device Management System to keep fake, cloned and stolen phones off Nigerian networks |
+| September 2026 | NCC tightens Type Approval compliance for all SIM-enabled devices; importers told to register stock on the DMS |
+| 6 October 2026 | Extended deadline for dealers to register existing stock (moved from 7 September) |
+| 7 October 2026 | Reported start date of DMS verification on live networks |
+| October 2026 | Subscribers with unverified phones begin receiving SMS warnings; `*315#` check goes live |
+| November 2026 | Reports of widespread disconnection notices and user anxiety across the country |
+
+Some outlets give slightly different dates, and the NCC has not published a single nationwide cut-off for full enforcement. Treat the timeline as a guide, not a legal deadline.
+
+## Who Is Affected and Who Is Not
+
+Most Nigerians do not need to do anything. According to the NCC, phones that were **already connected to a Nigerian network before the DMS took effect were verified automatically**. The warnings are aimed at devices that appeared on the network afterwards without a matching import record.
+
+| Your situation | Likely status | What to do |
+|---|---|---|
+| Phone in use on a Nigerian SIM before 7 October 2026 | Verified automatically | Nothing, but run `*315#` once to confirm |
+| New phone bought from an authorised dealer after October 2026 | Should be verified by the importer | Check the IMEI before paying |
+| New or used phone from an informal seller or grey-market import | May be not verified | Check before paying; go back to the seller if it fails |
+| Phone you bought abroad and brought in for personal use | Not verified until you complete the personal-import process | Call 315 and ask for travel-history verification |
+| Visitor using a foreign phone with a Nigerian SIM for a short trip | Reported allowance of 30 cumulative days within a year | Call 315 if you will stay longer |
+| Counterfeit phone or phone with a cloned IMEI | Will not verify | Return it; it cannot be legitimately registered |
+
+## How to Find Your IMEI
+
+You need the IMEI before you can check anything.
+
+- Dial `*#06#` on the phone. The IMEI appears on screen immediately.
+- On iPhone, open Settings, then General, then About.
+- On Android, open Settings, then About Phone.
+- Check the SIM tray, the back of the device, or the original box.
+
+Dual-SIM phones have **two IMEIs**. Check both, because each one is treated as a separate identity on the network. The number shown by `*#06#` should also match the number printed on the box and on the device body. If they differ, walk away from the sale.
+
+## How to Do the NCC IMEI Check
+
+### Method 1: Dial the USSD code
+
+- Step 1: Dial `*315#` from any Nigerian line.
+- Step 2: Follow the menu prompts and enter the 15-digit IMEI.
+- Step 3: Read the result on screen and take a screenshot.
+
+This works on feature phones and needs no data, which makes it the practical option when you are standing in a market stall.
+
+### Method 2: Use the NCC Device Checker website
+
+- Step 1: Open `ncc.gov.ng/devicechecker` in a browser. Type the address yourself instead of following a link from an SMS.
+- Step 2: Enter the IMEI and submit.
+- Step 3: Confirm that the result shows the model as Type Approved **and** the device as verified for Nigerian networks.
+
+The NCC has also promoted an IMEI scanner app for the same purpose. Whichever route you use, never share a one-time code with anyone who calls or texts you claiming to be from the NCC. The check is free and the NCC does not need your OTP to run it.
+
+## What the Results Mean
+
+| Result | Meaning | Next step |
+|---|---|---|
+| Type Approved and verified | Model is approved and this unit is cleared for Nigerian networks | Safe from DMS disconnection; continue with the other checks below |
+| Type Approved but device not verified | Model is approved, but this unit has no import or registration record | Ask the seller or importer to register it; personal importers call 315 |
+| Not Type Approved | The model has never been approved for Nigeria | The manufacturer or importer must obtain approval; an individual cannot fix this alone |
+| IMEI not recognised or invalid | The number is malformed, cloned, or not in the system | Re-check the digits; if it still fails, treat the phone as high risk |
+
+One point from the NCC's own FAQ is worth repeating: **a device that cannot be verified is not automatically counterfeit**. It may simply be a genuine phone that entered Nigeria outside the registered import channel.
+
+## What to Do If You Get the 30-Day Warning SMS
+
+Subscribers with unverified phones have been receiving a text saying the device has **30 cumulative days before disconnection**. Cumulative means the clock only runs on days the phone is actually active on a Nigerian network, so the days do not have to be consecutive.
+
+- Confirm the message is real by dialling `*315#` yourself. Do not tap links in the SMS.
+- Save the warning message, a screenshot of your result, the model number and both IMEIs.
+- If you bought the phone in Nigeria, contact the seller first. Registering imported stock on the DMS is the importer's responsibility, not the buyer's.
+- If you bought the phone abroad for your own use, call **315** and ask for the personal-import verification process, which relies on your travel history.
+- Keep your receipt. Proof of purchase is the strongest evidence you have if you need a refund or a replacement.
+
+The NCC has not published a step-by-step public procedure or a fee schedule for individuals, so the 315 line is the authoritative source for your specific case.
+
+## Buying a Phone in Nigeria: The Pre-Payment Checklist
+
+Whether you are buying at Computer Village in Ikeja, at Banex Plaza in Abuja, or from a seller on Jiji or Instagram, run these checks **before** money changes hands.
+
+- Dial `*#06#` on the phone itself and compare the IMEI with the box and the body.
+- Run the NCC check with `*315#` and confirm both Type Approved and verified.
+- Confirm the IMEI belongs to the model you are being sold with a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check). A box that says iPhone 15 Pro with an IMEI that decodes to another model is a cloned or swapped device.
+- Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether the phone has been reported lost or stolen in another country. Many used phones sold in Nigeria are imported from the UK, the US and the UAE.
+- For an iPhone, check the [iCloud Find My status](https://imeihub.net/service.php?slug=apple-icloud-status). An iCloud-locked iPhone cannot be activated even if it passes every network check.
+- Ask for a written receipt showing the seller's name, the date and the IMEI.
+
+Used phones remain legal to buy and sell in Nigeria. The NCC simply advises buyers to confirm the device's status before completing the transaction, and warns that previous use on a network is no guarantee that a device will stay connected.
+
+## What the NCC Check Does Not Tell You
+
+The NCC Device Checker answers one question: is this device cleared for Nigerian networks? It was not designed to answer the other questions a used-phone buyer needs answered.
+
+| Question | NCC Device Checker | imeihub |
+|---|---|---|
+| Is the model Type Approved for Nigeria? | Yes | No |
+| Is this unit verified on the NCC DMS? | Yes | No |
+| Does the IMEI match the brand and model being sold? | Limited | Yes, free TAC lookup |
+| Is the phone blacklisted as lost or stolen abroad? | No | Yes, from $0.05 |
+| Is an iPhone iCloud locked (Find My ON)? | No | Yes, from $0.01 |
+| Is the phone locked to a foreign carrier? | No | Yes, SIM-lock report |
+| Is it still under manufacturer warranty? | No | Yes, warranty report |
+
+The two checks complement each other. Only the NCC can confirm Nigerian network status, and imeihub does not have access to the DMS. But a phone can pass the NCC check and still be blacklisted in the UK, locked to a US carrier, or tied to someone else's Apple ID.
+
+## What Importers and Dealers Must Do
+
+If you sell phones, compliance sits with you. Based on reported NCC requirements:
+
+- Obtain NCC Type Approval for every model you import.
+- Upload the IMEIs and the commercial invoice for each shipment to the DMS portal.
+- Pay the per-device validation fee. Reported figures range from about ₦670 per IMEI for entry-level phones to more than ₦3,700 for high-end devices.
+- Receive the pre-authorisation QR code that accompanies the shipment through clearance.
+
+Dealer associations have raised concerns about portal capacity and the effect of the fee on retail prices, so expect the process to keep changing. Check the current schedule with the NCC before pricing a shipment.
+
+## If Your Phone Is Lost or Stolen
+
+The Device Checker is not a tracking tool and will not recover a stolen phone. Act through your operator and the police instead.
+
+- Call your network (MTN, Airtel, Glo or T2, formerly 9mobile) and ask them to block the SIM immediately.
+- File a police report and keep a copy.
+- Give the operator the IMEI, the police report and proof of ownership so the device can be flagged.
+- Lock or erase the phone remotely with Find My (Apple) or Find My Device (Google).
+- Change the passwords and PINs for your banking and mobile-money apps.
+
+## Frequently Asked Questions
+
+### Is the NCC IMEI check free?
+
+Yes. Dialling `*315#` and using the NCC Device Checker website are free. Anyone asking you to pay a fee to "verify" or "unblock" your personal phone over the phone or by SMS is very likely running a scam.
+
+### My phone has worked in Nigeria for years. Will it be disconnected?
+
+It should not be. The NCC says devices already connected to Nigerian networks before the system took effect were verified automatically. Dial `*315#` once to confirm.
+
+### I bought my iPhone in the UK or the US. Can I use it in Nigeria?
+
+Yes, but it will need to be verified. Reports of the NCC guidance say a phone bought abroad for personal use can run on a Nigerian SIM for up to 30 cumulative days within a year before verification is required. Call 315 and ask for the personal-import process, which uses your travel history.
+
+### Does "not verified" mean my phone is fake?
+
+No. The NCC states that a device that cannot be verified is not automatically counterfeit. It often means a genuine phone came in through an unregistered import channel.
+
+### Can the NCC read my messages or photos through the Device Checker?
+
+No. The NCC says the system holds device identification data such as the IMEI and does not access the contents of your phone or your personal communications.
+
+### Does passing the NCC check mean the phone is not stolen?
+
+Not necessarily. The NCC check confirms approval and verification status in Nigeria. It does not query foreign lost-and-stolen databases, so run a separate blacklist check on any imported used phone.
+
+## Check Your Phone Before You Pay
+
+Run the official NCC check first, then cover what it leaves out:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the brand and model behind any IMEI, with no sign-up
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether the phone has been reported lost or stolen abroad
+- [iCloud Find My Check](https://imeihub.net/service.php?slug=apple-icloud-status) to confirm a used iPhone is not activation locked
+
+Two minutes of checking costs far less than a phone that stops working 30 days after you buy it.
+ARTICLE_NOV30_NCC_IMEI_CHECK_NIGERIA,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
