@@ -8,6 +8,148 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'uk-us-phone-work-in-sierra-leone-imei-sim-lock-check',
+        'title'   => 'Will a UK or US Phone Work in Sierra Leone? IMEI Checks',
+        'meta_title' => 'Will a UK or US Phone Work in Sierra Leone? IMEI & SIM Lock Check',
+        'excerpt' => 'Sending or buying a UK or US phone for Sierra Leone? Check SIM lock, eSIM-only models, bands and blacklist status by IMEI before you pay.',
+        'date'    => '2026-12-01',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_DEC01_SL_IMPORTED_PHONE'
+A phone bought in the UK or the US will work in Sierra Leone on **Orange, Africell or Qcell** if four things are true: it is **not SIM-locked** to a foreign carrier, it has a way to take a local SIM (a physical tray or an eSIM your operator supports), it is **not iCloud or Knox locked**, and it supports the local network bands. All four can be checked from the **IMEI** before any money moves, which matters because most problem phones in Freetown were problem phones before they left London or Maryland.
+
+This guide is for two groups: families abroad sending a phone home, and buyers in Sierra Leone looking at a "UK used" or "US used" handset. It reflects publicly available information as of **1 December 2026**. Operator services change, so confirm eSIM and network details with your operator before relying on them.
+
+## The short answer
+
+| Check | Why it matters in Sierra Leone | How to check |
+|---|---|---|
+| SIM lock (carrier lock) | A locked phone rejects every local SIM | [Apple SIM-Lock Status](https://imeihub.net/service.php?slug=apple-sim-lock) or insert a different SIM |
+| SIM type | US iPhone 14 and newer have no SIM tray at all | Look for a tray; check model with a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) |
+| Account lock | An iCloud-locked phone cannot be set up by anyone but its owner | [iCloud Activation Lock](https://imeihub.net/service.php?slug=apple-icloud) |
+| Blacklist | Reported lost, stolen or unpaid abroad | [WorldWide Blacklist](https://imeihub.net/service.php?slug=blacklist) |
+| Network bands | Decides whether you get 4G or only 2G/3G | Compare the exact model number against the bands below |
+
+## Why imported phones fail after they arrive
+
+Sierra Leone has **no national IMEI register and no device registration rule**. Nobody at Lungi airport or at a mobile shop records your handset's IMEI, and the 2026 **SIM-NIN linkage** exercise run by the regulator, **NatCA**, concerned SIM cards and national ID numbers, not phones. So an imported phone is never refused by the state.
+
+It is refused by its own history instead. The typical failures are:
+
+- **Carrier lock.** The phone was sold on contract or prepaid abroad and only accepts that carrier's SIM. It shows "SIM Not Supported" or "SIM Not Valid" the moment an Orange or Africell SIM goes in.
+- **Activation Lock.** The previous owner's Apple or Samsung account is still attached. The phone works until the first reset, then asks for a password nobody in Sierra Leone has.
+- **No SIM tray.** A US-market iPhone 14 or later is eSIM-only. It cannot take the SIM card sold at a street kiosk.
+- **Unpaid finance.** The phone was bought on instalments, shipped out, and the payments stopped. The foreign carrier blacklists the IMEI weeks or months later.
+- **Company management.** The phone belonged to an employer and still carries a remote management (MDM) profile that can lock or wipe it.
+
+None of these is visible from the outside of the phone. All of them are visible from the IMEI.
+
+## Step 1: Check the SIM lock before anything else
+
+A SIM lock is a restriction placed by the carrier that sold the phone. It has nothing to do with theft and it does not expire on its own once the phone leaves the country.
+
+**UK phones.** Since **December 2021**, Ofcom rules have barred UK networks from selling locked handsets. A phone sold new in the UK after that date should be unlocked. Older phones from EE, Vodafone or Tesco Mobile may still be locked, and plenty of the "UK used" stock in West Africa is older than 2021.
+
+**US phones.** Locking is still routine in the United States. Contract and instalment phones usually stay locked until the device is paid off, and prepaid brands lock for a set period of active service that often runs to many months. A phone bought cheaply from a US prepaid brand and shipped the same week is almost certainly locked.
+
+How to check:
+
+- For an iPhone, open Settings, then General, then About, and read **Carrier Lock**. "No SIM restrictions" means unlocked. Anything else means locked.
+- If the phone is not in your hands, run an [Apple SIM-Lock Status](https://imeihub.net/service.php?slug=apple-sim-lock) check on the IMEI. A seller's word is not a check.
+- For Android, insert a SIM from a different network than the original carrier. A request for a "network unlock code" means it is locked.
+
+Only the original carrier can remove a lock properly, and usually only for its own account holder. Arrange the unlock **before** the phone is shipped. Once it is in Freetown, the person holding it has no account with the foreign carrier and very little leverage.
+
+## Step 2: Make sure it can take a local SIM
+
+| Phone | Physical SIM tray | What that means in Sierra Leone |
+|---|---|---|
+| UK or EU iPhone 14, 15, 16 | Yes | Takes a normal nano-SIM from any operator |
+| US iPhone 13 or older | Yes | Takes a normal nano-SIM if unlocked |
+| US iPhone 14 or newer | **No** | eSIM only; you need an operator that issues eSIMs |
+| iPhone Air | **No** (all regions) | eSIM only |
+| Most Samsung, Tecno, Infinix, Xiaomi | Yes | Takes a normal SIM if unlocked |
+
+eSIM in Sierra Leone is new and not universal. **Africell** has announced an eSIM service; availability for other operators, and which shops can issue one, should be confirmed directly with the operator before you commit to an eSIM-only phone. If the person receiving the phone lives outside Freetown, treat a US iPhone 14 or later as a risk and choose a model with a tray.
+
+A free model lookup settles which version you have. Run the IMEI through a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) and compare the model it returns with the listing. US and international versions of the same iPhone look identical in photos.
+
+## Step 3: Rule out account locks
+
+There is no legitimate remote removal of **Apple Activation Lock**. Only the Apple Account holder can release it. Listings that say "iCloud locked, unlock later" are selling spare parts at phone prices.
+
+- For an iPhone, run an [iCloud Activation Lock](https://imeihub.net/service.php?slug=apple-icloud) check. You want Find My **OFF** and a status that is not Lost.
+- For a Samsung, check [Samsung Info + Knox Guard](https://imeihub.net/service.php?slug=samsung-info). Knox Guard is used by carriers and lenders to disable phones with unpaid balances.
+- For a phone that came from an office or a school, run an [MDM check](https://imeihub.net/service.php?slug=apple-mdm). A managed phone can be locked remotely long after it has been sold.
+
+If you are the sender, sign out of your own account and erase the phone before you post it. A surprising number of locked phones in Sierra Leone were locked by a relative who forgot.
+
+## Step 4: Check the blacklist, and understand its limits
+
+A [WorldWide Blacklist](https://imeihub.net/service.php?slug=blacklist) check shows whether the IMEI has been reported lost, stolen or blocked for non-payment by a participating operator.
+
+Be clear about what that means locally. Because Sierra Leone runs no national blacklist, a phone blocked in the US or UK may still make calls on a local SIM. That is not the same as being safe to buy:
+
+- The phone is likely stolen property or the subject of an unpaid contract.
+- It may stop working if you travel, or if local operators begin applying the global record.
+- Its resale value is close to nothing to any buyer who checks.
+- A financed phone can be clean today and blacklisted later. Ask for proof it is paid off, and check again before a final payment on anything bought in instalments.
+
+## Step 5: Confirm the network bands
+
+Published band information for Sierra Leone is thin and sources do not fully agree, so use this as a guide and confirm with your operator:
+
+| Network type | Commonly reported in Sierra Leone | Supported by |
+|---|---|---|
+| 2G | 900 MHz | Nearly every phone ever made |
+| 3G | 2100 MHz (Band 1) | Nearly every 3G or 4G phone |
+| 4G LTE | 1800 MHz (Band 3), with 900 MHz (Band 8) also reported | All recent iPhones; most international Android phones |
+
+Any iPhone from the last several years covers all of these, wherever it was sold. The phones to be careful with are **budget US prepaid Android models**, which are sometimes built only for American bands and can fall back to 3G or 2G in Sierra Leone. Search the exact model number from the IMEI lookup together with "LTE bands" and look for Band 3.
+
+## A checklist for senders abroad
+
+- Buy unlocked, or get written confirmation of the unlock from the carrier before shipping.
+- Pay off any instalment plan in full. Keep the receipt.
+- Choose a model with a physical SIM tray unless the recipient has confirmed eSIM with their operator.
+- Sign out of iCloud or your Samsung and Google accounts, then erase the phone.
+- Write down the IMEI (dial `*#06#`) and send it to the recipient separately, so they can confirm the phone that arrives is the phone you sent.
+
+## A checklist for buyers in Sierra Leone
+
+- Dial `*#06#` on the handset yourself. Do not accept a screenshot.
+- Put **your own** SIM in and make a call before paying. Test both slots on a dual-SIM phone.
+- Check Carrier Lock in Settings on an iPhone.
+- Ask the seller to reset the phone in front of you. Activation Lock shows itself after the reset, so the reset comes before the money.
+- Run the model, blacklist and lock checks on the IMEI, and walk away from any mismatch between the report and the handset.
+- Get a receipt with the seller's name, number and the IMEI written on it.
+
+## Frequently asked questions
+
+**Do I have to register an imported phone in Sierra Leone?**
+No. As of December 2026 there is no IMEI registration requirement. You do need a SIM registered in your name and linked to your NIN. You can check your SIM's status by dialling `*999#`.
+
+**Can a shop in Freetown unlock a carrier-locked iPhone?**
+Shops offer it, usually through adapter chips placed under the SIM or through third-party services. Results are unreliable and often break after a software update. The dependable route is an official unlock from the original carrier.
+
+**Will a blacklisted US phone work on Orange or Africell?**
+It may, because there is no local blacklist enforcement that we are aware of. It remains a phone someone reported lost, stolen or unpaid, and it can stop working without notice.
+
+**Does imeihub check a Sierra Leone government database?**
+No. No such public database exists. Our checks read manufacturer records and the global blacklist, which is where the history of an imported phone actually sits.
+
+## Check the IMEI before the phone travels
+
+The cheapest moment to find a problem is before the phone is paid for or posted. Start with the free lookup and add the lock checks for anything of value:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) — confirm the exact model and region version
+- [Apple SIM-Lock Status](https://imeihub.net/service.php?slug=apple-sim-lock) — confirm an iPhone will accept a local SIM
+- [iCloud Activation Lock](https://imeihub.net/service.php?slug=apple-icloud) — confirm the previous owner's account is gone
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) — confirm it was not reported lost, stolen or unpaid
+
+For current SIM registration rules, see NatCA at [natca.gov.sl](https://natca.gov.sl/). For eSIM and coverage, ask your operator directly.
+ARTICLE_DEC01_SL_IMPORTED_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
