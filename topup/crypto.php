@@ -5,6 +5,12 @@ require __DIR__ . '/../includes/auth.php';
 require __DIR__ . '/../includes/credits.php';
 
 $user    = auth_require();
+$depositConfig = (require __DIR__ . '/../includes/config.php')['crypto_deposits'];
+require_once __DIR__ . '/../includes/crypto_deposits.php';
+if ($depositConfig['enabled'] || cd_has_history()) {
+    require __DIR__ . '/../includes/crypto_deposit_view.php';
+    exit;
+}
 $balance = credits_get_balance((int) $user['id'], true);
 $cfg     = require __DIR__ . '/../includes/config.php';
 $trc20   = (string) ($cfg['crypto']['trc20']['address'] ?? '');

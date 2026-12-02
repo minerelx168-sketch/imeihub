@@ -84,6 +84,12 @@ return [
     // Direct on-chain crypto top-ups: the user sends USDT to our address, then
     // pastes the TxID and we verify it via a public blockchain API and credit
     // the wallet for whatever amount actually landed.
+    'crypto_deposits' => [
+        'enabled' => filter_var(env('CRYPTO_DEPOSITS_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'address' => env('CRYPTO_DEPOSITS_ADDRESS', ''),
+        'rpc_url' => env('CRYPTO_BNB_RPC_URL', ''),
+        'confirmations' => (int) env('CRYPTO_DEPOSITS_CONFIRMATIONS', '15'),
+    ],
     'crypto' => [
         'min_usd' => (float) env('CRYPTO_MIN_USD', '1'),
         'trc20' => [

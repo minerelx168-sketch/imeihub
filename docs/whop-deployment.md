@@ -10,7 +10,7 @@ With `WHOP_ENABLED=true`, `/topup.php` offers one Whop checkout covering the acc
 
 The requested wallet credit is $1–$500 USD, plus a 5% fee calculated in integer cents. Example: $10 credit costs $10.50 before any checkout tax/provider/FX fees. Tax never becomes wallet credit. Checkout shows final charges. Only a verified paid payment can credit the wallet; redirect/query-string success is never proof of payment.
 
-New checkout UI switches away from the old providers only when the flag is enabled. Existing provider webhooks and direct crypto settlement endpoints remain for old payments; this draft does not globally shut down those legacy URLs. The crypto exclusion is enforced on every new Whop checkout.
+New checkout UI switches away from the old providers only when the flag is enabled. Native crypto is now a separate optional integration: see [crypto-deployment.md](crypto-deployment.md). With CRYPTO_DEPOSITS_ENABLED=true, the chooser offers native BNB deposits alongside Whop. Whop still excludes both crypto types. Historical provider settlement remains available, but new bare-TxID crypto claims are blocked once the invoice flow is enabled or has history.
 
 ## Configuration
 
