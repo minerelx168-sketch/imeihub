@@ -8,6 +8,178 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'telephone-vole-togo-bloquer-imei',
+        'title'   => 'Téléphone Volé au Togo: Can You Block It by IMEI?',
+        'meta_title' => 'Téléphone Volé Togo: Block by IMEI, Protect Mixx & Flooz',
+        'excerpt' => 'Phone stolen in Lomé? What to do in the first hour, what the IMEI can and cannot do in Togo, and how to protect Mixx by Yas and Flooz.',
+        'date'    => '2026-12-02',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_DEC02_TG_STOLEN_PHONE'
+If your phone is stolen in Togo, the **IMEI will not bring it back and you cannot block the handset yourself**. Togo has no public national IMEI blacklist, and no website can locate a phone from its 15 digits. What you can do, and should do within the first hour, is bar the SIM so nobody reaches your **Mixx by Yas** or **Flooz** wallet, lock the phone remotely through your Apple or Google account, and file a *plainte* that records the IMEI. The IMEI is your proof of ownership and the only way the handset can ever be flagged, so it still matters. It is just not the first thing to deal with.
+
+This guide reflects publicly available information as of **2 December 2026**. Phone numbers and procedures change, so confirm them with your operator.
+
+## The first hour: what to do, in order
+
+| Order | Action | Why it comes here |
+|---|---|---|
+| 1 | Call your operator and bar the SIM | Your number receives the codes for mobile money, banking and WhatsApp |
+| 2 | Lock the phone with Find My or Find Hub | It must be done before the thief resets the phone or takes it offline |
+| 3 | Change your email password, then mobile money and banking PINs | Email resets every other account |
+| 4 | Report to the police or gendarmerie with the IMEI | Creates the official record you need for everything after |
+| 5 | Replace the SIM at an agency | Gets your number, and your wallet, back under your control |
+| 6 | Ask for the IMEI to be flagged | Useful, slow, and the outcome is uncertain in Togo |
+
+Most people do this the other way round. They spend the first hour looking for a way to "trace the IMEI" while the thief, who has a working SIM in hand, requests password resets by SMS.
+
+## Step 1: Bar the SIM and protect your mobile money
+
+In Togo the SIM is usually worth more to a thief than the handset. It carries the wallet, and it receives every verification code sent to your number.
+
+- **Yas Togo** (the former Togocom, renamed in November 2024; T-Money became **Mixx by Yas**): Yas lists **888** as its customer service number, with a menu option for Mixx by Yas, and **+228 90 30 08 88** from abroad.
+- **Moov Africa Togo** (wallet: **Flooz**, now shown as Moov Money): the operator has publicly directed customers to **777** and to its agencies. Check the current number on [moov-africa.tg](https://www.moov-africa.tg/).
+
+Borrow a phone and call. Say the phone was stolen, ask for the line to be suspended, and ask separately for the **mobile money account to be blocked**. Do not assume one request covers both. Write down the time of the call and the agent's name.
+
+Your wallet PIN protects the balance only as long as the thief cannot guess it or reset it. If your PIN is a birth year, treat the money as exposed until the account is blocked.
+
+## Step 2: Lock the phone remotely
+
+This works only while the phone is still signed in to your account, so do it straight away from any browser.
+
+**iPhone.** Sign in at [icloud.com/find](https://www.icloud.com/find), choose the device and turn on **Mark As Lost**. This locks the screen, suspends Apple Pay and shows a contact number of your choice.
+
+**Android.** Sign in at [google.com/android/find](https://www.google.com/android/find) and choose **Secure device**. Samsung owners can also use SmartThings Find with their Samsung account.
+
+Two rules matter more than the rest:
+
+- **Do not remove the phone from your account.** Removing it switches off Activation Lock and hands the thief a phone that can be wiped and sold. Erase it if you must, but leave it on the account.
+- **Ignore messages saying your phone has been found.** In the days after a theft, owners often receive an SMS or WhatsApp message with a link asking them to sign in to "see the location". The page is a copy of Apple's or Google's login, and its purpose is to collect the password that removes the lock. Apple and Google do not send such links.
+
+## Step 3: Change passwords in the right order
+
+- **Email first.** Whoever controls your email can reset everything else.
+- **Mobile money and banking next.** Change the PIN once your replacement SIM is active.
+- **WhatsApp.** Re-register your number on a new phone as soon as you have the replacement SIM. That signs the stolen phone out. Turn on two-step verification with a PIN.
+- **Social accounts last.** Sign out of all other sessions in each app's security settings.
+
+## Step 4: File a report with the IMEI in it
+
+Go to the nearest *commissariat* or gendarmerie *brigade* and make a **déclaration de vol** or file a **plainte**. Emergency numbers published for Togo are **117** for the police and **172** for the gendarmerie, and Togolese press has also reported a toll-free security line, **1014**.
+
+Bring or state:
+
+- the **IMEI** (both numbers for a dual-SIM phone)
+- make, model, colour and storage
+- your phone number and operator
+- the place, date and time of the theft
+- a receipt or the box, if you have either
+
+Ask for a copy or a reference number. Operators, insurers and employers will ask for it, and it is the document that proves the phone is yours if it is ever recovered.
+
+## How to find your IMEI when the phone is gone
+
+| Where to look | How |
+|---|---|
+| The original box | Printed on the barcode label |
+| The receipt or invoice | Formal shops often write it on the receipt |
+| Apple Account | Sign in at account.apple.com, open **Devices** and select the iPhone |
+| Google account | Open google.com/android/find, select the phone and tap the information icon |
+| Samsung account | Listed under your devices in SmartThings Find |
+| Your operator | Networks see the IMEI of the phone a SIM is used in. Ask whether they can confirm it for your line |
+
+If none of these works, the report can still be filed with the model and your phone number. Next time, dial `*#06#` on the day you buy a phone and email the number to yourself.
+
+## Can the IMEI be blocked in Togo?
+
+There are three things people mean by "blocking the IMEI", and only one of them is within your reach.
+
+| What people ask for | Is it possible in Togo? |
+|---|---|
+| A national block across all Togolese networks | No public system exists. Togo has no announced national IMEI register (CEIR) as of December 2026 |
+| A block by your own operator on its network | Not publicly documented. Ask Yas or Moov Africa what they can do with a police report and an IMEI |
+| A listing on the international GSMA blacklist | Only operators can add an IMEI. An individual cannot do it, and neither can imeihub |
+
+**ARCEP Togo**, the regulator, approves equipment models for sale and regulates operators. It does not run a public service for blocking stolen handsets, and the SIM identification rules link your identity to your SIM, not to your phone.
+
+Be realistic about the result. A phone stolen in Lomé can be given a new SIM and used the same afternoon, or carried across a border. That is why the account lock in Step 2 does more to make the phone worthless than any IMEI request will.
+
+**If the phone came from abroad.** Many phones in Togo were bought in France, Germany or the United States, often on a contract. If your stolen phone is still tied to a foreign carrier account, yours or a relative's, report the theft to that carrier as well. Carriers in those countries do add IMEIs to the international blacklist, and that listing blocks the phone on networks that enforce it.
+
+## Can you track a stolen phone by IMEI?
+
+No. You cannot, and no website or app can do it for you.
+
+- A mobile network can see which SIM is being used in a given handset. That information is held by the operator and released to investigators through legal channels, not to customers.
+- Sites and Telegram accounts that promise to "localiser un téléphone avec l'IMEI" for a fee have no access to operator data. They take the payment and send a made-up map pin, or nothing.
+- The tracking that does work is **Find My** on iPhone and **Find Hub** on Android, and only if it was switched on before the theft.
+
+If Find My shows a location, give it to the police. Do not go to the address yourself.
+
+An IMEI check is a different tool. It reads the device's recorded status and does not show where a phone is.
+
+## Get your number back
+
+Go to a Yas or Moov Africa agency with a valid ID. The line must be identified in your name, which is what Togo's SIM identification rules require in any case. Yas states that an agent can replace a SIM without affecting your number or balance.
+
+Once the new SIM is active:
+
+- change your Mixx by Yas or Flooz PIN and check recent transactions
+- re-register WhatsApp
+- dispute any transaction you did not make, in writing, with the date and time you asked for the line to be barred
+
+If the SIM was registered in someone else's name, that person has to make the request. This is a common reason people lose a number for good, and a good reason to put your lines in your own name now.
+
+## What an IMEI check can still do for you
+
+An IMEI check will not recover a phone, but it is useful at three points.
+
+- **To see whether a listing took effect.** If a foreign carrier agreed to blacklist the phone, a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) a few days later shows whether the IMEI is now flagged.
+- **To confirm a recovered phone is yours.** A [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) returns the model for the IMEI on your receipt or police report.
+- **To avoid buying someone else's stolen phone.** A replacement bought in a hurry at Assigamé or Déckon is the next risk. Check the [blacklist](https://imeihub.net/service.php?slug=blacklist) and, for an iPhone, the [iCloud Activation Lock](https://imeihub.net/service.php?slug=apple-icloud) status before you pay. An iPhone whose owner marked it as lost shows up here even when it was never reported to an operator.
+
+imeihub does not query any Togolese government or operator database. No public one exists. The checks read manufacturer records and the international blacklist.
+
+## Before it happens: ten minutes of preparation
+
+- Dial `*#06#` and store the IMEI outside the phone.
+- Turn on **Find My** (iPhone) or **Find Hub** (Android) and confirm the phone appears when you sign in from a browser.
+- On iPhone, turn on **Stolen Device Protection** in Settings, under Face ID & Passcode.
+- Set a **SIM PIN** so the SIM cannot simply be moved to another phone.
+- Use a wallet PIN that is not a birth date or a repeated digit.
+- Turn on **two-step verification** in WhatsApp.
+- Keep the box and the receipt.
+- Make sure every SIM you use is identified in your own name.
+
+## Frequently asked questions
+
+**Is there a Togolese government website to block a stolen phone?**
+No. As of December 2026 there is no public portal for blocking or checking a stolen handset in Togo.
+
+**Will the police find my phone with the IMEI?**
+Investigators can ask operators which SIM a handset is being used with, and phones are sometimes recovered this way. It is not automatic and it takes time. A report with the IMEI in it is what makes it possible at all.
+
+**The thief switched the phone off. Is it too late to lock it?**
+No. Mark it as lost anyway. The lock applies the next time the phone connects to the internet, and Activation Lock stays in place through a factory reset as long as the phone remains on your account.
+
+**Can a thief use my Mixx by Yas or Flooz without the PIN?**
+Wallet transactions need the PIN. The risk is a weak PIN, a PIN saved in your notes or messages, and people who send you money or codes because they believe they are talking to you. Tell close contacts your phone was stolen.
+
+**Can a shop "remove" the blacklist or iCloud lock from a phone I am offered?**
+No legitimate service does either. A phone sold with that promise is a stolen or locked phone at a discount.
+
+## Summary
+
+Bar the SIM, lock the phone, change your passwords, file the report with the IMEI, and get your number back. Ask your operator what it can do with the IMEI, and expect a limited answer. Then check the IMEI of whatever phone you buy next before you pay for it:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the real model
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether it was reported lost or stolen
+- [iCloud Activation Lock](https://imeihub.net/service.php?slug=apple-icloud) to confirm an iPhone is not still tied to its previous owner
+
+For regulator information, see ARCEP Togo at [arcep.tg](https://arcep.tg/). For SIM and wallet procedures, contact [Yas Togo](https://yas.tg/) or Moov Africa Togo directly.
+ARTICLE_DEC02_TG_STOLEN_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
