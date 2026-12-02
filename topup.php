@@ -22,7 +22,7 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
 
             <?php if ($cancelled): ?>
                 <div class="alert alert-warning" style="margin-top:20px;">
-                    Top-up cancelled. No charge was made &mdash; pick another method or try again.
+                    Checkout closed. Check your payment status before starting another payment.
                 </div>
             <?php endif; ?>
 
@@ -91,10 +91,11 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
             </form>
 
             <p class="topup-foot">
-                Card and PayPal add a 5% processing fee &mdash; each button shows the
-                exact total you'll be charged, and your wallet is credited the amount
-                you picked above. You'll only be charged once the top-up succeeds
-                &mdash; cancelled or failed orders never touch your wallet.
+                The displayed processing fee is added to your top-up &mdash; each button shows the
+                top-up plus our fee. Applicable tax, currency conversion or provider fees
+                are shown at checkout before you pay. Available methods depend on country
+                and account eligibility. Your wallet receives the amount selected above
+                only after payment confirmation.
                 Need help? <a href="/contact.php">Contact us</a>.
             </p>
         </div>
@@ -217,7 +218,7 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
                     if (!resp.body || !resp.body.ok || !resp.body.url) {
                         throw new Error((resp.body && resp.body.error) || 'Top-up failed (HTTP ' + resp.status + ').');
                     }
-                    sessionStorage.removeItem('topup_idem');
+                    // Retain this key until confirmed credit, including after timeouts.
                     window.location.href = resp.body.url;
                 }).catch(function (e) {
                     showError(e.message || 'Network error.');
@@ -229,3 +230,4 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
     })();
     </script>
 <?php layout_foot(); ?>
+
