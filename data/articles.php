@@ -8,6 +8,165 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'iphone-serial-number-check-self-service-repair',
+        'title' => 'iPhone Serial Number Check Before Ordering Self Service Repair Parts',
+        'meta_title' => 'iPhone Serial Number Check for Self Service Repair',
+        'excerpt' => 'Match your iPhone to the correct repair manual and parts order. Learn why a serial or IMEI lookup cannot approve a repair or guarantee part compatibility.',
+        'date' => '2026-12-02',
+        'tag' => 'Apple',
+        'body' => <<<'ARTICLE_20261202_1'
+An iPhone serial number check helps match the device to a repair enquiry, but ordering Self Service Repair parts also requires the correct model, repair manual and available repair option. Use the identifier requested by the official store, review the manual first, and do not treat a lookup result as repair approval.
+
+**Key takeaways**
+
+- Open **Settings > General > About** to record the model and Apple Serial Number.
+- A **15-digit IMEI**, IMEI2, EID and MEID are separate identifiers; copy the field actually requested.
+- The repair manual ID identifies a document, not your individual iPhone.
+- Free model identification and paid warranty reports do not diagnose a fault, reserve a part or finish a repair.
+
+## What must you verify before ordering a part?
+
+Verify the exact device, the repair you intend to perform and the matching official manual before starting a parts order. A recognized serial number does not establish that a particular component is faulty. Separate identifying the phone from choosing a repair and confirming that the required supplies are available.
+
+Apple's [Self Service Repair guidance](https://support.apple.com/self-service-repair) describes a program for people experienced in electronic repairs. It directs readers to the model-specific manual and explains that certain parts purchases require a serial number or IMEI. Use its country or region selector and store link to check your actual options.
+
+Prepare a short description of the symptom before selecting a replacement. For example, an intermittent screen problem is an observation; “the display must be replaced” is a diagnosis. A device-record lookup cannot supply the missing diagnostic evidence. If the repair exceeds your experience, use a service provider instead.
+
+## How do the serial number, IMEI and manual ID differ?
+
+These identifiers serve different purposes and should not be substituted merely because a form rejects an entry. The serial number identifies the Apple product, the IMEI identifies cellular equipment, and the manual ID points to repair instructions. Read the field label before copying a value from the phone or document.
+
+| Identifier or check | Purpose | What it does not establish |
+| --- | --- | --- |
+| Apple Serial Number | Match the product to a support or parts request | Which component caused a symptom |
+| 15-digit IMEI | Identify cellular equipment where requested | A repair procedure or part number |
+| Repair manual ID | Identify the relevant manual | Ownership or individual device identity |
+| Free basic TAC lookup | Identify the device family from the IMEI prefix | Parts stock or repair eligibility |
+| Paid warranty report | Review available coverage fields | Approval of a self-service parts order |
+
+Keep an order reference separate as well: it identifies the transaction you have already placed. A successful identifier lookup is not an order confirmation. Check the seller's actual confirmation before assuming a part has been purchased, reserved or shipped.
+
+## How do you prepare the identifiers and repair documents?
+
+Create a small preparation record containing the current model, requested device identifier, manual title and intended repair. Cross-check those items before placing an order. If the phone was replaced previously, use its current identity and retain any supporting paperwork rather than copying an old number from an unrelated box.
+
+**1. Copy the current identity.** In **Settings > General > About**, record the model and serial number. Apple's [identifier guide](https://support.apple.com/en-us/108037) explains alternatives such as original packaging or your Apple Account when the phone cannot be used. Check that the record matches this device.
+
+**2. Keep the IMEI available separately.** Scroll in About or use `*#06#` where supported. SIM-tray and back-case markings vary by model; some iPhones have no engraved IMEI. Do not enter EID, MEID or a guessed combination of IMEI and IMEI2 into a 15-digit field.
+
+**3. Open the matching manual.** Follow the manual link from Apple's Self Service Repair page. Read the introduction and the procedure for the intended repair. Apple places the repair manual ID in the introduction; it is not a code produced by an IMEI checker.
+
+**4. Review the complete repair requirement.** Check the listed tools, materials and any finishing software before ordering. Apple identifies Repair Assistant and System Configuration as postrepair tools and says the manual indicates when one is recommended. A parts purchase is only one stage of the process.
+
+**5. Confirm the transaction separately.** Keep the order confirmation and contact the store about that order. If coverage is the unresolved question, review it separately before choosing a repair route. Avoid buying repeated IMEI reports to resolve a checkout or shipping problem.
+
+## Frequently Asked Questions
+
+The useful distinction is between identifying the device, identifying the repair instructions and completing a parts transaction. Each has its own evidence. These answers help you prepare the right details without assuming that a serial-number result proves compatibility, confirms an order or substitutes for the checks in the repair manual.
+
+### Is my serial number enough to order an iPhone repair part?
+
+Do not assume it is sufficient. Start with the correct model and repair manual, then follow the official store's requirements for the selected part. Keep the requested device identifier ready, but also review the tools and finishing steps needed for the intended repair before placing the order.
+
+### Is the repair manual ID the same as my IMEI?
+
+No. The repair manual ID identifies the document, while the IMEI identifies cellular equipment. Apple directs readers to the manual introduction for its ID. Keep the manual title and ID together, and copy the device's own identifier only when the ordering form specifically requests it.
+
+### Does an expired warranty mean Self Service Repair is available?
+
+No. Warranty expiry and availability of a particular repair option are different questions. Check the current official options for your model and location rather than inferring eligibility from a date. A warranty report does not confirm parts inventory, your repair skills or the suitability of a proposed procedure.
+
+### Can an IMEI report finish or unlock a replacement part?
+
+No. A report retrieves its stated device information; it does not perform a repair's software steps or remove Find My / Activation Lock. Follow the relevant manual and official finishing instructions. Do not interpret a clean blacklist or SIM Lock result as approval of a replacement component.
+
+## What should you check before paying for a report?
+
+Identify the unresolved question before spending money: model identity, coverage, parts ordering and repair completion require different evidence. Start with the manual and store for the repair itself. For a separate device-record question, review the [IMEIHub service catalog](https://imeihub.net/services.php), which distinguishes free basic lookup from paid reports.
+ARTICLE_20261202_1
+    ],
+    [
+        'slug' => 'samsung-tablet-imei-check-battery-protection-charge-limit',
+        'title' => 'Samsung Tablet IMEI Check: Why Does Charging Stop at 80% or 85%?',
+        'meta_title' => 'Samsung Tablet IMEI Check: 80% or 85% Charge Limit',
+        'excerpt' => 'Check Galaxy tablet Battery protection before assuming a fault. Match the model and One UI version, compare the selected limit and test charging separately.',
+        'date' => '2026-12-02',
+        'tag' => 'Samsung',
+        'body' => <<<'ARTICLE_20261202_2'
+A Samsung tablet IMEI check cannot read the charging limit selected on your device. If charging consistently stops at 80% or 85%, inspect Battery protection in Settings before assuming a fault. Record the exact Galaxy model and software version, compare the displayed setting with the stopping point, and test charging separately.
+
+**Key takeaways**
+
+- Use **Settings > About tablet** for the model; check **Software information** for the installed One UI version.
+- Open **Settings > Battery > Battery protection** where available; names and options vary by software and model.
+- A displayed charging percentage is not a measurement of remaining battery health.
+- Cellular IMEI checks require **15 digits**. Wi-Fi-only tablets use model and serial information instead.
+- Free basic lookup and paid Samsung status reports do not read your selected charging limit.
+
+## Why should you check Battery protection first?
+
+A repeatable stopping point can be a charging setting rather than a failed battery. Compare the percentage with the protection mode displayed on the tablet. If they match, investigate that setting first; if they do not, preserve the observation and continue with charging troubleshooting rather than declaring the hardware healthy.
+
+Samsung's [80% or 85% charging guide](https://www.samsung.com/us/support/troubleshoot/TSG10013504/) specifically includes phones and tablets. It explains that Battery protection can impose a limit and provides the Settings path for changing the option or turning it off. Check the options actually offered on your device.
+
+For example, “stops at 85% every time with protection enabled” is a more useful support description than “the IMEI is clean but the battery is broken.” The first statement contains a repeatable symptom and a relevant setting; the second combines an unrelated report with an unconfirmed diagnosis.
+
+## Why do different Galaxy devices show different limits?
+
+Battery protection options depend on the model and installed software, so another Galaxy device's screenshot is not a reliable instruction for yours. Identify the actual menu and selected mode. Distinguish a fixed limit from a mode that changes charging behavior around sleep rather than expecting every device to stop identically.
+
+Samsung's [One UI 6.1 explanation](https://www.samsung.com/sg/support/mobile-devices/galaxy-battery-protection-feature-in-one-ui-6-1/) describes Maximum at 80% and earlier protection behavior at 85%, with model variation. It also distinguishes Basic and Adaptive behavior. Treat that as version-specific guidance, not a promise that every later tablet has exactly those same options.
+
+| Evidence | What it tells you | What it cannot prove |
+| --- | --- | --- |
+| Battery percentage | Current displayed charge level | Remaining original battery capacity |
+| Battery protection menu | Selected charging behavior | Overall hardware condition |
+| About tablet and software information | Model and installed version | The setting selected on another tablet |
+| Free basic IMEI/TAC lookup | Cellular device family | Live battery level or charge limit |
+| Paid Samsung Info + Knox Guard | Available returned device-status fields | Battery health or charger performance |
+
+The [IMEIHub service catalog](https://imeihub.net/services.php) lists the paid Samsung report separately from free basic lookup. Neither replaces reading the tablet's own menu. A lookup also does not remove a carrier SIM Lock or an account lock.
+
+## How can you test whether the limit explains the stopping point?
+
+Record the original setting, change only the relevant charging option if you want a comparison, and observe whether charging passes the previous limit. Keep the same charger and cable for that comparison. The result tests one explanation; it does not certify battery condition or rule out every other charging issue.
+
+**1. Identify the tablet.** Open **Settings > About tablet** and record the model and serial number. Samsung's [identifier guide](https://www.samsung.com/uk/support/how-to-find-the-model-and-serial-number/) documents this route. For a Wi-Fi-only model, the absence of a cellular IMEI is expected and does not disable battery settings.
+
+**2. Record the software and menu.** Check Software information for the One UI version. Open Battery settings and locate Battery protection or search Settings for that name. Note the selected mode and any displayed limit; avoid assuming an older guide matches the current menu.
+
+**3. Make one controlled comparison.** If the tablet offers the setting and you want to test full charging, change or temporarily disable protection using Samsung's instructions. Note what you changed so you can restore your preferred mode afterwards. Do not reset the entire tablet for this comparison.
+
+**4. Observe the actual result.** Record the initial percentage, selected option and whether charging passes the old limit. If it does, the selected limit is supported as an explanation for the earlier stopping point. That observation is not a battery-capacity test.
+
+**5. Escalate a different symptom.** If it still stops unexpectedly, will not charge at all or reports an error, use [Samsung Support](https://www.samsung.com/us/support/) with your model, software version and test notes. A warranty field alone does not establish the cause or approve a repair.
+
+## Frequently Asked Questions
+
+A charging cap, a battery-health estimate and an IMEI report describe different things. The questions below help separate them before choosing a next step. Use the tablet's actual settings and observed behavior as evidence, then consult Samsung for symptoms that the selected protection mode does not explain.
+
+### Does charging to 85% mean my tablet battery has 85% health?
+
+No. The displayed charge level and a configured charging limit do not measure how much original battery capacity remains. Check Battery protection to see whether 85% is intentional. Assessing battery condition requires different evidence; an IMEI lookup cannot turn that percentage into a health measurement.
+
+### Why does my Galaxy tablet stop at 80% instead of 85%?
+
+The available protection behavior can differ with software and model. Samsung documents 80% and 85% limits in different versions of its guidance. Read the selected option on your tablet and record the One UI version rather than assuming the difference means the battery has deteriorated.
+
+### Can a Wi-Fi tablet use Battery protection without an IMEI?
+
+A cellular IMEI is not a prerequisite for a battery setting. Identify a Wi-Fi-only tablet by its model and serial number, then check the settings supported by that model and software. Do not enter its serial number into an IMEI form to try to enable charging features.
+
+### Will a paid IMEI report show my selected charging limit?
+
+Do not purchase a device-status report expecting it to read your current Battery protection setting. That is an on-device check. Use the paid service's stated fields to decide whether it answers a separate question, and inspect the tablet itself for charging behavior and settings.
+
+## What is the most useful next step?
+
+Compare the stopping percentage with the protection setting on the actual tablet, then record a controlled charging test if needed. For a cellular tablet whose identity remains unclear, use the [IMEIHub basic lookup](https://imeihub.net/). Keep battery diagnosis and any paid device-status enquiry separate so each check answers the right question.
+ARTICLE_20261202_2
+    ],
+    [
         'slug' => 'iphone-imei-check-wired-external-display',
         'title' => 'iPhone IMEI Check: Will a Cable Connect It to a Monitor?',
         'meta_title' => 'iPhone IMEI Check: Wired Monitor Compatibility',
