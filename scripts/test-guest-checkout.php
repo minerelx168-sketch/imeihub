@@ -18,6 +18,15 @@ $exp=time()+100;$_COOKIE['imeihub_analytics']=$exp.'.'.hash_hmac('sha256','analy
 gcheck(ih_analytics_context(['consent'=>'granted','client_id'=>'123.456','session_id'=>'123'])!==null,'signed consent accepted');
 gcheck(ih_analytics_context(['consent'=>'granted','client_id'=>'name@example.test','session_id'=>'123'])===null,'PII client ID rejected');
 gcheck(ih_analytics_context(['consent'=>'denied','client_id'=>'123.456','session_id'=>'123'])===null,'denied consent rejected');
+$at=ih_attribution_next(['landing_path'=>'/articles/carrier-check','utm_source'=>'chatgpt.com','utm_medium'=>'referral','imei'=>'490154203237518','email'=>'fixture@example.test'],null,1000);
+gcheck(!isset($at['imei'])&&!isset($at['email']),'attribution allowlist strips personal data');
+gcheck(ih_attribution_next(['landing_path'=>'/service.php'],$at,2000)===$at,'direct return preserves source and expiry');
+$new=ih_attribution_next(['utm_source'=>'google','gclid'=>'click_test'],$at,2000);gcheck($new['captured_at']===2000&&$new['utm_source']==='google','new campaign replaces attribution');
+$cookie=ih_attribution_sign($at);gcheck(ih_attribution_read($cookie,1001)===$at,'signed attribution round trip');
+gcheck(ih_attribution_read($cookie.'x',1001)===null,'cookie tamper fails closed');
+gcheck(ih_attribution_read($cookie,1000+30*86400)===null,'attribution expires after 30 days');
+gcheck(ih_attribution_clean(['landing_path'=>'/guest-order.php','utm_source'=>'490154203237518','referrer_host'=>'name@example.test'])===[],'private paths and identifiers rejected');
+gcheck(ih_consent_expiry($_COOKIE['imeihub_analytics'],$exp)===0,'consent expires');
 if(in_array('--database',$argv,true)){
  $cfg=require __DIR__.'/../includes/config.php';if($cfg['db']['name']!=='imei_guest_test')throw new RuntimeException('Dedicated imei_guest_test database required');
  foreach(['GUEST_CHECKOUT_ENABLED=true','WHOP_ENABLED=true','WHOP_API_KEY=test-only','WHOP_WEBHOOK_SECRET=test-only','WHOP_MODE=live','APP_URL=https://imeihub.net','IMEI_API_KEY=test-only','GUEST_CRYPTO_ENABLED=true','GUEST_CRYPTO_ADDRESS=0x9999999999999999999999999999999999999999','GA4_ENABLED=true','GA4_SERVER_ENABLED=true','GA4_MP_API_SECRET=test-only','RESEND_API_KEY=test-only']as$env)putenv($env);

@@ -59,7 +59,7 @@ Official protocol references: https://developers.google.com/analytics/devguides/
 
 - PHP syntax and JS syntax checks.
 - `php scripts/test-guest-checkout.php` for pure cases, and `--database` using **only** `DB_NAME=imei_guest_test` initialized from the schema (change its `USE imei_checker` to the test database when loading). Test transports are mocked; no payments, supplier orders, analytics events or emails are sent externally.
-- Dedicated database suite: 44 checks covering tampering, isolated guest creation, binding/amount checks, duplicates/refunds/disputes, supplier crash and concurrent submission, crypto verification, member ledger gates, consent and analytics/notification claims.
+- Dedicated database suite: 52 checks covering tampering, isolated guest creation, binding/amount checks, duplicates/refunds/disputes, supplier crash and concurrent submission, crypto verification, member ledger gates, consent and analytics/notification claims.
 - Existing Whop and native crypto suites, plus funding DOM regression.
 - `NODE_PATH=... node scripts/test-guest-ui.cjs` (happy-dom): retry key, private receipt, safe result rendering, consent gating, measurement ID separation and absence of identifiers in tag payloads.
 - Native Chromium visual/focus tests are blocked by the execution environment's Unix-socket restriction. DOM tests do not substitute for real mobile layout/accessibility testing.
@@ -70,3 +70,15 @@ Official protocol references: https://developers.google.com/analytics/devguides/
 Inspect `guest_orders` with `payment_status='review'` or `fulfillment_status IN ('review','submitting')`, and `last_error`. Check `guest_notifications` / `imeihub_ga4_events` for `uncertain`. Do not blindly re-submit suppliers, re-send analytics or overwrite balances. Recover the supplier order/result or refund through the original provider after reconciliation.
 
 Disable `GUEST_CHECKOUT_ENABLED` to stop new guest orders while keeping workers, secret and all data for existing customers. Disable `GA4_SERVER_ENABLED` independently if measurement needs repair. Do not restore an old database after collecting payments, delete invoice history, or reopen bare-TxID legacy claiming. Member wallet tables are not migrated by the guest feature.
+
+## Customer cookies (2026-12-03 addition)
+
+Cookie collection is prepared for owner deployment, not active on the live site through this draft. Enable `GA4_ENABLED=true` and configure `GUEST_CHECKOUT_SECRET` before accepting consent; server purchases also need the IMEIHub Measurement Protocol secret. Do not substitute the iUnlockMobile secret.
+
+- Explicit Allow is required before the Google tag loads. Signed consent and first-party attribution expire in 30 days, with Secure, HttpOnly, SameSite=Lax, host-only cookies.
+- Supported attribution: public landing path, referrer hostname, UTM source/medium/campaign/content/term and gclid/gbraid/wbraid. Unknown fields, private paths, email syntax and 15-digit identifiers are rejected. These fields stay in signed first-party cookies/order context; no Ads upload is introduced.
+- Direct revisits and repeated campaign tags retain original attribution/expiry. A new campaign replaces it, bounded by consent expiry. Consent refresh on navigation requires an existing valid signed cookie; it cannot silently create new consent.
+- GA cookies are configured with `cookie_expires=2592000`, `cookie_update=false`. Local consent expires after 30 days as well.
+- Decline disables GA, removes `_ga`/`_ga_*`, expires consent/attribution cookies and clears associated unsent purchase contexts. Necessary guest/member cookies remain intact.
+- `privacy.php` and the banner disclose these behaviors. No deployed privacy page was changed by this draft.
+- Eight additional PHP cases cover tampering, retention, expiry, campaign replacement and data allowlisting; browser DOM checks include opt-out cookie removal.
