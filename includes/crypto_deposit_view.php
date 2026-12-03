@@ -1,10 +1,12 @@
 <?php
 declare(strict_types=1);
-header('Cache-Control: no-store');
-layout_head('Crypto deposit · IMEIHub','Deposit USDT or USDC on BNB Smart Chain for IMEI report credit.');
+$cryptoEmbedded = $cryptoEmbedded ?? false;
+if (!$cryptoEmbedded) header('Cache-Control: no-store');
+if (!$cryptoEmbedded) layout_head('Crypto deposit · IMEIHub','Deposit USDT or USDC on BNB Smart Chain for IMEI report credit.');
 ?>
-<section class="container container--narrow" style="max-width:600px;padding:32px 16px">
-<p><a href="/topup.php">← All payment methods</a></p>
+<?php if (!$cryptoEmbedded): ?><link rel="stylesheet" href="/assets/funding.css"><?php endif; ?>
+<section class="ih-crypto-body<?= $cryptoEmbedded ? '' : ' ih-funding' ?>"<?= $cryptoEmbedded ? '' : ' style="max-width:600px;margin:0 auto;padding:32px 16px"' ?>>
+<?php if (!$cryptoEmbedded): ?><p><a href="/topup.php">← All payment methods</a></p><?php endif; ?>
 <h1>Deposit crypto</h1>
 <p>USDT / USDC · BNB Smart Chain (BEP-20) only</p>
 <form id="deposit-create">
@@ -18,6 +20,7 @@ layout_head('Crypto deposit · IMEIHub','Deposit USDT or USDC on BNB Smart Chain
 <section id="deposit-details" hidden>
 <h2 id="deposit-heading" tabindex="-1">Transfer details</h2>
 <p id="deposit-state" role="status" aria-live="polite"></p>
+<p class="ih-scan-note">Automatic transfer detection stays active after you close this window. Credit appears only after on-chain verification. A transaction ID is optional.</p>
 <div id="deposit-instructions">
 <div id="deposit-qr" aria-label="Receiving address QR code"></div>
 <p>Send exactly <strong id="deposit-exact"></strong> <span id="deposit-asset"></span> on BEP-20.</p>
@@ -36,6 +39,7 @@ Suggested withdrawal amount: <strong id="gross-withdrawal"></strong>. Verify the
 </form>
 <p><strong>Do not send again while checking.</strong> <a href="/contact.php">Contact support</a> if the payment needs review.</p>
 <p><a id="deposit-explorer" rel="noopener noreferrer" target="_blank" hidden>View transaction on BscScan</a></p>
+<p><a href="/dashboard.php" id="deposit-wallet" hidden>View updated wallet →</a></p>
 <button id="another-deposit" type="button" hidden>Start another deposit</button>
 </section>
 <p id="deposit-error" role="alert"></p>
@@ -44,7 +48,8 @@ Suggested withdrawal amount: <strong id="gross-withdrawal"></strong>. Verify the
 <script>
 (()=>{
  const $=id=>document.getElementById(id), storageKey='imeihub_crypto_'+<?= json_encode((int)$user['id']) ?>;
- let deposit=null,busy=false,timer=null,idem=null;
+ let deposit=null,busy=false,timer=null;
+ const referenceParam=<?= json_encode($cryptoEmbedded ? 'deposit' : 'id') ?>;
  function message(s){$('deposit-error').textContent=s;}
  function fee(){if(!deposit?.amount)return;const v=Number($('withdrawal-fee').value);$('gross-withdrawal').textContent=Number.isFinite(v)&&v>=0?(Number(deposit.amount)+v).toFixed(4):'—';}
  function render(d){
@@ -56,11 +61,11 @@ Suggested withdrawal amount: <strong id="gross-withdrawal"></strong>. Verify the
   $('deposit-instructions').hidden=!d.amount||!['pending','confirming'].includes(d.status)||Date.now()>Date.parse(d.expiresAt);
   $('deposit-exact').textContent=d.amount||'—';$('deposit-asset').textContent=d.token;$('deposit-address').textContent=d.address;
   $('deposit-check').hidden=['credited','review'].includes(d.status);
-  $('another-deposit').hidden=d.status!=='credited';
+  $('another-deposit').hidden=d.status!=='credited';$('deposit-wallet').hidden=d.status!=='credited';
   if(d.explorerUrl){$('deposit-explorer').href=d.explorerUrl;$('deposit-explorer').hidden=false;}
   if(d.amount){const qr=qrcode(0,'M');qr.addData(d.address);qr.make();$('deposit-qr').innerHTML=qr.createSvgTag({cellSize:4,margin:8,scalable:true});$('deposit-qr').style.maxWidth='220px';}
   fee();sessionStorage.setItem(storageKey,JSON.stringify({reference:d.reference}));
-  const url=new URL(location.href);url.searchParams.set('id',d.reference);history.replaceState(null,'',url);
+  const url=new URL(location.href);url.searchParams.set(referenceParam,d.reference);history.replaceState(null,'',url);
   clearTimeout(timer);if(['pending','confirming'].includes(d.status))timer=setTimeout(()=>command('status',{reference:d.reference}),5000);
  }
  async function command(action,values){
@@ -73,9 +78,9 @@ Suggested withdrawal amount: <strong id="gross-withdrawal"></strong>. Verify the
  $('deposit-check').onsubmit=e=>{e.preventDefault();command('check',{reference:deposit.reference,txid:$('deposit-tx').value.trim()});};
  for(const[name,field]of[['copy-amount','amount'],['copy-address','address']])$(name).onclick=async()=>{try{await navigator.clipboard.writeText(deposit[field]);message('Copied.');}catch(e){message('Copy failed. Select and copy the displayed value.');}};
  $('withdrawal-fee').oninput=fee;
- $('another-deposit').onclick=()=>{sessionStorage.removeItem(storageKey);sessionStorage.removeItem(storageKey+'_create');location.href='/topup/crypto.php';};
- let ref=new URL(location.href).searchParams.get('id');try{ref??=JSON.parse(sessionStorage.getItem(storageKey))?.reference;}catch(e){}
+ $('another-deposit').onclick=()=>{sessionStorage.removeItem(storageKey);sessionStorage.removeItem(storageKey+'_create');const url=new URL(location.href);url.searchParams.delete(referenceParam);location.href=url.href;};
+ let ref=new URL(location.href).searchParams.get(referenceParam);try{ref??=JSON.parse(sessionStorage.getItem(storageKey))?.reference;}catch(e){}
  if(ref)command('status',{reference:ref});
 })();
 </script>
-<?php layout_foot(); ?>
+<?php if (!$cryptoEmbedded) layout_foot(); ?>

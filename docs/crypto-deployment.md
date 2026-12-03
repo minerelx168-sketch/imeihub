@@ -4,9 +4,9 @@ This extends the Whop draft with the native crypto flow from `unlockservice` mai
 
 ## Customer flow
 
-1. Choose Crypto on the top-up page and enter $1–$3,000 plus USDT or USDC (Binance-Peg).
+1. Choose the Cryptocurrency card on the top-up page; its accessible popup opens. Enter $1–$3,000 plus USDT or USDC (Binance-Peg).
 2. The server creates an owned invoice and snapshots the receiving address, token contract, chain, confirmation requirement and seven-day payment window.
-3. The page displays a locally generated receiving-address QR, copy controls and a four-decimal transfer amount, such as `25.0037`. Keep all four decimals. The QR encodes the address; the displayed token/network/amount must still be selected in the wallet.
+3. The popup displays a locally generated receiving-address QR, copy controls and a four-decimal transfer amount, such as `25.0037`. Keep all four decimals. The QR encodes the address; the displayed token/network/amount must still be selected in the wallet.
 4. “I have deposited my funds” checks status. A transaction ID is optional. The worker discovers transfers even after the browser closes; the page polls stored status.
 5. Credit equals actual received tokens floored to cents: `24.7137` tokens credits `$24.71`, with no website fee or legacy Binance bonus. The fee helper explains the amount to withdraw when an exchange deducts its withdrawal fee.
 
@@ -84,3 +84,13 @@ Rollback stops new requests with `CRYPTO_DEPOSITS_ENABLED=false`; keep the worke
 The vendor QR library is `qrcode-generator` 2.0.4 (MIT), bundled locally with its license; no receiving address is sent to a remote QR service. No Telegram/email alert integration or admin review UI is added by this draft; monitor the durable review queue and worker exit status.
 
 References: source `docs/crypto-deposits.md`, `lib/payment-codes.ts`, `lib/payment-chain-provider.ts`, `lib/payment-verification.ts`; [BNB JSON-RPC endpoint limitations](https://docs.bnbchain.org/bnb-smart-chain/developers/json_rpc/json-rpc-endpoint/).
+
+## Funding page UI checks
+
+The funding page now displays separate Card, Apple Pay, Google Pay, Bank/local and Cryptocurrency cards when Whop and native crypto are enabled. Whop cards are presentation groups for the same checkout, not promises that each method is available for every customer. Selecting a group preserves the same idempotent quote for a given user/amount. Only configured provider methods are rendered; disabled providers are not shown as payable.
+
+The crypto popup reuses the standalone deposit view, supports Escape/close and preserves its invoice on reopening. The server worker remains responsible for automatic discovery; opening or closing the popup never grants credit or starts a second deposit. The standalone `/topup/crypto.php?id=...` route is preserved. The funding page resumes an invoice with `?deposit=...`.
+
+To run the mocked browser checks, install Playwright in the development environment and run `node scripts/test-funding-ui.cjs` with PHP available on PATH. Optional `PHP_BINARY` and `CHROMIUM_PATH` specify local runtimes. No real payment endpoint is called by these tests.
+
+On environments without browser execution, `FUNDING_DOM_ONLY=1 node scripts/test-funding-ui.cjs` uses the development-only `happy-dom` dependency to verify interactions with mocked payments. This does not validate painted layout, native keyboard focus, or real wallet eligibility. The DOM mode, PHP lint and pure payment tests passed for the UI revision. The full Chromium run was blocked by the execution environment's Unix-socket policy; browser/mobile visual acceptance remains pending before deployment.
