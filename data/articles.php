@@ -10616,7 +10616,7 @@ ARTICLE_20261004_2,
         'title' => 'iPhone Serial Number Check: Is It in an Apple Service Program?',
         'meta_title' => 'iPhone Serial Number Check for Service Programs',
         'excerpt' => 'Use an iPhone serial number check to investigate Apple service-program eligibility. Learn what the result means and why warranty status is separate.',
-        'date' => '2026-10-03',
+        'date' => '2026-12-03',
         'tag' => 'iPhone',
         'body' => <<<'ARTICLE_20261003_1'
 An **iPhone serial number check** can be the final eligibility step for some Apple service programs, but only when Apple provides a checker for that specific program. A general model or warranty lookup cannot automatically tell you that every repair campaign applies. You must first match the exact iPhone model and symptom to an active Apple program, then use Apple's program page or support process to confirm the individual device.
@@ -10775,7 +10775,7 @@ ARTICLE_20261003_1,
         'title' => 'Blacklisted iPhone: Can It Work in Another Country?',
         'meta_title' => 'Blacklisted iPhone: Will It Work Abroad?',
         'excerpt' => 'A blacklisted iPhone may remain blocked abroad when networks share IMEI data. Learn why results vary and what to check before travel, sale, or export.',
-        'date' => '2026-10-03',
+        'date' => '2026-12-03',
         'tag' => 'iPhone',
         'body' => <<<'ARTICLE_20261003_2'
 A **blacklisted iPhone** may remain blocked in another country because participating mobile networks share lost-or-stolen IMEI data. It is unsafe to assume that crossing a border, inserting a foreign SIM, or installing a travel eSIM will make the device eligible for cellular service. At the same time, blacklist participation and update timing can vary between operators, so one successful connection is not proof that the IMEI is clean worldwide.
@@ -10936,7 +10936,7 @@ ARTICLE_20261003_2,
         'title' => 'IMEI Checker Online for Smartwatches: What Can It Verify?',
         'meta_title' => 'IMEI Checker Online for Smartwatches',
         'excerpt' => 'Use an IMEI checker online for a cellular smartwatch. Learn what Apple Watch and Galaxy Watch identifiers reveal, and what carriers must confirm.',
-        'date' => '2026-10-02',
+        'date' => '2026-12-03',
         'tag' => 'Guide',
         'body' => <<<'ARTICLE_20261002_1'
 An **IMEI checker online** can help identify a cellular smartwatch before you buy it, activate it, or order a carrier plan. The important word is *cellular*: many Bluetooth- or Wi-Fi-only watches have no IMEI because they do not connect directly to a mobile network. A useful check therefore begins by confirming which identifier the watch should have, then separates basic device identification from carrier, blacklist, account-lock, and warranty questions.
@@ -11068,7 +11068,7 @@ ARTICLE_20261002_1,
         'title' => 'Blacklisted iPhone: Does the Block Follow the SIM Card?',
         'meta_title' => 'Blacklisted iPhone: Does the Block Follow the SIM?',
         'excerpt' => 'A blacklisted iPhone remains tied to its IMEI, not the SIM. Learn what happens when you swap SIMs, move your line, suspend service, or correct a report.',
-        'date' => '2026-10-02',
+        'date' => '2026-12-03',
         'tag' => 'iPhone',
         'body' => <<<'ARTICLE_20261002_2'
 A **blacklisted iPhone** is generally blocked by its device identifier—the IMEI—not by the removable SIM card or eSIM profile. Moving another SIM into the reported iPhone therefore does not normally make the device eligible for cellular service. Moving the affected line to a different, eligible phone is a separate action and may work after the carrier restores or transfers the line.
@@ -11202,7 +11202,7 @@ ARTICLE_20261002_2,
         'title' => 'IMEI Checker Online: Can It Confirm 5G Compatibility?',
         'meta_title' => 'IMEI Checker Online for 5G Compatibility',
         'excerpt' => 'Use an IMEI checker online to identify a phone, then verify 5G bands, carrier approval, coverage, SIM status, and plan requirements before switching.',
-        'date' => '2026-10-01',
+        'date' => '2026-12-03',
         'tag' => 'Guide',
         'body' => <<<'ARTICLE_20261001_1'
 An **IMEI checker online** can identify the phone model associated with an IMEI and may help you start a 5G compatibility check. It cannot, by itself, guarantee that the phone will connect to every carrier's 5G network. Model identity is only one layer: the exact regional variant, supported radio bands, carrier approval, SIM or eSIM setup, plan, software and local coverage also matter.
@@ -11382,7 +11382,7 @@ ARTICLE_20261001_1,
         'title' => 'Blacklisted iPhone Trade-In: Will a Carrier Accept It?',
         'meta_title' => 'Blacklisted iPhone Trade-In: Is It Eligible?',
         'excerpt' => 'A blacklisted iPhone may be rejected for trade-in. Learn how lost-or-stolen status, ownership, Find My, financing, and program terms affect eligibility.',
-        'date' => '2026-10-01',
+        'date' => '2026-12-03',
         'tag' => 'iPhone',
         'body' => <<<'ARTICLE_20261001_2'
 A **blacklisted iPhone** may be rejected by a carrier or retailer's trade-in program, especially when the IMEI is recorded as lost or stolen. Acceptance is not universal: each program applies its own eligibility rules, checks and promotional terms. A quoted value online can change or disappear after the company inspects the phone and validates its identifiers.
@@ -11567,7 +11567,7 @@ ARTICLE_20261001_2,
         'title' => 'Samsung Tab A IMEI: Does a Factory Reset Change It?',
         'meta_title' => 'Samsung Tab A IMEI After a Factory Reset',
         'excerpt' => 'Learn why a factory reset does not normally change a Samsung Tab A IMEI, what the reset erases, and when hardware service can explain a new number.',
-        'date' => '2026-09-30',
+        'date' => '2026-12-03',
         'tag' => 'Samsung',
         'body' => <<<'ARTICLE_20260930_1'
 A **Samsung Tab A IMEI** does not normally change when you perform a factory reset. The reset removes personal information, downloaded apps, accounts and device settings, while the IMEI is a manufacturer-assigned identifier for the tablet's cellular hardware. After setup, the same cellular Galaxy Tab A should display the same IMEI it used before the reset.
@@ -11721,7 +11721,7 @@ ARTICLE_20260930_1,
         'title' => 'iPhone Serial Number Check: Can It Reveal Water Damage?',
         'meta_title' => 'iPhone Serial Number Check for Water Damage',
         'excerpt' => 'An iPhone serial number check cannot reveal water damage. Learn what Apple\'s liquid indicator shows, what coverage means, and how to inspect safely.',
-        'date' => '2026-09-30',
+        'date' => '2026-12-03',
         'tag' => 'iPhone',
         'body' => <<<'ARTICLE_20260930_2'
 An **iPhone serial number check** cannot tell you whether the phone has been exposed to water or another liquid. A serial lookup can identify the device and show available coverage information, but it does not inspect the Liquid Contact Indicator, corrosion, seals, cameras, speakers or charging port. A recognized serial number and active coverage are not proof that an iPhone is free from liquid damage.
@@ -11878,7 +11878,7 @@ ARTICLE_20260930_2,
         'title' => 'IMEI Checker Online: Can It Detect a Cloned IMEI?',
         'meta_title' => 'IMEI Checker Online: Can It Detect a Clone?',
         'excerpt' => 'Learn when an IMEI checker online may flag a cloned IMEI, why a normal result is not proof of uniqueness, and what to verify with a carrier.',
-        'date' => '2026-09-29',
+        'date' => '2026-12-03',
         'tag' => 'Guide',
         'body' => <<<'ARTICLE_20260929_1'
 An **IMEI checker online** may reveal that an identifier has been reported as duplicated, but it cannot prove that an IMEI is unique simply because the result looks normal. A copied IMEI can still pass a 15-digit format check, identify the expected model and return an ordinary status until a carrier or database contributor has detected and reported multiple devices using it.
@@ -12006,7 +12006,7 @@ ARTICLE_20260929_1,
         'title' => 'iPhone Serial Number Check: Can It Prove the Phone Was Refurbished?',
         'meta_title' => 'iPhone Serial Number Check: Was It Refurbished?',
         'excerpt' => 'Learn why an iPhone serial number check cannot prove refurbishment, what Apple Certified Refurbished means, and which evidence to verify instead.',
-        'date' => '2026-09-29',
+        'date' => '2026-12-03',
         'tag' => 'iPhone',
         'body' => <<<'ARTICLE_20260929_2'
 An **iPhone serial number check** can help identify the device and inspect available coverage information, but it cannot by itself prove whether an iPhone was refurbished, who refurbished it or what work was performed. “Refurbished” describes a sales and preparation process, while a serial number is a device identifier. The strongest evidence comes from the original seller's documentation, the device's on-screen identifiers, coverage records, Parts and Service History, and a physical inspection.
