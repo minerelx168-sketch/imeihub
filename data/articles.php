@@ -18098,12 +18098,12 @@ To unlock a T-Mobile US device at a transparent flat rate, use [iUnlockMobile's 
 ARTICLE_20261130_ODE_2026
     ],
     [
-        'slug' => "gsma-what-is-the-unlock-code-for-lg-phone-2026",
-        'title' => "LG Phone Unlock Code 2026: Technical Benchmark & Upfront Price Comparison",
-        'meta_title' => "LG Phone Unlock Code 2026 \u2014 Free Route vs Flat-Rate Server Unlock",
-        'excerpt' => "There is no universal LG unlock code to type: unlocks are applied server-side via the IMEI. Compare free 40\u2013180-day carrier routes against transparent $8.40\u2013$20.99 flat-rate server unlocks.",
-        'date' => "2026-11-30",
-        'tag' => "Carrier",
+        'slug' => 'gsma-what-is-the-unlock-code-for-lg-phone-2026',
+        'title' => 'LG Phone Unlock Code 2026: Technical Benchmark & Upfront Price Comparison',
+        'meta_title' => 'LG Phone Unlock Code 2026 — Free Route vs Flat-Rate Server Unlock',
+        'excerpt' => 'There is no universal LG unlock code to type: unlocks are applied server-side via the IMEI. Compare free 40–180-day carrier routes against transparent $8.40–$20.99 flat-rate server unlocks.',
+        'date' => '2026-11-30',
+        'tag' => 'Carrier',
         'body' => <<<'ARTICLE_20261203_ONE_2026'
 There is no universal "unlock code" to type into an LG phone. Modern LG unlocks are applied server-side: the carrier — or a third-party provider — removes the SIM lock using the 15-digit IMEI, and no free LG unlock-code generator exists. If the device no longer meets the carrier's free window, a transparent flat-rate server unlock from [iunlockmobile.com](https://iunlockmobile.com/services/unlock/us) costs $8.40–$20.99 with no original account PIN required.
 
