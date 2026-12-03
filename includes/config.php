@@ -54,6 +54,18 @@ return [
         'url'             => env('IMEI_API_URL', 'https://api.unlock-service.net'),
         'default_service' => env('IMEI_API_DEFAULT_SERVICE', '1'),
     ],
+    'guest' => [
+        'enabled' => filter_var(env('GUEST_CHECKOUT_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'secret' => env('GUEST_CHECKOUT_SECRET', ''),
+        'crypto_enabled' => filter_var(env('GUEST_CRYPTO_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'crypto_address' => env('GUEST_CRYPTO_ADDRESS', ''),
+    ],
+    'analytics' => [
+        'enabled' => filter_var(env('GA4_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'measurement_id' => env('GA4_MEASUREMENT_ID', 'G-FLX8X5L00G'),
+        'server_enabled' => filter_var(env('GA4_SERVER_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'secret' => env('GA4_MP_API_SECRET', ''),
+    ],
     'google' => [
         'client_id'     => env('GOOGLE_CLIENT_ID', ''),
         'client_secret' => env('GOOGLE_CLIENT_SECRET', ''),

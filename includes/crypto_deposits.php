@@ -66,6 +66,11 @@ function cd_create(int $uid,int $cents,string $token,string $key,?callable $rpc=
     if($cents<100||$cents>300000||!isset(CD_TOKENS[$token])||!preg_match('/^[A-Za-z0-9_-]{16,80}$/D',$key))throw new InvalidArgumentException('Invalid deposit request');
     $dest=strtolower($cfg['address']);
     if(!preg_match('/^0x[0-9a-f]{40}$/D',$dest)||$dest==='0x'.str_repeat('0',40))throw new RuntimeException('Receiving address unavailable');
+    // A guest-only address must never subsequently become a member deposit route.
+    $guest=(require __DIR__.'/config.php')['guest'];
+    if($dest===strtolower($guest['crypto_address']))throw new RuntimeException('Address reserved for guest payments');
+    try{$q=db()->prepare('SELECT 1 FROM guest_crypto_invoices WHERE destination=? LIMIT 1');$q->execute([$dest]);if($q->fetchColumn())throw new RuntimeException('Address reserved by guest history');}
+    catch(PDOException $e){if($e->getCode()!=='42S02')throw $e;}
     // One route lock serializes allocation permanently, including retries from another user.
     $db=db();$lock='cd-route:'.substr(hash('sha256',$dest.CD_TOKENS[$token]),0,45);
     $q=$db->prepare('SELECT GET_LOCK(?,0)');$q->execute([$lock]);

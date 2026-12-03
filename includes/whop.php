@@ -149,6 +149,11 @@ function whop_settle(string $paymentId, ?callable $retrieve = null): void {
     try {
         $p=$retrieve ? $retrieve($paymentId) : whop_api('GET','/payments/'.$paymentId);
         if (($p['id'] ?? '') !== $paymentId) throw new RuntimeException('Wrong payment response');
+        if (($p['metadata']['integration'] ?? '') === 'imeihub-guest-v1') {
+            require_once __DIR__.'/guest_checkout.php';
+            guest_whop_settle($p);
+            return;
+        }
         if (($p['metadata']['integration'] ?? '') !== WHOP_INTEGRATION) return;
         $id=$p['metadata']['invoice_reference'] ?? '';
         $db->exec('SET TRANSACTION ISOLATION LEVEL SERIALIZABLE'); $db->beginTransaction();

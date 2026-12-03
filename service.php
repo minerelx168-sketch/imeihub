@@ -214,6 +214,9 @@ layout_head(
                 </button>
             </form>
 
+            <?php $guestCfg=(require __DIR__.'/includes/config.php')['guest']; if(!$service['free'] && $guestCfg['enabled']): ?>
+            <p><a href="/guest-checkout.php?code=<?= urlencode((string)$service['code']) ?>">Buy this report without an account</a> · Existing members can keep using the form above with their credit wallet.</p>
+            <?php endif; ?>
             <div id="result" class="result" hidden></div>
         </div>
     </section>
@@ -290,3 +293,4 @@ layout_head(
         </div>
     </section>
 <?php layout_foot(); ?>
+

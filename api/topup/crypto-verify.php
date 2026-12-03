@@ -95,7 +95,9 @@ if ($existing) {
 // Historical CREDITED requests above remain readable; uncredited legacy deposits need review.
 $newCrypto = (require __DIR__ . '/../../includes/config.php')['crypto_deposits']['enabled'];
 require_once __DIR__ . '/../../includes/crypto_deposits.php';
-if ($newCrypto || cd_has_history()) cv_fail(409, 'Use your deposit request at /topup/crypto.php. For an earlier transfer, contact support with its TxID; do not send again.');
+$guestHistory=false;
+try{$guestHistory=(bool)db()->query('SELECT 1 FROM guest_crypto_invoices LIMIT 1')->fetchColumn();}catch(PDOException $e){if($e->getCode()!=='42S02')throw $e;}
+if ($newCrypto || $guestHistory || cd_has_history()) cv_fail(409, 'Use your deposit request at /topup/crypto.php. For an earlier transfer, contact support with its TxID; do not send again.');
 
 // 2. Run the on-chain verifier.
 if ($chain === 'trc20') {

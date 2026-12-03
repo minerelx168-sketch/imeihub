@@ -139,6 +139,17 @@ $cost     = (string) $usage['cost'];
 // Wallet is now debited; arm the shutdown-refund net until we either commit a
 // SUCCESS/PROCESSING result or explicitly refund below.
 $pendingDeduct['public_id'] = $publicId;
+// Optional measurement is isolated from wallet/provider success and never changes a charge.
+try {
+    require_once __DIR__.'/../../includes/analytics.php';
+    require_once __DIR__.'/../../includes/admin.php';
+    $context=admin_is_current()?null:ih_analytics_context($body['analytics']??null);
+    if($context){
+        $visitor=hash_hmac('sha256','visitor:'.(string)($_COOKIE['imeihub_guest']??''),guest_secret());
+        db()->prepare('INSERT IGNORE INTO imeihub_ga4_member_context(public_id,context_json,visitor_hash) VALUES(?,?,?)')->execute([$publicId,json_encode($context),$visitor]);
+    }
+} catch(Throwable $e) { /* Missing measurement configuration never interrupts the existing paid path. */ }
+
 
 // Phase 2: call the provider. Map our service_code -> upstream service.
 // Entry shapes (data/service_provider_map.php):
@@ -248,3 +259,4 @@ echo json_encode([
     // Community blacklist alerts are a paid feature; suppress for free services.
     'blacklist'       => $cost > 0 ? blacklist_status($imei) : null,
 ]);
+
