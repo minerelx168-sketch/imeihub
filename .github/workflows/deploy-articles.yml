@@ -9,6 +9,7 @@ on:
       - 'data/articles.php'
       - 'article.php'
       - '.github/workflows/deploy-articles.yml'
+      - '6c151f714879aa47cb800be971c20be1.txt'
   schedule:
     - cron: '*/5 * * * *'
   workflow_dispatch:
@@ -34,6 +35,19 @@ jobs:
           fingerprint: SHA256:cW2OgKsVMq4g39d8+25lGmWZY8FmbU48GH7cyWMFcbU
           script: run
           command_timeout: 6m
+      - name: Publish IndexNow key file (static .txt)
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: 34.21.151.235
+          username: gha-article-deploy
+          key: ${{ secrets.IMEIHUB_DEPLOY_KEY }}
+          fingerprint: SHA256:cW2OgKsVMq4g39d8+25lGmWZY8FmbU48GH7cyWMFcbU
+          script: |
+            set -e
+            cd /opt/imeihub 2>/dev/null || cd /home/gha-article-deploy/imeihub 2>/dev/null || cd ~/imeihub 2>/dev/null || exit 1
+            printf '6c151f714879aa47cb800be971c20be1\n' | docker compose -f docker-compose.prod.yml exec -T app tee /var/www/html/6c151f714879aa47cb800be971c20be1.txt >/dev/null
+            echo KEY_FILE_PUBLISHED
+          command_timeout: 2m
       - name: Independently verify manifest, exact metadata and canonical live URLs
         env:
           GH_TOKEN: ${{ github.token }}
