@@ -8,6 +8,194 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'stolen-phone-kenya-block-sim-mpesa-imei',
+        'title'   => 'Phone Stolen in Kenya? Block SIM, M-PESA & IMEI (2026)',
+        'meta_title' => 'Stolen Phone Kenya: Block SIM, M-PESA & IMEI, Get Abstract',
+        'excerpt' => 'Phone stolen in Nairobi? Block the SIM and M-PESA, lock the handset, get a police abstract and learn what an IMEI can and cannot do.',
+        'date'    => '2026-12-04',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_DEC04_KE_STOLEN_PHONE'
+If your phone has just been stolen or lost in Kenya, do these in order: **block the SIM and M-PESA through your operator, lock the handset remotely, change your banking and email passwords, then report to the police with the IMEI and collect an abstract.** The first step takes one call from a borrowed phone, and it is the one that protects your money.
+
+This guide is written for people in Nairobi, Mombasa, Kisumu, Nakuru, Eldoret and everywhere in between. It also answers the question most victims search for next: **can a stolen phone be tracked or blocked by IMEI in Kenya?** The honest answer is "partly, and not by you". It reflects publicly available information as of **4 December 2026**. Customer care numbers and procedures change, so confirm them on your operator's official channels.
+
+## The First 30 Minutes: What to Do, in Order
+
+| Order | Action | Why it comes here |
+| --- | --- | --- |
+| 1 | Call your operator and block the line, M-PESA or Airtel Money, and SIM swaps | The SIM receives every bank and M-PESA code. A thief with it can reset your PINs |
+| 2 | Lock the handset remotely (Find Hub, Find My, SmartThings Find) | Keeps your data out of reach and shows the last location |
+| 3 | Change passwords for email, banking apps and social media | Your email resets every other account |
+| 4 | Report at a police station and get an OB number and abstract | Needed for insurance, SIM replacement disputes and any recovery |
+| 5 | Replace the SIM in person and reactivate mobile money | Gets your number back under your control |
+| 6 | Tell your bank, your employer's IT desk and your insurer | Stops fraud on accounts the phone could reach |
+
+## Step 1: Block the SIM and Mobile Money
+
+Borrow a phone and call your operator's customer care. Ask the agent for three things by name: **bar the line, bar mobile money, and bar SIM replacement requests** until you appear in person. Have your **ID number, full name and the phone number** ready, because the agent will verify you.
+
+| Operator | From the same network | From another line | Notes |
+| --- | --- | --- | --- |
+| **Safaricom** (prepaid) | **100** (free) | **0722 002 100** (chargeable) | Numbers as published on Safaricom's help page |
+| **Safaricom** (PostPay) | **200** (free) | **0722 002 200** (chargeable) | Email: advantage@safaricom.co.ke |
+| **Airtel Kenya** | **100** | **0733 100 100** | Reported by third-party guides. Confirm on Airtel's website or at a shop |
+| **Telkom Kenya** | Customer care from a Telkom line | See telkom.co.ke | We could not confirm a current number, so check before you rely on one |
+
+Two points people miss:
+
+- **Blocking the SIM does not block the handset.** The thief can put another SIM in the phone. The SIM block protects your number and your money, not the device.
+- **Your M-PESA PIN is not enough protection on its own.** If the SIM stays live, a thief can receive one-time codes for banking apps, loan apps and social media. That is why the line itself must be barred.
+
+Safaricom also offers a setting that stops your SIM from being swapped at an agent without you. Its fraud-awareness page gives the code as *100*100# (dial it from the line you want to protect). Set it on your replacement line once you have it.
+
+## Step 2: Lock the Handset Remotely
+
+Do this from a browser on another device. It only works if the phone was signed in to your account before it was taken.
+
+| Phone | Where to go | What to choose |
+| --- | --- | --- |
+| **Android** (Tecno, Infinix, Samsung, Xiaomi, Oppo and others) | **google.com/android/find** (Google Find Hub, formerly Find My Device) | **Secure device**. It locks the screen and signs out your Google account |
+| **Samsung** | **smartthingsfind.samsung.com** | **Lock**, and turn on offline finding if it was enabled |
+| **iPhone** | **icloud.com/find** | **Mark As Lost**. It locks the phone and suspends Apple Pay cards |
+
+Three rules that save people from making things worse:
+
+- **Lock first. Erase later, if at all.** A remote erase protects your data, but on Android it ends your ability to see the location. On an iPhone, the Activation Lock survives an erase as long as you leave the device in your account.
+- **Never remove the iPhone from your Apple Account.** Removing it switches off Activation Lock and makes the phone fully usable to whoever holds it.
+- **Ignore messages saying your phone "has been found".** Thieves send SMS and WhatsApp links that copy Apple or Google sign-in pages to capture your password and unlock the phone. Apple and Google do not ask for your password by text message.
+
+If a map shows a location, **give it to the police. Do not go there yourself.** Phone theft in Kenyan cities is often organised and sometimes violent.
+
+## Step 3: Report to the Police and Get an Abstract
+
+Go to the nearest police station and report the theft or loss. The officer records it in the **Occurrence Book (OB)** and gives you an **OB number**. Ask for a **police abstract**, which is the signed and stamped summary of your report.
+
+Take with you:
+
+- Your **national ID or passport**
+- The phone's **IMEI number** (both IMEIs for a dual-SIM phone)
+- The **make, model and colour**, plus the receipt or box if you have them
+- The **date, time and place** of the incident
+
+Guides consistently say the abstract is **free**, so do not pay a "facilitation fee" for one. Kenyan government and news sources also describe abstracts being issued at **Huduma Centres** and through a police service on **eCitizen**. Those channels have changed over time, so ask at the station or check eCitizen for the current process.
+
+You need the abstract for an **insurance claim**, for replacing documents lost with the phone, and as proof of the date you reported the device if it is later used in a crime.
+
+## How to Find Your IMEI When the Phone Is Gone
+
+You cannot dial *#06# on a phone you no longer hold. Look in these places instead:
+
+- **The original box.** The IMEI is printed on the barcode label.
+- **The receipt or warranty card.** Reputable shops write the IMEI on it.
+- **Your Google account.** Open google.com/android/find, select the phone and tap the information icon to show the IMEI.
+- **Your Apple Account.** Sign in at account.apple.com, open **Devices** and select the iPhone.
+- **Your Samsung account**, under the registered device.
+
+Once you have it, you can run it through the [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the number is valid and matches your model before you write it on a police report. One wrong digit makes the report useless.
+
+## Can a Stolen Phone Be Tracked by IMEI in Kenya?
+
+**Not by you, and not by any website or app.** An IMEI is not a GPS beacon. The only parties that can see which SIM card is currently inside a handset with a given IMEI are the **mobile network operators**, and they release that information to investigators through lawful process, not to customers at a shop counter.
+
+In practice this means:
+
+- **The police and the DCI can ask operators** which line is using your handset. That is the reason the IMEI belongs on your police report. Whether your case is followed up depends on the station and its workload.
+- **"IMEI tracker" websites, apps and social media "hackers" are scams.** No public tool can locate a phone from its IMEI. Anyone asking for a fee over Facebook, TikTok or Telegram to trace your phone is running a second theft.
+- **An IMEI check service, including ours, cannot locate a phone either.** It reports what databases say about a device. It does not report where the device is.
+
+## Can a Stolen Phone Be Blocked by IMEI in Kenya?
+
+This is the part where Kenya differs from countries with a working national register, and it is better to know the limits now.
+
+- **There is no public self-service portal** where a Kenyan consumer can enter an IMEI and have a handset switched off across all networks. We found none on the Communications Authority (CA) website as of December 2026.
+- **The CA has proposed such a system.** Its draft guidelines, reported by the Nation and Citizen Digital in 2022, described consumers reporting lost and stolen devices to law enforcement and through a CA platform, with the regulator building a blacklist shared with every operator. Public reporting does not confirm that this works as a routine consumer service today.
+- **The 2024 IMEI registration notices were quashed.** The High Court struck down the CA and KRA notices in July 2025, and the CA's appeal was reported as pending. That ruling concerned compulsory IMEI disclosure, but it leaves the wider device-management plan uncertain. Our guide to the [KRA IMEI declaration](https://imeihub.net/article/kra-imei-declaration-kenya-f88-form-guide) covers the background.
+- **Operators give mixed answers.** Some customers report being told a handset cannot be barred, and others report it being done with an abstract. Ask your operator directly, quote the IMEI and OB number, and get the answer in writing if you can.
+
+Even a successful block has two weaknesses:
+
+- **Phones leave the country.** In January 2026 the DCI reported intercepting packages bound for Uganda that held roughly 900 stolen phones. A handset barred on Kenyan networks can still work elsewhere unless the block is shared internationally.
+- **IMEIs get rewritten.** Research by the Institute for Security Studies describes technicians using "flashing" tools to change the 15-digit IMEI so a stolen phone cannot be matched to a report.
+
+So treat an IMEI block as a bonus, not a plan. **The account lock on the phone itself is the stronger defence**, because Activation Lock on iPhones and Factory Reset Protection on Android follow the device across borders.
+
+## What Each Action Protects
+
+| Action | Protects your money | Protects your data | Stops the phone being reused | Helps recovery |
+| --- | --- | --- | --- | --- |
+| SIM and M-PESA block | **Yes** | Partly | No | No |
+| Remote lock or Lost Mode | Partly | **Yes** | **Largely** | **Yes** (location) |
+| Password changes | **Yes** | **Yes** | No | No |
+| Police abstract with IMEI | No | No | No | **Yes** |
+| IMEI block by operator | No | No | Only in Kenya, if applied | No |
+
+## Getting Your Number Back
+
+- Visit an **operator shop** with your original ID. Replacing a SIM in person is safer than doing it through an agent or over the phone. Third-party guides put the Safaricom replacement fee at about KSh 100.
+- After the swap, **activate M-PESA** again from the SIM Toolkit and set a **new PIN**.
+- Check your **M-PESA statement** and bank statements for transactions made between the theft and the block. Report any you did not make to the operator and the bank immediately.
+- Review **Fuliza, M-Shwari, KCB M-PESA and loan apps** for borrowing you did not request.
+- Sign back in to **WhatsApp** with the replacement SIM. That logs the stolen phone out of your account.
+
+## Buying a Used Phone? Do Not Inherit Someone Else's Theft
+
+Every stolen phone is sold to somebody. If you are buying second-hand on Luthuli Avenue, Jiji or a social media shop, the checks below take five minutes.
+
+- **Dial** *#06# and compare the IMEI with the box, the receipt and the Settings screen. A mismatch means the IMEI has been tampered with or the box belongs to another phone.
+- **Send the IMEI by SMS to 1555**, the CA's free check, to confirm it matches the make and model on sale.
+- Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether the IMEI has been reported lost or stolen on carrier blocklists abroad. Many used phones in Kenya are imported, and a phone barred in the UK or US can be dumped here.
+- For an iPhone, check **Find My status** with an [iCloud ON / OFF check](https://imeihub.net/service.php?slug=apple-icloud-status) and the **lost flag** with an [iCloud Clean / Lost check](https://imeihub.net/service.php?slug=apple-icloud). An iPhone in Lost Mode is a brick you cannot unlock.
+- **Ask the seller to sign out in front of you** and factory reset the phone. If they cannot, walk away.
+
+A clean result on a global blacklist does **not** prove a phone was never stolen in Kenya, because Kenyan theft reports may not reach international databases. The sign-out test and a written receipt with the seller's ID number remain essential. Our guide on [how to check a stolen or blacklisted phone by IMEI](https://imeihub.net/article/how-to-check-stolen-blacklisted-phone-imei) explains each result in detail.
+
+## Prepare Before It Happens
+
+- **Write down both IMEIs today** and keep them outside the phone, for example in an email to yourself.
+- Turn on **Find Hub** (Android) or **Find My** (iPhone), and on iPhone enable **Stolen Device Protection**.
+- On Android, enable **Theft Detection Lock** and **Remote Lock** under Settings where your phone offers them.
+- Set a **SIM PIN** so the SIM cannot be used in another handset.
+- Use a **different PIN** for the phone, M-PESA and each banking app, and hide lock-screen message previews so codes cannot be read without unlocking.
+- Keep the **receipt and box**. They prove ownership if the phone is recovered.
+
+## Frequently Asked Questions
+
+**Q: Can Safaricom track my stolen phone using the IMEI?**
+A: Operators can see which SIM is being used in a handset with a given IMEI, but they do not offer this as a customer service. The information is released to investigators through lawful process, so report the theft to the police with the IMEI and OB number.
+
+**Q: Can I block my stolen phone by IMEI in Kenya?**
+A: There is no public self-service portal for it as of December 2026. Give the IMEI and your police abstract to your operator and ask whether the handset can be barred. Answers vary, and a block applied in Kenya may not follow the phone abroad.
+
+**Q: Is a police abstract for a lost phone free?**
+A: Guides and government service pages describe it as free. Report at a police station, get the OB number and ask for the abstract. Do not pay anyone a fee to issue one.
+
+**Q: What if I do not know my IMEI?**
+A: Check the box, the receipt, your Google account at google.com/android/find, or your Apple Account under Devices. A dual-SIM phone has two IMEIs, and both should go on the police report.
+
+**Q: Will blocking my SIM stop the thief from using the phone?**
+A: No. It stops them using your number, M-PESA and one-time codes. The handset still works with another SIM unless it is locked to your Google, Samsung or Apple account.
+
+**Q: Should I erase the phone remotely?**
+A: Lock it first. Erase it only if you accept you will not get it back or it holds sensitive data. On an iPhone, keep the device in your Apple Account after erasing so Activation Lock stays on.
+
+**Q: I received a message that my phone was found, with a link. Is it real?**
+A: Treat it as phishing. Thieves send fake Apple and Google sign-in pages to capture your password and remove the lock. Sign in only by typing icloud.com/find or google.com/android/find yourself.
+
+**Q: I bought a used phone and it turned out to be stolen. What now?**
+A: Stop using it and report to the police with your receipt and the seller's details. Handling stolen goods is a criminal matter in Kenya, and a receipt showing you bought in good faith is your protection.
+
+## Check an IMEI Before You Report or Buy
+
+Whether you are filling in a police report or about to pay for a second-hand phone, confirm what the IMEI says first:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check): confirm the IMEI is valid and matches the brand and model
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist): see whether the phone is reported lost or stolen on carrier blocklists
+- [iCloud Clean / Lost Check](https://imeihub.net/service.php?slug=apple-icloud): see whether an iPhone has been marked as lost by its owner
+
+Block the line first, lock the phone second, and put the IMEI on a police report third. Those three steps protect your money, your data and your claim to the device, even where an IMEI block cannot.
+ARTICLE_DEC04_KE_STOLEN_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
