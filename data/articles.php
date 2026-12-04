@@ -8,6 +8,169 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'phone-from-france-work-in-senegal-sim-lock',
+        'title'   => 'Will a Phone From France Work in Senegal? SIM Lock Guide',
+        'meta_title' => 'Phone From France or USA in Senegal: SIM Lock & Bands',
+        'excerpt' => 'Sending a phone home to Dakar? Check SIM lock, eSIM-only models, network bands and blacklist status before it leaves France or the US.',
+        'date'    => '2026-12-03',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_DEC03_SN_DIASPORA_PHONE'
+A phone bought in France, Spain, Italy or the United States will work in Senegal **if it is SIM-unlocked (*désimlocké*), supports the bands Senegal's operators use, and takes the kind of SIM they issue**. Most European phones pass all three tests. Most problems come from three cases: a handset still locked to a French or American operator, a US iPhone with no SIM tray, and a phone that is blacklisted or still under finance abroad. All three can be checked from the IMEI before the phone gets on a plane, which is when the fix is still cheap.
+
+This guide is written for the diaspora sending a phone home, for travellers, and for buyers in Dakar looking at a handset "venant de France". It reflects publicly available information as of **3 December 2026**. Operator policies change, so confirm unlock terms with the operator that sold the phone.
+
+## The short answer, by where the phone was bought
+
+| Bought in | SIM lock risk | Other things to check |
+|---|---|---|
+| France | Low to medium. Phones bought with a plan from Orange, SFR or Bouygues Telecom may be locked. Free Mobile does not lock handsets | Unpaid instalments, theft report |
+| Spain, Italy, Germany | Low. Handsets are generally sold unlocked | Confirm anyway on a subsidised contract phone |
+| United Kingdom | Very low for phones sold since December 2021, when Ofcom banned the sale of locked handsets | Older phones may still be locked |
+| United States | **High.** Carrier phones are routinely locked until paid off | **No SIM tray on iPhone 14 and later**, finance blacklist |
+| UAE (Dubai) | Low | Regional model differences on older iPhones |
+| Mainland China | Low | iPhones have two physical SIM slots and no eSIM on most generations |
+
+A lock is not a fault and not a theft flag. It is a commercial restriction set by the operator that sold the phone, and only that operator can lift it properly.
+
+## What Senegalese networks need from a handset
+
+Senegal's mobile operators are **Orange (Sonatel)**, **Yas** (the former Free Sénégal, rebranded in November 2024), **Expresso**, and the smaller Hayo and Promobile. The operators do not publish a single technical sheet of their frequencies, so the table below relies on third-party band databases and press reports. Treat it as a guide, not a specification.
+
+| Technology | Bands commonly reported in Senegal | What it means for an imported phone |
+|---|---|---|
+| 2G | 900 MHz, 1800 MHz | Every phone sold in Europe supports these |
+| 3G | 900 MHz, 2100 MHz | Standard European 3G bands |
+| 4G / LTE | **1800 MHz (band 3)** and **800 MHz (band 20)**; some databases also list 700 MHz (band 28) | Band 3 carries most 4G traffic in towns. Band 20 helps with indoor and rural coverage |
+| 5G | **3500 MHz (n78)**, with 700 MHz (n28) also listed | Launched commercially by Sonatel in 2024, mainly in Dakar and a few regional cities |
+
+The practical reading:
+
+- **European models** (France, Spain, Italy, UK) are built for exactly these bands. They are the safest choice for Senegal.
+- **Recent iPhones and Galaxy S models from any region** cover band 3, band 20 and n78.
+- **Older or budget US-carrier Android phones** are the risk. Some were built around North American bands and lack band 20, and a few lack the 900 MHz 3G band. The phone will still connect, but coverage outside city centres can be weaker than a local model.
+
+You do not need to memorise band numbers. Run a [free IMEI check](https://imeihub.net/service.php?slug=free-imei-check) to get the exact model number, then compare that model's band list with the table above. Two phones sold under the same name can have different radio hardware, and the model number is what tells them apart.
+
+## SIM lock: the problem that only shows up in Dakar
+
+A locked phone works perfectly with the SIM of the operator that sold it. The lock appears only when a different SIM goes in, and for a phone sent home that moment happens in Senegal, thousands of kilometres from the only operator able to remove it. The screen shows **"SIM non valide"**, **"SIM Not Supported"** or a request for a network unlock code.
+
+Check before the phone travels:
+
+- **iPhone:** Settings → General → About → **Carrier Lock**. "No SIM restrictions" means unlocked. Anything else means locked.
+- **Android:** insert a SIM from a different operator. If the phone asks for a code, it is locked.
+- **Any phone, remotely:** if the handset is still with a seller or a relative, a [SIM-lock check by IMEI](https://imeihub.net/service.php?slug=apple-sim-lock) reports the lock status and the operator it is tied to, without anyone touching the phone.
+
+That last option matters for anyone buying online in Europe on behalf of family in Senegal. Ask the seller for the IMEI, check it, and only then pay.
+
+## Unlocking a phone bought in France
+
+French operators are required to tell customers how to unlock a handset, and the long-standing rule is that **unlocking is free once the phone has been held for a set period**. The major operators (Orange, SFR, Bouygues Telecom) apply a **three-month** threshold; the regulatory backstop is six months. Before that, an operator may charge a fee. **Free Mobile** sells its phones unlocked.
+
+- **Who can ask:** the account holder, through the customer area online, the operator's app or customer service. Have the IMEI ready.
+- **iPhone:** there is no code. The operator registers the unlock with Apple, and the phone unlocks itself the next time it connects to the internet with a new SIM inserted.
+- **Android:** the operator provides a network unlock code (NCK). It is typed in when the phone asks for it on first start with a foreign SIM. The number of attempts is limited, so enter the code carefully.
+- **After you have cancelled the line:** operators still handle requests for handsets they sold, but terms vary and a fee can apply. Ask before cancelling, not after.
+
+The single most useful habit: **request the unlock in France, while the line is active, and test it with a different operator's SIM before the phone is packed.** A cousin's Free or Lycamobile SIM is enough for the test.
+
+## Unlocking a phone bought in the United States
+
+American operators lock far more aggressively than European ones, and their rules differ.
+
+| US operator | Typical condition to unlock (check current policy) |
+|---|---|
+| Verizon | Locked for 60 days after purchase, then unlocked automatically |
+| AT&T | Device fully paid off and active for a minimum period, then requested online |
+| T-Mobile | Device fully paid off and used on the network for a minimum period. Prepaid phones can require up to a year |
+| Prepaid brands (Cricket, Metro, Boost, TracFone family) | Often six to twelve months of paid service |
+
+Two points are specific to US phones:
+
+- **Finance equals lock.** A phone on an instalment plan stays locked until the balance is cleared. If the original buyer stops paying after the phone has left the country, the operator can also **blacklist the IMEI**. A US blacklist entry does not always block a phone on Senegalese networks, but it travels with the handset and destroys its resale value.
+- **No SIM tray.** iPhone 14 and later models sold in the United States are **eSIM-only**. There is no slot for a Senegalese SIM card.
+
+## The eSIM question
+
+An eSIM-only phone needs a Senegalese operator willing to issue an eSIM for a local number. International travel eSIMs that roam on Orange or Yas are easy to buy, but they are **data-only**. They give you internet, not a Senegalese number, and not the SMS codes that Orange Money, Wave and banking apps depend on.
+
+We could not find a clear, official public page from the Senegalese operators confirming eSIM availability for every customer and every model. So:
+
+- **Before buying a US iPhone 14 or later for use in Senegal**, ask at an Orange or Yas agency whether they will issue an eSIM for that exact model, and what ID they require.
+- **If the answer is unclear, buy a model with a physical SIM tray.** European iPhones up to the iPhone 16 family have one. Some newer models, including the iPhone Air, are eSIM-only worldwide, so check the specific model.
+- **Dual-SIM matters locally.** Many people in Senegal carry two lines. A European iPhone gives one physical SIM plus eSIM. A mainland China iPhone gives two physical slots.
+
+## Check the IMEI before it travels
+
+Everything below can be done from the 15 digits shown by dialling `*#06#`.
+
+| Check | What it tells you | Why it matters for a phone going to Senegal |
+|---|---|---|
+| [Free IMEI check](https://imeihub.net/service.php?slug=free-imei-check) | Exact brand, model and variant | Confirms the bands and whether the model has a SIM tray |
+| [SIM-lock status](https://imeihub.net/service.php?slug=apple-sim-lock) | Locked or unlocked, and to which operator | The one fault that cannot be fixed from Dakar |
+| [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) | Reported lost, stolen or unpaid | A phone blocked in France or the US is a bad purchase anywhere |
+| [iCloud Activation Lock](https://imeihub.net/service.php?slug=apple-icloud) | Whether a previous owner's Apple Account still holds the iPhone | A locked iPhone cannot be set up at all |
+| [MDM status](https://imeihub.net/service.php?slug=apple-mdm) | Whether a company or school manages the device | Ex-corporate phones can be locked remotely months later |
+| [Samsung info](https://imeihub.net/service.php?slug=samsung-info) | Model, origin and Knox details | Separates a European Galaxy from a US-carrier variant |
+
+For a deeper explanation of how the two results differ, see [iPhone blacklist check vs carrier lock](https://imeihub.net/article/iphone-blacklist-check-vs-carrier-lock) and [what happens to a blacklisted iPhone in another country](https://imeihub.net/article/blacklisted-iphone-another-country).
+
+## If the phone is already in Senegal and locked
+
+- **Go back to the source.** The person who bought the phone abroad contacts the original operator with the IMEI and requests the unlock. This is the only route that is permanent and free of side effects.
+- **iPhone:** once the operator confirms, insert a Senegalese SIM, connect to Wi-Fi and wait. If nothing changes, back up and restore the phone.
+- **Android:** the code can be sent by message from abroad and typed in locally.
+- **Be careful with market "déblocage".** Stalls in Colobane and elsewhere offer instant unlocking. Some resell genuine operator unlocks, which is fine. Others fit an interposer chip under the SIM ("R-SIM", "Heicard") that tricks the phone. These break after iOS updates, do not work with eSIM, and leave the phone locked in Apple's records. A phone sold as unlocked with a thin chip in the tray is a locked phone.
+- **Nobody can unlock a phone that is blacklisted for non-payment** by paying a stall. Only the original account holder settling the balance clears it.
+
+## Customs when the phone arrives
+
+Senegal removed its long-standing duty suspension on imported telephone equipment in 2025, so a new phone arriving by parcel or in commercial quantity can be assessed for duty and VAT. A single used phone in a traveller's pocket is treated as a personal effect in practice, but sealed boxes in a suitcase are not. Rates depend on tariff classification, so ask the **Direction Générale des Douanes** or a licensed *commissionnaire en douane* for the current figure rather than relying on a shipping blog. There is no official per-phone IMEI registration fee in Senegal and no national IMEI register to enrol in.
+
+## Checklist before you send a phone home
+
+- **Get the IMEI** with `*#06#` and run the free model lookup.
+- **Confirm the model has a SIM tray**, or confirm in advance that the family's operator will issue an eSIM.
+- **Check the band list** for 4G band 3 and band 20.
+- **Check SIM-lock status**, and request the unlock from the original operator while the line is active.
+- **Test with another operator's SIM** before packing.
+- **Run the blacklist check** and make sure no instalments remain.
+- **Sign out of iCloud or the Google account** and reset the phone, unless you are setting it up for the recipient.
+- **Keep the receipt** and send a photo of it with the phone. It is the proof of ownership a Senegalese agency or police post will ask for later.
+
+## Frequently asked questions
+
+**Does an iPhone bought in France work with Orange Sénégal?**
+Yes, provided it is unlocked. French iPhones are European models with the bands used in Senegal and a physical SIM tray on generations up to the iPhone 16. Check Settings → General → About → Carrier Lock for "No SIM restrictions".
+
+**My phone says "SIM non valide" with a Yas SIM. Is it blocked in Senegal?**
+Almost certainly not. That message means the phone is still locked to the foreign operator that sold it. Senegal has no national IMEI blacklist that would produce it. The original operator has to release the lock.
+
+**Can Orange Sénégal unlock a phone locked to Orange France?**
+No. They share a brand, not a customer database. Only the operator that sold the handset can unlock it, so the request goes to Orange France.
+
+**Will a US iPhone 15 work in Senegal?**
+The radio is compatible, but US models have no SIM tray. It works only if it is carrier-unlocked and a Senegalese operator issues you an eSIM. Confirm that at an agency before you buy.
+
+**Is a blacklisted phone from Europe usable in Senegal?**
+Sometimes it connects, because blocks are applied country by country. It is still a stolen or unpaid device, it can be blocked later, and you cannot resell it honestly. Run a [blacklist check](https://imeihub.net/service.php?slug=blacklist) and walk away from a bad result.
+
+**Do I have to register an imported phone's IMEI in Senegal?**
+No. What Senegal requires is identification of the **SIM card** with a national ID card or passport. There is no handset registration scheme as of December 2026. If that changes, the announcement will come from [ARTP](https://artp.sn/).
+
+**Is 5G worth paying for in a phone sent to Senegal?**
+Only as a bonus. 5G is concentrated in Dakar and a few cities, and 4G on band 3 does most of the work. An unlocked 4G phone with band 20 is a better gift than a locked 5G flagship.
+
+## Before the phone leaves your hands
+
+A phone that is locked, blacklisted or missing a SIM tray costs the same to ship as one that works. Two minutes with the IMEI decides which one arrives:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the exact model and variant
+- [SIM-Lock Check](https://imeihub.net/service.php?slug=apple-sim-lock) to see whether it is still tied to a foreign operator
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to make sure it is not reported lost, stolen or unpaid
+ARTICLE_DEC03_SN_DIASPORA_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
