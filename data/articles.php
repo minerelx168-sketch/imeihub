@@ -8,6 +8,179 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 't-mobile-imei-check-iccid-sim-number',
+        'title' => 'T-Mobile IMEI Check: Why Does the Form Ask for an ICCID?',
+        'meta_title' => 'T-Mobile IMEI Check: IMEI vs ICCID on the Signup Form',
+        'excerpt' => 'Use the IMEI for the phone and ICCID for the SIM. Find the right number, avoid truncating it, and separate compatibility from SIM activation.',
+        'date' => '2026-12-04',
+        'tag' => 'Carrier',
+        'body' => <<<'ARTICLE_20261204_1'
+A T-Mobile IMEI check identifies the phone for a compatibility check, while the ICCID identifies the SIM card requested at a later activation step. Enter each number only in its labeled field. Passing the IMEI stage does not mean the SIM is activated, and an ICCID is not a longer IMEI.
+
+**Key Takeaways**
+
+- The T-Mobile Prepaid form separates a 15-digit IMEI, a 19-digit physical-SIM ICCID, and a 32-digit EID where requested.
+- On iPhone, open Settings > General > About and copy the field named in the form.
+- The physical SIM card can carry its ICCID; a SIM-tray IMEI marking identifies something different.
+- Free basic model identification, carrier compatibility, and paid status reports do not perform SIM activation.
+
+## Why does the form request two different numbers?
+
+The form needs to distinguish the device from the SIM you plan to use. An IMEI belongs to cellular equipment; an ICCID identifies the SIM card or profile. Supplying a valid value for one field does not supply the other, even when both appear on the same settings screen.
+
+T-Mobile's [Prepaid bring-your-own-phone form](https://prepaid.t-mobile.com/bring-your-own-phone/imei-check?allowEdit=true) places compatibility before the SIM choice. Its existing physical-SIM path asks for a 19-digit ICCID, while an EID field may appear in an eSIM path. Follow the actual path displayed for your order.
+
+| Field | What it identifies | What to enter |
+| --- | --- | --- |
+| IMEI | Cellular equipment | The requested 15-digit IMEI |
+| IMEI2 | A second cellular equipment identifier | Only when that identifier is requested |
+| ICCID | SIM card or installed profile | The complete value for the relevant SIM |
+| EID | Embedded-SIM hardware | The EID when the eSIM workflow asks for it |
+| Apple Serial Number | The Apple product | Only in a serial-number field |
+
+A MEID is another equipment identifier, not a substitute SIM number. Likewise, the eight-digit TAC at the beginning of an IMEI identifies an equipment type; it is not enough for a full IMEI field. [GSMA explains the TAC and IMEI relationship](https://www.gsmaservices.com/device-services/tac-allocation/).
+
+## How do you find the correct ICCID without mixing up lines?
+
+Start with the SIM or line you intend to activate, then read its labeled identifier. If several lines appear on the phone, keep their details separate. Copying the nearest long number is unreliable because the About screen can contain equipment, embedded-SIM, and SIM identifiers together.
+
+**1. Read the request first.** Confirm whether the current step asks for IMEI, ICCID, or EID. Note whether you selected an existing physical SIM or an eSIM option.
+
+**2. Open the iPhone's About screen.** Go to Settings > General > About. Locate the ICCID for the relevant installed SIM or line. Check the surrounding labels before copying.
+
+**3. Use the physical SIM when appropriate.** T-Mobile says its physical SIM card has the ICCID printed on it. Do not confuse that with an IMEI engraved on a supported iPhone's SIM tray or back case.
+
+**4. Keep a separate device record.** Record the phone's IMEI from About, or use `*#06#` where supported. Label it as IMEI rather than placing it in the SIM-number field.
+
+**5. Verify before continuing.** Compare the copied value with its source and the form's instructions. If the expected length does not match, stop and confirm the selected SIM path with the carrier; do not invent, remove, or append digits.
+
+[Apple's identifier guide](https://support.apple.com/en-us/108037) also describes using Finder or Apple Devices to view identifiers, including ICCID. Availability depends on the connected device and its configuration; the guide does not make every identifier interchangeable.
+
+## Can an IMEI report replace the SIM activation record?
+
+An IMEI report cannot complete a carrier's SIM activation workflow. Even if a paid report includes an ICCID field, that field alone does not establish which SIM is currently provisioned on your line. Confirm the intended SIM and activation outcome through the carrier's own account or support channel.
+
+- **Free basic model lookup:** Helps identify the device; it does not activate a SIM or establish the currently assigned ICCID.
+- **Paid SIM Lock or GSMA Blacklist report:** Answers the specified status question, not whether this SIM registration completed.
+- **Paid Find My report:** Concerns the reported Find My / Activation Lock status; it does not register a cellular line or remove a lock.
+- **Paid Apple Full GSX report:** IMEIHub's [service description lists ICCID among its fields](https://imeihub.net/service.php?slug=apple-full-gsx). Do not assume a returned field is a live carrier provisioning record.
+
+If your goal is simply to fill in the current activation form, first use the SIM and device records already available to you. Order a separate report only for a separate unanswered question.
+
+## Frequently Asked Questions
+
+Most mistakes at this stage come from treating every long number as a device number. Read the input label, the selected activation route, and the source label together. These answers explain how to resolve a mismatch without modifying identifiers or assuming that a successful lookup activated service.
+
+### Can I shorten an ICCID to fit the IMEI field?
+
+No. Removing digits does not convert a SIM identifier into a device identifier. Return to the phone's labeled IMEI field and copy its complete 15-digit value. If the form asks for ICCID instead, supply the relevant SIM value according to that carrier's instructions.
+
+### Where do I find the ICCID on my iPhone?
+
+Open Settings > General > About and look for the ICCID associated with the relevant SIM or line. T-Mobile also directs physical-SIM users to the number printed on the card. Keep it separate from the adjacent IMEI, EID, and Apple Serial Number fields.
+
+### Does passing the IMEI check activate my SIM?
+
+No. A compatibility result answers a device question; activation has its own steps and outcome. Continue through the official carrier workflow using the requested identifiers, then confirm service with the carrier. A basic model lookup provides even less information about your actual line's activation state.
+
+### Does an ICCID in a report prove which SIM is active now?
+
+Not by itself. A report field should not be treated as confirmation of the carrier's current line assignment unless the report explicitly establishes that scope. For an activation problem, compare the intended SIM with the carrier's current account or support record instead.
+
+## Which check should you use next?
+
+Use the carrier form's label to choose the number, and use the question you need answered to choose the service. Device identification, lock status, and SIM activation are separate checks. Keeping a labeled record of the relevant IMEI and ICCID prevents repeated submissions against the wrong identifier.
+
+For basic device identification, start with [IMEIHub's free IMEI lookup](https://imeihub.net/). Review the [paid service descriptions](https://imeihub.net/services.php) only if you also need a specific status report; a lookup does not remove an activation or carrier lock.
+ARTICLE_20261204_1
+    ],
+    [
+        'slug' => 'samsung-tab-a-imei-multiple-users-wifi',
+        'title' => 'Samsung Tab A IMEI: Do Multiple Users Need a Cellular Tablet?',
+        'meta_title' => 'Samsung Tab A IMEI: Multiple Users on Wi-Fi Tablets',
+        'excerpt' => 'A SIM or IMEI is not what enables user profiles. Identify your Galaxy tablet, check the Users menu, and distinguish local profiles from device reports.',
+        'date' => '2026-12-04',
+        'tag' => 'Samsung',
+        'body' => <<<'ARTICLE_20261204_2'
+A Samsung Tab A IMEI does not enable multiple user profiles. On a supported Galaxy tablet, profiles are a software feature managed through the Users menu, not a cellular subscription. Identify the exact model and software, switch to the administrator profile, and check the available options before assuming a Wi-Fi-only tablet is excluded.
+
+**Key Takeaways**
+
+- Start at Settings > About tablet for the model and serial number; a Wi-Fi-only model does not need a cellular IMEI.
+- Check Settings > Accounts and backup > Users from the administrator profile, where supported.
+- A 15-digit IMEI identifies cellular equipment; a local user profile is not another device identifier.
+- Model and status reports do not list local users, create profiles, or grant administrator access.
+
+## What should you check before looking for an IMEI?
+
+Check the tablet's model, software, and current user role before searching for a cellular identifier. Those details help you find the matching Samsung instructions and interpret the menu you actually see. The absence of an IMEI on a Wi-Fi-only tablet does not explain whether its software supports additional users.
+
+Open **Settings > About tablet** and record the full model code. A broad name such as Galaxy Tab A covers different devices, so avoid treating another owner's screenshot as proof that your model has the same menu.
+
+[Samsung's identifier instructions](https://www.samsung.com/us/support/answer/ANS10002504/) show how to locate the model and serial number. Back-case or packaging labels can help cross-check the device, but the on-device details are the better starting point when the tablet is available.
+
+Do not enter its serial number into an IMEI form or borrow an IMEI from another tablet. A cellular variant's IMEI2 or EID, if present, is also unrelated to the number of user profiles it supports.
+
+## How do you check and set up a separate user?
+
+Use the administrator profile to inspect the Users menu and add a user only if the option is offered. Follow the tablet's prompts, then verify which profile is active before signing in to apps. Samsung notes that available screens and settings vary with model, software, and service provider.
+
+**1. Confirm the administrator profile.** If someone else manages the tablet, ask that person to handle account administration. Possessing a serial number or IMEI does not grant those permissions.
+
+**2. Open the user controls.** Go to Settings > Accounts and backup > Users. If the menu is absent, check the exact model's instructions rather than buying a report to enable it.
+
+**3. Choose the offered user option.** Samsung's documented path is Add user or profile > User. Review the information and setup prompts. Establish the administrator screen lock if prompted.
+
+**4. Complete the new user's setup.** Confirm that the tablet has switched to the intended user before entering that person's account information. Avoid using the administrator's app sign-in merely to finish another person's setup quickly.
+
+**5. Test switching back.** Use the user selector in Quick settings or the Users menu, as available. Confirm the displayed user and lock screen before handing over the tablet.
+
+Follow [Samsung's current user-management guide](https://www.samsung.com/us/support/answer/ANS10003303/) for the available controls. This is an on-device setup task; no IMEI report performs these steps remotely.
+
+## How do user profiles differ from accounts and reports?
+
+A local user profile organizes a person's tablet environment, while a Google or Samsung account signs in to particular services. A device report identifies hardware or supplies specified status fields. These differ, so adding an account or receiving a clean report does not demonstrate that a separate profile exists.
+
+| Item | What it is for | What it does not prove |
+| --- | --- | --- |
+| Model and serial number | Match the tablet to support information | That a Users menu is available |
+| Cellular IMEI | Identify cellular equipment | That the tablet has multiple profiles |
+| Local user profile | A separate tablet user environment | That every online account is separate |
+| Google or Samsung account | Sign in to services | That a new local user was created |
+| Paid device-status report | Read its specified report fields | Who currently uses each local profile |
+
+Samsung's [additional-user instructions](https://www.samsung.com/uk/support/mobile-devices/how-do-i-add-additional-user-accounts-to-my-galaxy-tablet/) distinguish administrator control from additional users and restricted profiles. A restricted profile, where offered, lets the administrator choose permitted apps. Do not assume the same controls exist on every Galaxy tablet.
+
+For a cellular model, free basic IMEI identification can help establish the device family. Paid Samsung information or GSMA Blacklist checks address separate report fields. Neither a clean result nor a Knox-related field certifies the setup of local profiles, and a lookup does not remove an account or carrier lock.
+
+## Frequently Asked Questions
+
+Sharing a tablet creates several questions that a hardware identifier cannot answer. Confirm the active local user, the account signed in to an app, and the administrator's available controls separately. These answers explain the boundaries without assuming that every Tab A model exposes identical menus or restrictions.
+
+### Does a Wi-Fi tablet need an IMEI for multiple users?
+
+No cellular IMEI is required to operate a supported local user-profile feature. Identify the Wi-Fi tablet by its model and serial number, then check Samsung's instructions and the actual Users menu. Whether the feature is available depends on the device's software and supported configuration.
+
+### Is adding a Google account the same as adding a user?
+
+No. Adding a Google account signs that account in within the current environment; it does not by itself demonstrate that you created a separate tablet user. Check the Users menu and active profile before signing in, especially when several family members share one tablet.
+
+### What if I cannot see the Users menu?
+
+First confirm that you are using the administrator profile and have identified the exact tablet model and software. Samsung says settings vary by model and software. Consult the matching manual or Samsung support; an IMEI lookup cannot make an unavailable menu appear.
+
+### Can an IMEI report show who uses my tablet?
+
+A device-status report is not a directory of local tablet users or their online accounts. Inspect the Users menu through authorized administrator access to review local profiles. Keep that task separate from checking a cellular device's identity, warranty fields, or reported blacklist status.
+
+## What should you verify before sharing the tablet?
+
+Verify that the intended user profile exists, that switching works, and that the right person is signing in to each service. Keep the model and serial number available for support. These checks provide practical evidence about the shared setup that a cellular identifier or status report cannot supply.
+
+If your tablet has cellular hardware and you need a separate device check, review [IMEIHub's services](https://imeihub.net/services.php). Use the free basic lookup or an explicitly relevant paid report for that question; use Samsung's on-device controls to manage users.
+ARTICLE_20261204_2
+    ],
+    [
         'slug' => 'imei-checker-online-private-wifi-address',
         'title' => 'IMEI Checker Online: Why Wi-Fi Shows a Different Address',
         'meta_title' => 'IMEI Checker Online: Private Wi-Fi Address Explained',
