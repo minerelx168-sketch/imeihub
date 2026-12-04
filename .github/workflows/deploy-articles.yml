@@ -52,7 +52,7 @@ jobs:
 
           ref='https://api.github.com/repos/minerelx168-sketch/imeihub/branches/production'
           head=json.loads(read(ref,True))['commit']['sha']
-          manifest=json.loads(read('https://imeihub.net/data/article-deploy-status.json?run_id='+os.environ['RUN_ID']))
+          manifest=json.loads(read('https://imeihub.net/article-deploy-status.json?run_id='+os.environ['RUN_ID']))
           assert manifest['schema_version']==2 and manifest['scope']=='new-articles-only'
           assert manifest['source_sha']==head, 'Production moved or stale manifest; rerun instead of false success'
           assert manifest['outcome'] in ('deployed','verified-no-op')
