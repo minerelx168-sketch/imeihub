@@ -102,6 +102,24 @@ if (!preg_match('/^[A-Za-z0-9_-]{16,80}$/', $idempotencyKey)) {
 }
 
 $cfg = require __DIR__ . '/../../includes/config.php';
+if ($provider === 'whop') {
+    // A browser JSON request plus exact Origin prevents cross-site form submissions.
+    if (!str_starts_with($ct, 'application/json') ||
+        rtrim((string)($_SERVER['HTTP_ORIGIN'] ?? ''), '/') !== $cfg['app']['url']) {
+        fail(403, 'Invalid checkout origin.');
+    }
+    require_once __DIR__ . '/../../includes/whop.php';
+    try {
+        echo json_encode(whop_create((int)$user['id'], $amount, $idempotencyKey), JSON_THROW_ON_ERROR);
+    } catch (InvalidArgumentException $e) {
+        fail(409, 'Invalid amount or reused checkout request.');
+    } catch (Throwable $e) {
+        error_log('Whop checkout creation failed: ' . get_class($e));
+        fail(503, 'Checkout is temporarily unavailable. Retry with the same amount.');
+    }
+    exit;
+}
+
 
 try {
     $order = credits_create_topup_order(
@@ -275,3 +293,4 @@ function topup_create_lemonsqueezy(array $order, float $baseAmount, float $charg
 
     return $url;
 }
+
