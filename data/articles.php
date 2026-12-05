@@ -8,6 +8,163 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'ceir-tax-unpaid-imei-2-myanmar-whitelist-fix',
+        'title' => 'CEIR Says Tax Unpaid? Myanmar IMEI 2 Notice Explained',
+        'meta_title' => 'CEIR Tax Unpaid on IMEI 2 in Myanmar: What It Means (2026)',
+        'excerpt' => 'Your Myanmar phone shows "Unpaid" on ceir.gov.mm after adding a second SIM or eSIM? When no tax is due, how to clear it, and when it is real.',
+        'date' => '2026-12-05',
+        'tag' => 'Guide',
+        'body' => <<<'ARTICLE_DEC05_MYANMAR_CEIR_UNPAID'
+If a phone that was already in use in Myanmar before **31 March 2026** suddenly shows a tax notice or an **"Unpaid"** status on [ceir.gov.mm](https://ceir.gov.mm) after you put a SIM or eSIM into its second slot, an official public notice says **no tax is due**. The notice tells owners to open **Check Status** on ceir.gov.mm, submit the unpaid IMEI with the requested details, and the system will then mark that IMEI as paid. A phone that was never on the whitelist is a different case: there, "Unpaid" is a real bill with a 30-day clock.
+
+This guide explains how to tell the two cases apart, how to clear the false notice, and how to read a CEIR result before you pay for a used phone in Yangon, Mandalay or anywhere else in the country.
+
+## Quick Answer
+
+- **Old phone, new SIM in the second slot, "Unpaid" appears:** No tax is required, according to the CEIR and EIR Project Management Team. Clear it through Check Status on ceir.gov.mm.
+- **Phone first connected in Myanmar after 31 March 2026:** "Unpaid" is real. Reports say the phone may be used for 30 days from its first network connection, then it is blocked until tax and any fine are paid.
+- **Help line:** CEIR call centre on **1577** or **1755**.
+- **Never pay a person or a website** that offers to "whitelist" an IMEI for a fee. Type `ceir.gov.mm` into the browser yourself.
+
+## Why One Phone Can Have Two Different CEIR Results
+
+A dual-SIM phone has **two IMEIs**, one for each SIM slot (an eSIM also has its own IMEI). Myanmar's **Central Equipment Identity Register (CEIR)** records IMEIs, not phones. When the whitelist was built in March 2026, an IMEI was added automatically only if a SIM from a Myanmar operator had been active in that slot by the deadline.
+
+So a phone that always had one SIM in slot 1 and nothing in slot 2 ended up with:
+
+| IMEI | SIM active before 31 March 2026? | CEIR result |
+| --- | --- | --- |
+| IMEI 1 (slot 1) | Yes | Whitelisted, treated as paid |
+| IMEI 2 (slot 2 or eSIM) | No | May show as unpaid when a SIM is first inserted |
+
+That is the whole cause of the notice. The phone is the same handset the owner has used for years; only the second IMEI is new to the register.
+
+## What the Official Notice Says
+
+The CEIR and EIR Project Management Team published a public notice on this, carried by the [Global New Light of Myanmar](https://www.gnlm.com.mm/public-notice-4/), reported by [Eleven Media](https://elevenmyanmar.com/news/ceir-whitelist-phones-show-tax-notice-for-unpaid-imei-but-no-payment-required), and posted in Burmese by the [Internal Revenue Department](https://www.ird.gov.mm/announcement-lists/92). Its main points:
+
+- Handsets used with a local operator SIM before 31 March 2026 were entered on the whitelist automatically, with no tax to pay.
+- To have **every** IMEI whitelisted that way, a SIM had to be inserted and activated in **every slot** by that date.
+- After 31 March 2026, inserting a physical SIM or an eSIM into a remaining slot of a whitelisted handset may show that IMEI as unpaid and prompt for tax.
+- **No tax payment is required for these handsets.**
+- Owners should use Check Status on ceir.gov.mm and submit the required information with the unpaid IMEI. The system then determines the IMEI as paid.
+- Questions go to the CEIR call centre on 1577 or 1755.
+
+One caveat: English-language versions of the notice differ slightly in wording and in the operator names they list. The steps and the "no payment" conclusion are the same in each.
+
+## How to Clear the "Unpaid" Notice on IMEI 2
+
+- **Step 1 — Read both IMEIs off the phone.** Dial `*#06#`. Write down IMEI 1 and IMEI 2 (and the eSIM IMEI if shown). Do not copy them from the box.
+- **Step 2 — Open the official portal.** Type `ceir.gov.mm` into the address bar yourself. Do not follow a link from an SMS, a Facebook post or a search advert.
+- **Step 3 — Choose Check Status** and enter the IMEI that is showing as unpaid.
+- **Step 4 — Submit the details the page asks for.** The notice does not list them in the versions we could read, so follow the form on the day.
+- **Step 5 — Check again.** The status should change to paid. Take a screenshot showing the IMEI and the result.
+- **Step 6 — If nothing changes,** call 1577 or 1755 with both IMEIs ready, and say that IMEI 1 is whitelisted and IMEI 2 was activated after 31 March 2026.
+
+Until the status changes, keep your main SIM in the slot that is already whitelisted.
+
+## When "Unpaid" Is Real
+
+The exemption covers second slots on phones that were already whitelisted. It does not cover a handset that reached Myanmar after the deadline.
+
+| Situation | Is tax due? | What to do |
+| --- | --- | --- |
+| Phone used in Myanmar before 31 March 2026, IMEI 1 fine, IMEI 2 unpaid after adding a SIM | No, per the official notice | Check Status on ceir.gov.mm, submit the unpaid IMEI |
+| Phone used in Myanmar before 31 March 2026, both IMEIs unpaid | Unclear | Call 1577 or 1755; the phone may have been offline or on Wi-Fi only during the whitelist window |
+| Phone bought abroad and brought in after 31 March 2026 | Yes | Declare and pay through the passenger or import route |
+| Phone bought new from a shop in Myanmar, unpaid | Should have been paid by the importer | Go back to the seller with the receipt before the 30 days run out |
+| Used phone from a private seller, unpaid on both IMEIs | Probably yes | Do not pay full price; see the buyer checklist below |
+
+For phones that are not on the whitelist, press and legal summaries describe the same rules:
+
+- **30 days of temporary use**, counted from the first time the handset connects to a Myanmar mobile network.
+- **Blocking after that** — no calls, SMS or mobile data on any operator. Wi-Fi keeps working.
+- **Tax of about 12% of the assessed value**: 5% customs duty, 5% commercial tax and 2% advance income tax.
+- **A fine on top** for late or non-compliant devices. Local reporting has cited penalties of up to 25%, and one calculation by Mon News Agency put the combined effect on phone prices at 30–37%. Those figures come from news reports, not from a published official schedule.
+
+A Japanese-language client note from One Asia Lawyers (July 2026) makes the same practical point: when the **Tax Payment Status** field on CEIR reads "Unpaid", the register is treating the device as untaxed, and the owner needs to establish whether payment or an exemption applies.
+
+## Buying a Used Phone: Read the CEIR Result Before You Pay
+
+A CEIR check takes a minute and should happen in front of the seller, on your own phone's browser.
+
+- **Check both IMEIs.** A seller who shows you a clean result for IMEI 1 only has shown you half the phone.
+- **Match the IMEI three ways.** The number from `*#06#`, the number in Settings, and the number on the SIM tray or back cover should agree. A mismatch suggests a replaced board or a tampered IMEI.
+- **Ask when the phone was first used in Myanmar.** Before 31 March 2026 with a local SIM means it should be whitelisted on at least one IMEI.
+- **One IMEI paid, one unpaid** on an older phone is the false notice described above, and it can be cleared. Ask the seller to clear it before you hand over money; it costs them nothing.
+- **Both unpaid** means you are buying a tax bill and a 30-day deadline. Price it accordingly or walk away.
+- **Get a screenshot of the result** with the date, and a written receipt with both IMEIs on it.
+
+## What CEIR Does Not Tell You
+
+CEIR answers one question: may this IMEI use Myanmar's mobile networks? Many used phones in Myanmar were first sold in Thailand, China, Singapore, Japan or the United States, and their history abroad is outside the register.
+
+| Check | What it answers | Where | Cost |
+| --- | --- | --- | --- |
+| CEIR status | Is this IMEI allowed on Myanmar networks, and is tax marked paid? | ceir.gov.mm or 1577 / 1755 | Official service |
+| IMEI validity and model | Is the IMEI genuine, and does it decode to the phone in your hand? | [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) | $0.00 |
+| Global blacklist | Was it reported lost or stolen in another country? | [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) | From $0.05 |
+| iCloud status | Is Find My / Activation Lock still on? | [iCloud ON/OFF](https://imeihub.net/service.php?slug=apple-icloud-status) | $0.01 |
+| SIM lock | Is the iPhone locked to a foreign carrier? | [Apple SIM-Lock Status](https://imeihub.net/service.php?slug=apple-sim-lock) | $0.05 |
+
+Our checks do not register a phone with CEIR, do not change a CEIR status and do not pay Myanmar tax. They cover the problems that a paid CEIR status cannot fix: an iPhone locked to someone else's Apple Account, a phone locked to a Japanese or US carrier, or a handset blacklisted abroad.
+
+## Look-Alike Websites and "Whitelist Services"
+
+Search results for the CEIR portal include several third-party domains with "ceir" in the name that are not run by the government. Some are simple guides; none of them can change your status. Keep to these rules:
+
+- The official portal is **ceir.gov.mm**. The `.gov.mm` ending is the part that matters.
+- The official notice says the false "Unpaid" notice costs **nothing** to clear. Anyone charging to clear it is charging for a free step.
+- Do not enter passport or NRC details, or pay by mobile wallet, on a page you reached through a link someone sent you.
+- Shops or agents offering to "add an IMEI to the whitelist" for cash have no published official channel for doing so.
+
+## Common Mistakes
+
+- **Paying tax on a second slot that qualifies for the exemption.** Check the notice route first.
+- **Checking only one IMEI** before buying a dual-SIM phone.
+- **Assuming "it works now" means "it is registered".** An unregistered phone works during its 30 temporary days.
+- **Moving the main SIM into the unpaid slot** and losing service when the temporary period ends.
+- **Trusting the IMEI printed on the box.** Boxes are swapped; the handset is what the network sees.
+- **Waiting until day 29** to call the help line.
+
+## Frequently Asked Questions
+
+**Why does my phone show "Unpaid" on CEIR when I have used it for years?**
+Most often because you activated a SIM or eSIM in a slot that had no SIM before 31 March 2026. That IMEI was never added to the whitelist. The official notice says no tax is due, and the status can be corrected through Check Status on ceir.gov.mm.
+
+**Do I have to pay tax on IMEI 2?**
+Not if the handset was already whitelisted through its other IMEI. The notice from the CEIR and EIR Project Management Team says no tax payment is required for those handsets.
+
+**Will the second SIM be blocked if I do nothing?**
+The notice does not say what happens to an uncorrected IMEI. Because non-whitelisted IMEIs are described as having 30 days of temporary use, correct the status soon after the notice appears.
+
+**I received an SMS asking me to pay CEIR tax. Is it genuine?**
+We could not confirm how official prompts are delivered. Do not tap links in the message. Open ceir.gov.mm yourself, check the IMEI there, or call 1577 or 1755.
+
+**Does an eSIM have its own IMEI?**
+Yes. On phones with one physical SIM and one eSIM, each has an IMEI, and each is checked separately by CEIR.
+
+**I bought a used phone and both IMEIs are unpaid. What now?**
+Ask the seller when and how the phone entered Myanmar. If it arrived after 31 March 2026 and tax was never paid, the register treats it as a new handset. Call the CEIR call centre for the amount before the 30 days of temporary use end.
+
+**Can imeihub tell me my CEIR status?**
+No. CEIR status is only available from ceir.gov.mm and the CEIR call centre. Our [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) confirms that the IMEI is valid and matches the model, which is worth doing before you type the number into any register.
+
+**Does a "paid" CEIR status mean the phone is not stolen?**
+No. It means the IMEI is permitted on Myanmar networks. A phone reported stolen abroad, or one with Activation Lock still on, can still show as paid.
+
+## Before You Pay or Panic
+
+Myanmar's CEIR rules have changed several times during 2026, and the published details are not always consistent. Confirm the current position on ceir.gov.mm or with the call centre before paying anything.
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) — confirm both IMEIs are valid and match the model
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) — confirm the phone is not reported lost or stolen abroad
+- [ceir.gov.mm IMEI Check and Register guide](https://imeihub.net/article/ceir-gov-mm-imei-check-register-myanmar-guide) — how registration works for residents
+
+_Last verified against the official public notice and press reports on 5 December 2026._
+ARTICLE_DEC05_MYANMAR_CEIR_UNPAID,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
