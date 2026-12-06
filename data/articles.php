@@ -8,6 +8,170 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'imei-checker-online-scan-barcode-correct-field',
+        'title' => 'IMEI Checker Online: Which Barcode Should You Scan?',
+        'meta_title' => 'IMEI Checker Online: Scan the Correct Barcode',
+        'excerpt' => 'Match a scanned barcode to the labeled 15-digit IMEI before a lookup. Avoid mixing serial numbers, IMEI2, EID and product codes.',
+        'date' => '2026-12-06',
+        'tag' => 'IMEI Guide',
+        'body' => <<<'ARTICLE_20261206_1'
+An IMEI checker online needs the correct device identifier, not whichever barcode a scanner reads first. Find the label marked IMEI, compare the scanned value with all 15 printed digits, and match it to the device when available. A successful scan proves neither that the box belongs to the phone nor that its status is clean.
+
+**Key Takeaways**
+
+- Read the field label before scanning; a package can show several identifiers.
+- Compare all 15 IMEI digits, including the beginning and final digit.
+- Use Settings > General > About on iPhone or Settings > About tablet on a Galaxy tablet to cross-check the device.
+- Free basic model lookup and paid status reports answer different questions; neither authenticates packaging.
+
+## How do you choose the right barcode?
+
+Choose the code associated with the printed IMEI field, then inspect the scanner's output before submitting anything. Keep the field name and value together. If the output disagrees with the printed number, stop and recapture it rather than editing unfamiliar characters until the form accepts them.
+
+[Apple's identifier guide](https://support.apple.com/en-us/108037) identifies original packaging as a source for serial number, EID and IMEI/MEID information. That variety is why the presence of a readable barcode alone is insufficient. A code beside a product description may serve a different purpose from one beside IMEI.
+
+A camera's text recognition and a barcode decoder are also different capture methods. Whichever method you use, the practical check is the same: compare the result with the labeled source. Do not assume this article describes a built-in scanning feature on IMEIHub; you can paste a verified number into its lookup form.
+
+## How do you verify a captured number before submitting it?
+
+Use a short capture-and-compare routine that keeps the source visible until the lookup input is verified. Check the field label, the complete value, and the device match separately. Correct capture is useful evidence about transcription, but it cannot settle whether a printed label is authentic or belongs to this phone.
+
+**1. Isolate the intended label.** Position the camera so neighboring barcodes are less likely to be selected. Keep enough surrounding text visible to identify the field.
+
+**2. Inspect the output.** Compare it digit by digit with the printed IMEI. If your scanner includes a field name, confirm the exact boundary between that label and its value before copying the value alone.
+
+**3. Match the actual device.** On an available iPhone, open Settings > General > About. On a Galaxy tablet, start at Settings > About tablet, as described in [Samsung’s identifier guide](https://www.samsung.com/us/support/answer/ANS10002504/). A supported phone dialer may also display identifiers with `*#06#`; do not assume a tablet has a dialer.
+
+**4. Use another verified location if necessary.** SIM-tray or back-case markings depend on the model. If the device and packaging disagree, preserve both observations instead of silently replacing one with the other.
+
+**5. Submit only the requested identifier.** Keep IMEI and IMEI2 in separately labeled records. Review the pasted input before starting a paid report, especially when moving between several devices.
+
+The [GSMA identifier specification](https://open-gateway.gsma.com/docs/device-identifier/api-reference) distinguishes the 15-digit IMEI from the 16-digit IMEISV. The first eight IMEI digits form the TAC, used for device-type identification. A matching prefix is not a match of the complete device identifier.
+
+## Which captured fields belong in an IMEI lookup?
+
+The destination form determines the required identifier. A scanner does not decide whether a value is an IMEI, serial number, or another code merely because it can read it. Preserve separate labels and use each value only where the service explicitly requests that type of input.
+
+| Captured field | Appropriate handling | Avoid |
+| --- | --- | --- |
+| IMEI | Compare all 15 digits and use an IMEI-based form | Matching only the TAC |
+| IMEI2 | Keep as a separate labeled identifier | Appending it to IMEI |
+| Apple Serial Number | Use a service that explicitly accepts serial numbers | Converting letters to digits |
+| EID or MEID | Preserve the original field and use the appropriate service | Trimming it to fit 15 digits |
+| Product or stock code | Treat as packaging or inventory information | Assuming it identifies one cellular device |
+
+A free basic lookup can help check whether the returned model is consistent with your record. A plausible model is still not proof that every digit was copied correctly. Paid Find My, SIM Lock and GSMA Blacklist reports concern their stated status fields; they do not validate the scanner or remove locks.
+
+## Frequently Asked Questions
+
+Scanning reduces manual entry but does not eliminate the need to review the result. Most useful troubleshooting starts with the field name and the original label, not with another paid lookup. These answers address capture mistakes separately from the status or authenticity of the device itself.
+
+### Which barcode on my phone box is the IMEI?
+
+Use the barcode associated with the field explicitly labeled IMEI, then compare its decoded value with the printed number. If several codes are close together, scan again with the intended area isolated. Packaging layout alone is not a reliable substitute for reading the label.
+
+### Why did scanning give me letters instead of 15 digits?
+
+You may have captured a serial number, product code, or text surrounding the intended field. Return to the source and check the label before changing anything. Do not replace letters with similar-looking digits just to satisfy the form; recapture the correctly labeled IMEI instead.
+
+### Can I join IMEI and IMEI2 into one lookup?
+
+No. Treat IMEI and IMEI2 as separate labeled values. Combining them creates an input that is not either original identifier. If you need information about both, follow the service's instructions for separate checks and keep each result attached to the number actually submitted.
+
+### Does a successful scan prove the phone is genuine?
+
+No. Successful decoding establishes that the scanner read a code, not that the label is authentic or belongs to the device. Compare the complete identifier with the phone and evaluate the device separately. Even a recognizable model result cannot authenticate the physical product.
+
+## What should you do with the verified number?
+
+Keep the verified identifier with its field label and device record, then select a check that answers your actual question. If capture remains uncertain, resolve it before paying. A carefully recorded input makes a report easier to interpret, but does not expand the report's scope or guarantees.
+
+Start with [IMEIHub's free basic lookup](https://imeihub.net/) for model identification. Review the [separate paid services](https://imeihub.net/services.php) only when you need a specific status field.
+ARTICLE_20261206_1
+    ],
+    [
+        'slug' => 'icloud-imei-check-lost-mode-line-suspension',
+        'title' => 'iCloud IMEI Check: Does Lost Mode Suspend Your Phone Line?',
+        'meta_title' => 'iCloud IMEI Check: Lost Mode vs Line Suspension',
+        'excerpt' => 'Lost Mode and carrier line suspension are separate actions. Check the right confirmations instead of treating an iCloud report as proof your SIM is disabled.',
+        'date' => '2026-12-06',
+        'tag' => 'iCloud',
+        'body' => <<<'ARTICLE_20261206_2'
+An iCloud IMEI check cannot confirm that your carrier has suspended your phone line. Marking an iPhone as lost in Find My and suspending its cellular service are separate actions. Use Apple's device controls for Lost Mode and your carrier's account process for the line; keep a confirmation of each action rather than relying on one report.
+
+**Key Takeaways**
+
+- Find My > Devices is the starting point for marking your own iPhone as lost.
+- Carrier line suspension is an account action; an iCloud status lookup does not perform it.
+- Keep the affected phone number and labeled 15-digit IMEI separate when contacting the carrier.
+- Free model identification, paid Find My reports and paid blacklist reports do not replace action confirmations.
+
+## What changes when you mark an iPhone as lost?
+
+Lost Mode protects the missing device through Apple's Find My system; it is not a request to your mobile carrier to suspend a line. Check the state shown in Find My, then handle cellular service separately. A report using the word lost does not document both actions.
+
+Apple explains that [marking a device as lost](https://support.apple.com/en-us/101593) locks it with its passcode and suspends Apple Pay cards and passes. The owner can provide a contact message. Those controls should not be confused with stopping calls, texts or data on a carrier account.
+
+Think of your record as two separate confirmations: what Find My shows for the device, and what the carrier confirms for the line. If only one is documented, the other remains unverified. Do not purchase repeated reports merely to infer an account action that the carrier can confirm directly.
+
+## How do you confirm the two actions separately?
+
+Identify the missing device and affected line before acting, then use the appropriate account controls for each. Preserve the resulting status, time and reference number where available. This makes follow-up clearer if you have several phones or lines, and avoids assuming that one screen describes the whole account.
+
+**1. Select the correct device in Find My.** Use another trusted device or [icloud.com/find](https://www.icloud.com/find). Review the device list and follow Apple's current prompts to mark the missing iPhone as lost.
+
+**2. Record the displayed state.** Note whether the request is pending or the device is shown in Lost Mode. An offline device needs an internet connection for the Lost Mode action to take effect; a submitted request and an applied action are different observations.
+
+**3. Contact the carrier through its official account channel.** Identify the affected line and ask which lost-device and line-suspension actions are being applied. Do not assume that reporting the handset automatically selects every available account option.
+
+**4. Keep the identifiers distinct.** Use a previously verified record if the phone is missing. On an available iPhone, Settings > General > About separates IMEI, IMEI2, EID and Apple Serial Number. Follow [Apple's identifier guidance](https://support.apple.com/en-us/108037) for other sources; do not substitute a serial number for an IMEI request.
+
+**5. Save separate confirmations.** Record the line-suspension confirmation alongside the Find My status. If you recover the phone, ask the carrier which restoration steps remain rather than treating an unlocked screen as proof of restored service.
+
+For example, [T-Mobile's suspension instructions](https://www.t-mobile.com/support/account/suspend-or-restore-your-line) separate blocking a reported device from choosing whether to suspend its line. This is a concrete reason to read the account prompts rather than infer the result from a device-status label.
+
+## Which status or report answers each question?
+
+Match the evidence to the question: device protection belongs in Find My, line service belongs with the carrier, and third-party reports provide their named database fields. Similar labels can describe different systems. Neither a clean result nor a lost result should be treated as a complete account-action receipt.
+
+| Evidence | What to verify | What it does not establish |
+| --- | --- | --- |
+| Find My device screen | Lost Mode request or displayed state | Carrier line suspension |
+| Carrier confirmation | Action applied to the selected line | Find My status |
+| Free basic IMEI lookup | Device model identification | Lost Mode or SIM suspension |
+| Paid Find My ON/OFF or Clean/Lost report | The specific returned field | Completion of carrier account actions |
+| Paid GSMA Blacklist report | Reported equipment status | Whether your line is currently suspended |
+
+[IMEIHub's service catalog](https://imeihub.net/services.php) distinguishes free identification from paid iCloud and blacklist checks. A lookup does not activate Lost Mode, remove Activation Lock, or change a SIM Lock. There is no reason to buy a status report solely to request a line suspension.
+
+## Frequently Asked Questions
+
+A missing phone can involve several systems at once, so keep each question narrow and verify it in the responsible account. The following answers focus on whether an action was requested or completed. They do not turn a database result into proof of control over the phone or line.
+
+### Does turning on Lost Mode disable my SIM?
+
+Do not treat Lost Mode as carrier confirmation that your SIM or line is disabled. Lost Mode is an Apple device-protection action. Contact your carrier through its official channel, identify the affected line, and verify the suspension separately rather than assuming the two systems changed together.
+
+### Can a free iCloud IMEI check suspend my line?
+
+No. A lookup is not the carrier's account-management process. IMEIHub's free basic check identifies the device model, while its paid iCloud reports return specified status fields. Neither is a request to suspend service. Use the carrier's authenticated process and retain its confirmation instead.
+
+### Why is Lost Mode pending after I requested it?
+
+A pending request is not the same as an applied action. Apple explains that the device needs to be turned on and connected to Wi-Fi or cellular to appear online in Lost Mode. Review Find My directly; another IMEI report cannot force that connection.
+
+### Does turning off Lost Mode restore carrier service?
+
+Do not infer restoration from the phone's screen. If you suspended the line or reported the device to the carrier, use the carrier's recovery process and verify the relevant actions separately. Keep the original case reference so support can identify the report you need resolved.
+
+## What confirmation should you rely on next?
+
+Rely on the system responsible for the action you need verified, and keep its confirmation with the correct device or line record. This separates a pending device command from a carrier service change. An IMEI report can add a status observation, but cannot replace either account's action history.
+
+If a separate device-status question remains, compare [IMEIHub's report scopes](https://imeihub.net/services.php). Choose a report for its named field, while continuing to manage Lost Mode through Apple and cellular service through your carrier.
+ARTICLE_20261206_2
+    ],
+    [
         'slug' => 'iphone-imei-check-iphone-mirroring-mac',
         'title' => 'iPhone IMEI Check: Will iPhone Mirroring Work With Your Mac?',
         'meta_title' => 'iPhone IMEI Check: iPhone Mirroring Requirements',
