@@ -8,6 +8,139 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'ncc-phone-registration-suspended-dms-nigeria',
+        'title' => 'Is NCC Phone Registration Suspended? What\'s True',
+        'meta_title' => 'Is NCC Phone Registration (DMS) Suspended? Dec 2026 Facts',
+        'excerpt' => 'A 2 December report said Nigeria had suspended the NCC phone register. It was withdrawn and the NCC called it false. What to do about your phone now.',
+        'date' => '2026-12-07',
+        'tag' => 'News',
+        'body' => <<<'ARTICLE_DEC07_NIGERIA_DMS_SUSPENSION'
+**No. As of 7 December 2026 there is no confirmed suspension of the NCC's Device Management System (DMS).** On 2 December the state broadcaster Voice of Nigeria (VON) reported that the Federal Government had suspended the system indefinitely. VON then deleted the story and apologised to the Nigerian Communications Commission (NCC), and the NCC told Technext the report was "completely untrue, false, and misleading". If your phone has received a 30-day warning, treat the warning as still running.
+
+This page sets out what was reported, what was withdrawn, what has not changed, and what to do if you own or are about to buy a phone in Nigeria.
+
+## Quick Answer
+
+- **Is the DMS suspended?** No confirmed suspension. The only report saying so was withdrawn by the outlet that published it.
+- **Is my 30-day warning cancelled?** Nothing official says so. Assume the count continues.
+- **Does `*315#` still matter?** Yes. It is the official, free way to see the status the NCC holds for a handset.
+- **Should I buy an unverified phone now because "the rule is gone"?** No. That is the costly mistake this rumour causes.
+
+## What Happened, in Order
+
+| Date (2026) | Event |
+| --- | --- |
+| 7 October | NCC Device Checker goes live. Phones already active on Nigerian networks before this date are reported as verified automatically. |
+| 10 October | Warning SMS from the sender ID "NCC-Checker" begin, giving unverified devices 30 cumulative days before disconnection. |
+| 29 October | The House of Representatives adopts a motion by Hon. Sani Adamu Wakili asking the NCC to review how it implements the DMS. |
+| 1–24 November | The NCC reports restricting more than 3.5 million device-SIM connections linked to fake, invalid or cloned IMEIs. |
+| 2 December | VON publishes "FG Suspends NCC Device Management System After AMPAT's Advocacy". Other outlets repeat it. |
+| 2–4 December | VON deletes the report and apologises to the NCC. The NCC calls the report false. |
+
+Sources for the December events: [Techpoint Africa's updated report](https://techpoint.africa/news/ncc-denies-dms-suspension/), [Technext](https://technext24.com/news/ncc-debunks-dms-suspension-claims/), [BusinessDay](https://businessday.ng/technology/article/ncc-debunks-fg-suspension-of-device-management-system/) and [TechCity](https://www.techcityng.com/ncc-phone-registration-suspension-report-withdrawn/). The November figure was reported by [Nigeria Communications Week](https://www.nigeriacommunicationsweek.com.ng/2026/11/20/ncc-disconnects-millions-of-phones-over-type-approval-compliance).
+
+## Why the Rumour Was Believable
+
+The story did not come from a WhatsApp forward. It came from a government-owned broadcaster, and it arrived when many people expected a climbdown:
+
+- **Traders had been lobbying against the fees.** The Association of Mobile Phones and Allied Products Traders of Nigeria (AMPAT) rejected the registration charges on newly imported devices, reported at about ₦670 per IMEI for standard phones and more than ₦3,700 for high-end models.
+- **Lawmakers had already intervened.** The 29 October House motion asked for a review. It was a request, and it did not order the NCC to stop.
+- **Ordinary users were being caught.** People with genuine phones bought abroad or from private sellers were receiving the same warning as people with counterfeit handsets.
+
+A review being requested and a system being suspended are different things. Only the first has been confirmed.
+
+## What Has Not Changed
+
+- **The two tests.** The phone model needs NCC Type Approval, and the individual handset's IMEI needs to be verified in the DMS.
+- **The 30 cumulative days.** Press reports describe the allowance as cumulative: days on which the unverified phone uses a Nigerian network count, wherever they fall on the calendar.
+- **Older phones.** Devices active before the 7 October rollout, reported at about 231 million, were verified automatically.
+- **Who pays.** Reported DMS fees are charged to importers. No official consumer fee has been published.
+
+## What Is Still Unknown
+
+We could not find answers to these in any official notice or press report available on 7 December:
+
+- **A detailed NCC statement.** The denial reached the public through answers to journalists. BusinessDay noted the Commission had not yet published a full explanation of the programme's status.
+- **The route for personally imported phones.** The NCC has said a pathway is being developed for people who bring in a phone for their own use. The published advice so far is to call **315**.
+- **The outcome of the House review.** No result of the NCC's engagement with the relevant committees has been reported.
+- **Reconnection.** We found no published procedure for restoring a handset that has already been restricted.
+
+If any of these change, the announcement will appear on [ncc.gov.ng](https://ncc.gov.ng) before it appears anywhere else.
+
+## What to Do if You Received the 30-Day Warning
+
+- **Step 1 — Check the status yourself.** Dial `*315#` and choose the option to check this device, or enter the 15-digit IMEI in the Device Checker on the NCC website.
+- **Step 2 — Screenshot the result** with the date visible.
+- **Step 3 — Go back to the seller** with your receipt if you bought the phone in Nigeria. Uploading IMEIs is the importer's job, and a shop that sold you an unverified phone needs to fix it or refund you.
+- **Step 4 — Call 315** if you carried the phone in from abroad or bought it privately. Have your receipt and travel evidence ready.
+- **Step 5 — Keep your main line safe.** Move the SIM you rely on for bank alerts and OTPs to a verified phone until the status is settled.
+
+Do not stop at step 1 because of something you read about a suspension.
+
+## Buying a Phone This Month
+
+The practical risk of the rumour is that sellers repeat it. Expect to hear "they have cancelled that NCC thing" at Computer Village, in Wuse and in online listings. It is not true on the evidence available, so the buying routine is the same as it was in November:
+
+| Check | What it tells you | Where | Cost |
+| --- | --- | --- | --- |
+| NCC status | Is this handset approved and verified for Nigerian networks? | `*315#`, ncc.gov.ng or 315 | Free |
+| IMEI validity and model | Is the IMEI real, and does it decode to the phone in your hand? | [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) | $0.00 |
+| Blacklist abroad | Was it reported lost or stolen in the UK, US or UAE? | [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) | From $0.05 |
+| iCloud status | Is Activation Lock still on? | [iCloud ON/OFF](https://imeihub.net/service.php?slug=apple-icloud-status) | $0.01 |
+| SIM lock | Is the iPhone tied to a foreign carrier? | [Apple SIM-Lock Status](https://imeihub.net/service.php?slug=apple-sim-lock) | $0.05 |
+
+- **Run the NCC check in front of the seller**, on the phone being sold, before money changes hands.
+- **Read the IMEI from `*#06#`**, not from the box or a sticker.
+- **Check both IMEIs** on a dual-SIM phone.
+- **Get a receipt** with the IMEI, the seller's name and the date.
+
+imeihub is independent of the NCC. Our checks do not query the DMS, do not register a phone and cannot change an NCC status. They cover the history a Nigerian register does not hold: theft reports abroad, account locks and carrier locks. For the wider method, see [how to check if a phone is stolen or blacklisted by IMEI](https://imeihub.net/article/how-to-check-stolen-blacklisted-phone-imei).
+
+## How to Verify the Next Headline Yourself
+
+There will be more reports like this one. Before acting on any of them:
+
+- **Look for the NCC's own notice** on ncc.gov.ng or its verified social accounts. A policy change of this size is announced by the regulator or the ministry, in writing.
+- **Check whether the first outlet still carries the story.** In this case the original was deleted within days.
+- **Separate "asked to review" from "suspended".** Motions, petitions and trade association statements are pressure, not decisions.
+- **Test it.** Dial `*315#` and see what the official checker returns for your own handset.
+- **Ignore anyone asking for money, your NIN, BVN or bank details** to "register", "clear" or "re-activate" a phone. The NCC has warned about fake device registration websites.
+
+## Frequently Asked Questions
+
+**Has the Federal Government suspended NCC phone registration?**
+Not on any confirmed evidence. The 2 December report that said so was deleted by Voice of Nigeria, which apologised to the NCC. The NCC described the report as "completely untrue, false, and misleading".
+
+**I got the NCC-Checker SMS before 2 December. Is my phone safe now?**
+Nothing official has cancelled or paused the warnings. Check your status on `*315#` and follow up with the seller or the 315 helpline.
+
+**Did the House of Representatives stop the DMS?**
+No. On 29 October the House adopted a motion asking the NCC to review its implementation. A motion of that kind urges; it does not suspend a regulator's programme.
+
+**My phone was already cut off. Will it be reconnected?**
+We found no published reconnection procedure. Call 315 with your IMEI and proof of purchase, and ask the seller to resolve the IMEI record if the phone was bought in Nigeria.
+
+**I bought my iPhone in the UK for personal use. What should I do?**
+Keep the receipt and your travel evidence, check the status on `*315#`, and call 315. The NCC has said a route for personally imported devices is being developed, but the detailed steps had not been published when this page was written.
+
+**Do I need to pay anyone to verify my phone?**
+No official consumer fee has been published. The reported fees apply to importers. Checking a status is free.
+
+**Can imeihub tell me my NCC status?**
+No. Only the NCC's channels can. Our [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) confirms that the IMEI is valid and matches the model, which is a useful first step before you enter the number anywhere else.
+
+## Before You Decide
+
+The position may change, and if it does the NCC will say so. Until then, act on the rules that are confirmed to be in force.
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) — confirm the IMEI is valid and matches the model
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) — confirm the phone is not reported lost or stolen abroad
+- [IMEI Check by Country](https://imeihub.net/article/imei-check-by-country) — how Nigeria's rules compare with Pakistan, Kenya and others
+
+_Last verified against press reports on 7 December 2026. We could not open the NCC's own statement, so the NCC's position is quoted as reported by Technext and BusinessDay._
+ARTICLE_DEC07_NIGERIA_DMS_SUSPENSION,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
