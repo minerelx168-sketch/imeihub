@@ -8,6 +8,171 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'how-to-check-original-phone-ghana-fake-imei',
+        'title' => 'How to Check if a Phone Is Original in Ghana (2026)',
+        'meta_title' => 'How to Check if a Phone Is Original in Ghana: IMEI Tests',
+        'excerpt' => 'Fake and cloned phones are sold as original in Ghana. Run these IMEI, software and hardware checks before you pay at Circle or online.',
+        'date' => '2026-12-08',
+        'tag' => 'Guide',
+        'body' => <<<'ARTICLE_DEC08_GHANA_ORIGINAL_PHONE'
+## The short answer
+
+Ghana has **no public NCA shortcode or website** where a buyer can type an IMEI and be told a phone is genuine. Nigeria has `*315#`; Ghana's planned Central Equipment Identity Register (CEIR) has not been opened to the public. So in December 2026 the checking is still yours to do, and it takes about ten minutes:
+
+- **Read the IMEI.** Dial `*#06#` and compare the IMEI on screen with the box, the SIM tray and the Settings page.
+- **Look the IMEI up** and confirm it belongs to the brand and model you are being sold.
+- **Ask the maker.** Apple and Samsung both have official tools that a clone cannot pass.
+- **Test the hardware** with your own SIM in the phone before any money moves.
+
+One failed check is a reason to slow down. Two is a reason to walk away.
+
+_Last reviewed: 8 December 2026. Regulatory points come from the National Communications Authority's (NCA) published type approval material and Ghanaian press coverage. We could not open nca.org.gh directly while preparing this page, so confirm anything time-sensitive there._
+
+## "Fake" means three different things
+
+Sellers and buyers use one word for three separate problems. Each one fails a different test, which is why a single check is never enough.
+
+| What you were sold | What it really is | The test that catches it |
+|---|---|---|
+| **Clone** | A cheap Android handset in a copied iPhone or Galaxy body | Maker's own tools, benchmark and camera tests |
+| **Genuine phone, false story** | A real phone that is refurbished, carrier-locked, iCloud-locked or reported stolen abroad, sold as "brand new" or "clean" | IMEI lookup, blacklist and lock checks |
+| **Genuine phone, tampered** | A real phone with a replaced board, swapped housing or rewritten IMEI | IMEI comparison in three places, parts history |
+
+Most of the money lost in Ghana's used-phone trade is lost to the second kind. The phone is real, so it looks, feels and photographs like the real thing. The history is what is wrong with it.
+
+## Step 1: Read the IMEI from the phone, not from the seller
+
+- Dial `*#06#` on the keypad. A dual-SIM phone shows **IMEI1 and IMEI2**. A phone with eSIM also shows an EID.
+- Open **Settings > About phone** (Android) or **Settings > General > About** (iPhone) and read the IMEI there too.
+- Compare both with the sticker on the box and, on models that have it, the number printed on the SIM tray.
+
+All of them must match digit for digit. A box that does not match the phone is not proof of a fake, since traders mix boxes up, but it does mean the box tells you nothing and you should rely on the other checks.
+
+Be wary of any phone that shows no IMEI, an IMEI of all zeros, or one that is shorter than 15 digits.
+
+## Step 2: Confirm the IMEI belongs to that model
+
+The first eight digits of an IMEI are the **Type Allocation Code (TAC)**. It is issued for one specific model from one manufacturer. A clone usually carries an IMEI copied from some other handset, so the TAC gives it away.
+
+Run the number through a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) and read the result against the phone in your hand.
+
+| Lookup result | What it means |
+|---|---|
+| Same brand, same model as advertised | Passed this step. Carry on to the next ones |
+| Different brand or a much older model | Clone or rewritten IMEI. Stop |
+| "Invalid IMEI" or checksum error | The number was typed wrong, or it is made up. Re-read it from `*#06#` |
+| Right model, wrong storage or colour on the box | Likely a re-boxed or refurbished phone. Negotiate as used, not new |
+
+A matching TAC does not prove the phone is genuine on its own. A careful counterfeiter can copy the IMEI of a real phone of the same model. It removes the lazy fakes, which is most of them.
+
+## Step 3: Use the manufacturer's own check
+
+A clone can imitate menus. It cannot make the manufacturer's servers recognise it.
+
+### iPhone
+
+- Open **Settings > General > About** and note the **Serial Number** and **Model Number**.
+- Enter the serial at [checkcoverage.apple.com](https://checkcoverage.apple.com/). Apple should show the same model you are holding. For a paid report that also returns the purchase date and warranty status, use an [Apple Warranty Check](https://imeihub.net/service.php?slug=apple-warranty).
+- Read the first letter of the Model Number. **M** is a new retail unit, **F** is Apple-refurbished, **N** is a replacement unit issued by Apple service, and **P** is a personalised (engraved) unit. An "F" or "N" phone is genuine, but it is not the brand-new phone the seller may be charging for.
+- On iPhone XR and later, **Settings > General > About** lists **Parts and Service History** when a display, battery or camera has been replaced, and marks any part it cannot verify as "Unknown Part".
+- Open the **App Store**. A clone opens Google Play or a look-alike store instead.
+
+### Samsung Galaxy
+
+- Dial `*#0*#`. A genuine Galaxy opens Samsung's hardware test menu with tiles for the screen colours, touch, sensors and speaker. Most clones do nothing. A few carrier models disable this code, so treat a blank result as a warning and not as a verdict.
+- Open the **Samsung Members** app and run the diagnostics from the Support tab.
+- Check the model number in **Settings > About phone** against the one on the back or the box, then confirm it with a [Samsung Info Check](https://imeihub.net/service.php?slug=samsung-info), which also reports Knox Guard status.
+
+### Any Android phone (Tecno, Infinix, itel, Xiaomi, Pixel)
+
+- Open **Google Play Store > profile icon > Settings > About** and read **Play Protect certification**. It should say the device is certified. "Device is not certified" on a phone sold as a big-brand model is a serious red flag.
+- For Tecno, Infinix and itel, look for the **Carlcare** app. It is the brands' official service app and it shows the warranty status for the IMEI.
+- Compare the storage and RAM shown in Settings with what a file manager actually reports. Clones often display a false figure in the About screen.
+
+## Step 4: Check the history, because a real phone can still be a bad buy
+
+A genuine iPhone from the UK or US can be perfectly original and still become useless to you. These are the three checks that matter for "UK used" and "US used" stock.
+
+- **Blacklist.** A [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) shows whether the phone has been reported lost, stolen or blocked for unpaid finance abroad. Such a block may not bite on Ghanaian networks today, but it destroys resale value, it stops the phone working if you travel, and nobody knows yet how Ghana's CEIR will treat those records.
+- **iCloud Activation Lock.** If Find My is still on, the phone belongs to someone else's Apple account. Confirm with an [iCloud ON/OFF check](https://imeihub.net/service.php?slug=apple-icloud-status) and have the seller erase the phone in front of you.
+- **SIM lock.** A phone locked to a foreign carrier will reject MTN, Telecel and AT SIM cards. On iPhone, **Settings > General > About > Carrier Lock** should read "No SIM restrictions". You can verify remotely with a [SIM-Lock check](https://imeihub.net/service.php?slug=apple-sim-lock). Be careful with phones that only work through a thin chip placed under the SIM card. They are still locked, and an iOS update can shut them out again.
+
+## Step 5: Ten-minute hands-on test at the shop
+
+Do this at the counter, with your own SIM card, before you pay.
+
+- **Make a call and load a web page on mobile data.** This proves the phone registers on your network.
+- **Check 4G.** The phone should show 4G or LTE in an area where your other phone does.
+- **Take a photo and a video with every camera.** Clones have one working lens and several decorative ones.
+- **Charge it for two minutes** with the cable in the box, and watch that the percentage moves.
+- **Test fingerprint or Face ID, both speakers, the microphone and the vibration motor.**
+- **Feel the weight and the buttons.** Clones are often lighter, with rattling buttons and a screen that sits slightly proud of the frame.
+- **Factory reset it and set it up again.** A reset brings out Activation Lock, Google account lock (FRP) and company management screens that a quick look at the home screen hides.
+
+## What NCA type approval does and does not tell you
+
+The NCA runs a **type approval** regime for communications equipment. In outline, a model has to be approved before it may be imported and sold in Ghana, dealers are required to trade only in approved and genuine equipment, and the NCA has said its Type Approval Management System includes a database of approved equipment that the public and customs officers can consult. In early 2026 the NCA also ran a public consultation on updated technical standards for mobile handsets.
+
+That is useful, with limits a buyer should understand:
+
+- **Type approval is about a model, not your handset.** It says a given model met the standard. It cannot tell you whether the individual phone in front of you is a clone wearing that model's name.
+- **It says nothing about history.** A type-approved model can still be stolen, locked or refurbished.
+- **Used imports often arrive outside the dealer channel.** Much of the "UK used" stock in Ghana was never sold through an authorised local distributor, so there is no local warranty behind it.
+
+What a buyer can take from the regime is this: a phone bought from an authorised dealer, sealed, with a receipt and a local warranty card, is the lowest-risk purchase in Ghana. Everything else needs the steps above.
+
+## Where the risk is highest
+
+| Where you buy | Typical risk | What to insist on |
+|---|---|---|
+| Brand store or authorised dealer | Low | Receipt, warranty card, IMEI written on the receipt |
+| Established phone shop with a fixed address | Medium | All five steps, plus a written return period |
+| Open market stalls (Circle, Kejetia and similar) | Higher | All five steps, done by you, on the phone you will take home |
+| Social media and marketplace sellers | Higher | Meet in a public place, test before paying, never pay by mobile money in advance |
+| "Sealed" phone at a price far below the shops | Highest | Have the seal opened and the phone tested before payment, or leave |
+
+Watch for the **switch**. You test one phone, and a different one goes into the bag. Read the IMEI once more with `*#06#` on the phone you are actually carrying away, and make sure it is the number written on your receipt.
+
+## If you have already bought a fake
+
+- **Go back quickly, with the receipt and the box.** Reputable shops would rather exchange a phone than argue in front of customers.
+- **Keep the evidence.** Screenshots of the IMEI lookup, the listing or chat, and the mobile money transaction ID.
+- **Report it.** For a counterfeit, complain to the NCA's consumer channels. For fraud by a seller who has vanished, report to the Ghana Police Service. If you paid by mobile money, tell your network's fraud line at once, since a transfer is only sometimes recoverable and only when it is reported fast.
+- **Do not sell it on.** Passing a known counterfeit to the next buyer moves the loss to someone else and exposes you to the same complaint.
+
+## Frequently Asked Questions
+
+### Is there an NCA code to check if a phone is original in Ghana?
+
+No public one has been announced. The NCA approves phone models and is building a national IMEI register alongside the new SIM registration exercise, but it has not published a consumer shortcode or lookup page. Treat any website or WhatsApp number claiming to be the "NCA IMEI checker" as unverified.
+
+### Does `*#06#` prove a phone is genuine?
+
+No. It only displays the IMEI stored in the phone. The proof comes from what you do with that number: matching it to the box, checking that it belongs to the right model, and running the history checks.
+
+### Can a fake phone have a real IMEI?
+
+Yes. A clone can carry an IMEI copied from a genuine handset. That is why the manufacturer's own checks and the hands-on tests in Steps 3 and 5 matter as much as the lookup.
+
+### Is a "UK used" iPhone original?
+
+Usually it is a genuine Apple phone. The questions are whether it is network-locked, still tied to someone's iCloud account, or reported stolen or unpaid in the UK. Check all three before paying.
+
+### Will fake phones be blocked when Ghana's CEIR starts?
+
+Officials have named unapproved, substandard and duplicate-IMEI devices as targets of the register. No start date or blocking procedure has been published, so nobody can say which phones will be affected or when. A phone with a valid, unique IMEI that matches its model is in the safest position.
+
+### Are Tecno, Infinix and itel phones faked too?
+
+Yes, and so are their chargers and batteries. Use the Carlcare app to confirm the warranty against the IMEI, and check Play Protect certification.
+
+## Check it before you pay for it
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check): confirm the IMEI is valid and belongs to the model you are being sold
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist): see whether the phone has been reported lost, stolen or blocked abroad
+ARTICLE_DEC08_GHANA_ORIGINAL_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
