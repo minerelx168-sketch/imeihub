@@ -8,6 +8,174 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'imei-checker-online-match-multiple-reports',
+        'title' => 'IMEI Checker Online: How Do You Match Reports to Several Phones?',
+        'meta_title' => 'IMEI Checker Online: Match Reports to the Right Phone',
+        'excerpt' => 'Keep each device, identifier, service and result together when checking several phones. Avoid row mix-ups, duplicate orders and treating pending as clean.',
+        'date' => '2026-12-08',
+        'tag' => 'IMEI Guide',
+        'body' => <<<'ARTICLE_20261208_1'
+When using an IMEI checker online for several phones, match every result to the complete submitted identifier and selected service, not its position in a list. Keep a device reference, check time and available order reference together. A report can be accurate yet attached to the wrong inventory item if that relationship is lost.
+
+**Key Takeaways**
+
+- Record the complete 15-digit IMEI and its field label before checking.
+- Keep the device reference, service, request time and result in one record.
+- Treat IMEI and IMEI2 as separate identifiers belonging to the appropriate device.
+- Free model lookup, paid status reports and pending requests are different kinds of evidence.
+
+## What should one check record contain?
+
+Give each physical device a stable reference and give each check its own record. Store the full identifier and service beside that reference, then add the result without replacing the original request details. This lets you distinguish several checks of one phone from checks of several different phones.
+
+A simple record can contain: device reference, identifier label, identifier value, service selected, request time, available order reference, processing state and returned fields. These are suggested recordkeeping fields, not a claim about an IMEIHub export format or a required API schema.
+
+The [GSMA describes the IMEI](https://www.gsma.com/get-involved/working-groups/terminal-steering-group/imei-database/) as a 15-digit identifier. Keep it complete in your private working record. Model names are useful context, but several phones can have the same model; the name is not a reliable key for matching their reports.
+
+## How do you reconcile several results without mixing them up?
+
+Prepare and review one complete device-to-result relationship at a time, even if you organize many records together. Before assigning a result, compare the identifier and service with the request. If either is missing or mismatched, leave that record unresolved rather than filling the gap from its neighboring row.
+
+**1. Capture the device identity.** On iPhone, start at Settings > General > About. On a Galaxy tablet, use Settings > About tablet, as described in [Samsung's identifier guide](https://www.samsung.com/us/support/answer/ANS10002504/). A supported phone dialer may show identifiers with `*#06#`; keep each field label intact.
+
+**2. Assign a local device reference.** Use a stable inventory or case reference that you control. Do not reuse a row number as the only reference if sorting or filtering can change its position.
+
+**3. Record the selected service before submission.** A model lookup and a blacklist report for the same IMEI are different checks. Keep separate records when the question or service changes.
+
+**4. Attach the response to its request.** Compare the complete identifier and available order details. Keep an unresolved response separate if you cannot establish that match; do not infer it from arrival order.
+
+**5. Review exceptions before retrying.** Check the status of an existing request first. A missing, pending or failed result should remain labeled that way until you have evidence of its outcome.
+
+[Apple's identifier guide](https://support.apple.com/en-us/108037) documents Settings, computer and model-dependent physical locations. A SIM tray or back-case marking may be an alternate source, but compare it with the device when possible. Keep Apple Serial Number, EID and MEID out of a field that requests IMEI.
+
+## How should you distinguish report types and processing states?
+
+Keep the type of check separate from whether a result has arrived. A completed model lookup does not answer a blacklist question, and a pending blacklist request has not returned a clean result. Preserve the service name and exact response so that your record states only what was actually checked.
+
+| Record | What you can record | What you should not infer |
+| --- | --- | --- |
+| Free basic model lookup | Returned brand or model for the input | Blacklist or Find My status |
+| Paid GSMA Blacklist report | Its returned equipment-status fields | Carrier unlock or ownership |
+| Paid Find My / SIM Lock report | The specific account-lock or carrier-lock field | Every other status is clear |
+| Pending request | Still awaiting an outcome | Clean, failed or safe to reorder |
+| Failed or unmatched response | The failure or missing match | A result for the nearest row |
+
+The [IMEIHub service catalog](https://imeihub.net/services.php) separates free basic identification from paid reports. A lookup does not remove Activation Lock or a carrier lock. If you plan an integration, consult the [current API documentation](https://imeihub.net/api-docs) before designing requests; this checklist does not establish spreadsheet-upload support.
+
+For a hypothetical example, two identical iPhones may each need a model check and a blacklist check. That produces four check records for two devices. A shared model name cannot establish which of the two blacklist responses belongs to which handset.
+
+## Frequently Asked Questions
+
+Multiple-device checking creates two separate responsibilities: obtaining the right report and attaching it to the right device. A tidy list does not prove either step succeeded. These answers focus on preserving that relationship, including when a response is delayed or several devices share the same model name.
+
+### Can I match reports by their order in a list?
+
+Do not rely on list position as your only matching method. Sorting, filtering or copying can separate related rows in your own records. Match the complete submitted identifier and service, using an available order reference as additional evidence, before assigning a result to a device.
+
+### Does the same model mean two reports belong to the same phone?
+
+No. Multiple physical phones can share a model name, so matching that label is insufficient. Compare the complete identifier and the request record. A model result is useful context, but it cannot reconstruct a missing connection between an inventory item and a paid status report.
+
+### Should I submit another paid check if the first is pending?
+
+First inspect the existing request's status and the service's instructions. A delay alone does not establish failure, and another submission can create a second request. Keep the original reference available for support and record the eventual outcome without silently replacing its history.
+
+### Can one result stand for both IMEI and IMEI2?
+
+Record which identifier was actually submitted. Do not copy its result to another identifier without evidence that the service covers both. Keep IMEI and IMEI2 separately labeled under the same device record when appropriate, so later checks can be compared on the correct basis.
+
+## What should you verify before using the results?
+
+Review every device reference, identifier, service and response together before relying on the collection. Resolve mismatches explicitly and leave unanswered checks marked as unanswered. This makes the records useful for the next person reviewing them without converting an orderly spreadsheet into an unsupported claim about every phone's condition.
+
+Begin with [IMEIHub's free model lookup](https://imeihub.net/) when identification is the question. Select a paid report only for the additional status you need, and keep that result attached to its original request.
+ARTICLE_20261208_1
+    ],
+    [
+        'slug' => 'iphone-serial-number-check-finder-before-restore',
+        'title' => 'iPhone Serial Number Check in Finder Before You Restore',
+        'meta_title' => 'iPhone Serial Number Check in Finder Before Restore',
+        'excerpt' => 'Match the iPhone selected in Finder to its serial number before restoring. Separate device identity, backup selection and paid report results.',
+        'date' => '2026-12-08',
+        'tag' => 'Apple',
+        'body' => <<<'ARTICLE_20261208_2'
+An iPhone serial number check in Finder helps you confirm which connected device you selected before a restore. Compare Finder's serial with Settings > General > About on the intended iPhone when available. Treat that identity match separately from backup verification: a correct serial does not prove that your data is backed up or that restoration will succeed.
+
+**Key Takeaways**
+
+- Compare the serial number of the selected device, not just its displayed name or model.
+- Use Finder on a supported Mac; Apple Devices is the corresponding current Windows route.
+- Keep Apple Serial Number separate from the 15-digit IMEI, IMEI2, EID and MEID.
+- Factory restore, Restore Backup and a paid device report perform different tasks.
+
+## Why should you compare the serial before restoring?
+
+A familiar device name or matching model can make the wrong selection look plausible. Compare a device-specific identifier before taking an action that changes its contents. This is especially useful when a household or repair desk handles similar phones, but it remains sensible even when only one device is expected.
+
+Apple's [factory-restore instructions](https://support.apple.com/en-us/118107) state that the process removes information and settings and installs the latest software. They direct users to select the device in Finder or Apple Devices. Confirming the selected target is therefore a practical checkpoint before proceeding with those instructions.
+
+This check is about the phone currently selected on the computer. It is not a check of whether a seller owns a phone, whether a warranty applies, or which device appears in a cloud account list. Keep those other questions separate if they also matter.
+
+## How do you match the selected iPhone to its serial?
+
+Read the serial from the intended phone and compare it with the selected computer entry before continuing. Preserve the field labels and compare the values. If the phone cannot display its details or the computer does not identify it, resolve that uncertainty instead of treating a familiar name as confirmation.
+
+**1. Record the intended phone's serial.** If it is accessible, open Settings > General > About. Copy the value labeled Serial Number into a private note so you can compare it without relying on memory.
+
+**2. Open the supported computer app.** Apple's [identifier instructions](https://support.apple.com/en-us/108037) describe finding device details in Finder, Apple Devices or iTunes, depending on the computer and software.
+
+**3. Select and inspect the device.** Use [Apple's computer device-selection guide](https://support.apple.com/en-us/108392) if you cannot locate the entry. In Finder, review the General tab; in iTunes, use Summary. Locate the serial and compare it with your record. Follow any legitimate trust prompts on your own device and computer.
+
+**4. Keep nearby identifiers separate.** Apple explains that clicking Phone Number beneath the device name or model can reveal EID, IMEI/MEID and ICCID. Those fields are useful for other tasks but should not be compared as though they were the serial number.
+
+**5. Stop at the identity checkpoint.** Once the serial matches, independently check your backup and intended restore operation. If it does not match, reselect and investigate before taking an action that erases or replaces content.
+
+Model-dependent SIM-tray or back-case markings and original packaging can provide alternate identifier evidence, but a loose box is not confirmation of the selected computer entry. If you use an alternate record, note its source and any uncertainty about the match.
+
+## How are factory restore, Restore Backup and a lookup different?
+
+Separate the device you are acting on from the operation you intend to perform. Factory restoration changes the device's software and removes its contents; restoring a backup applies saved data through Apple's process. A model or status lookup performs neither operation and cannot select the target on your computer.
+
+| Task or evidence | Main purpose | Does not establish |
+| --- | --- | --- |
+| Serial comparison | Match the selected device to your record | Backup completeness |
+| Factory restore | Erase contents and restore device software | That your saved data is recoverable |
+| Restore Backup | Restore from a selected saved backup | That you selected the intended phone |
+| Free basic IMEI lookup | Identify the model from an IMEI | Finder selection or backup health |
+| Paid warranty, Find My or SIM Lock report | Return the specified status fields | Permission or readiness to erase data |
+
+Apple's [backup-restoration guide](https://support.apple.com/en-gb/118105) describes reviewing backup date and size and entering the password when an encrypted backup requires it. That is a separate review from matching the connected phone's serial. Do not substitute a favorable warranty result for it.
+
+[IMEIHub's catalog](https://imeihub.net/services.php) distinguishes free basic identification from paid status reports. A lookup does not perform a restore, recover a backup password, or remove Activation Lock or a carrier lock. It is not a prerequisite for checking the serial directly in Finder.
+
+## Frequently Asked Questions
+
+The useful outcome is a confirmed target device and a separately reviewed next action. Similar names, a plausible model result or an old screenshot cannot establish both. These answers explain how to keep identity evidence separate from backup availability and the operation selected in the computer app.
+
+### Can two iPhones have the same name in Finder?
+
+A displayed name is not a dependable unique identifier for this task. Do not use it alone to decide which device will receive an operation. Compare the serial of the selected entry with the intended phone's record, especially when you handle multiple similar devices.
+
+### Where can I see the serial number on my Mac?
+
+Apple documents the serial in the selected device's information in Finder. Review the General tab and compare the complete value with the intended iPhone's Serial Number field. If the computer does not show the device or its details, resolve that connection or identification problem first.
+
+### Does matching the serial prove my backup is usable?
+
+No. A serial match identifies the target device; it does not inspect the backup's contents, date or encryption password. Review the backup separately using Apple's guidance. Keep the identity check and backup check as distinct steps before choosing an operation that changes the phone's contents.
+
+### Will an IMEI report tell Finder which iPhone to restore?
+
+No. A report returns information about the submitted identifier, while you select the connected device in the computer app. A matching model result cannot make that selection for you. Confirm the serial in Finder and review the intended action directly before continuing.
+
+## What should happen after the serial matches?
+
+Continue only with the operation you intended, after reviewing its effects and the backup information you need. Preserve the matching serial in your own record so later support conversations refer to the same phone. If another device-status question arises, investigate it independently rather than repeating the identity checkpoint unnecessarily.
+
+For a separate model or status question, compare [IMEIHub's available checks](https://imeihub.net/services.php) and use the identifier that service accepts. For restoration itself, follow Apple's current instructions for your computer and iPhone.
+ARTICLE_20261208_2
+    ],
+    [
         'slug' => 'samsung-tab-a-imei-wifi-product-registration',
         'title' => 'No Samsung Tab A IMEI: How Do You Register a Wi-Fi Tablet?',
         'meta_title' => 'No Samsung Tab A IMEI? Register a Wi-Fi Tablet',
