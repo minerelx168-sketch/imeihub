@@ -19128,5 +19128,50 @@ For a transparent flat-rate US server unlock, use [iunlockmobile.com](https://iu
 Last Verified: 2026-11-30
 ARTICLE_20261207_REE_2026
     ],
+    [
+        'slug' => "gsma-how-to-check-if-imei-is-clean-2026",
+        'title' => "How to Check If an IMEI Is Clean in 2026? \u2014 Transparent Rate & Policy Matrix",
+        'meta_title' => "How to Check If an IMEI Is Clean in 2026 \u2014 $1.79 Blacklist Read (Under 5s) vs Free TAC",
+        'excerpt' => "A clean IMEI has no GSMA lost/stolen blacklist flag and no unpaid-financing hold. Verify it with a free TAC model match, then a $1.79 live blacklist read in under five seconds.",
+        'date' => "2026-11-30",
+        'tag' => "IMEI",
+        'body' => <<<'ARTICLE_20261208_EAN_2026'
+A clean IMEI means the device carries no GSMA lost/stolen blacklist flag and no unpaid-financing hold. Confirm it with a free TAC model match, then a live blacklist read at **$1.79 in under five seconds** — start with [IMEIHub's free GSMA TAC registry](https://imeihub.net/), then run the [SIM-lock policy report for US carriers](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status).
+
+| Check or action | Free / carrier-official route | Catch or condition | Transparent flat-rate route |
+| --- | --- | --- | --- |
+| TAC model & brand match | Free GSMA TAC registry (IMEIHub) | None | $0 |
+| Clean (blacklist) read | No free consumer read — GSMA blacklist is gated | "Free" sites gate the result | $1.79, under 5 seconds |
+| Carrier network unlock | Carrier policy: 40–365 days active + original account PIN | 40–365 day wait, needs original login | $8.40–$20.99 flat-rate, no PIN |
+| Reseller Flex (first-SIM) lock | 60-day carrier auto-unlock (FCC C-Block) | Relocks to first US eSIM | $1.79 GSX policy read first |
+
+## What does it mean for an IMEI to be "clean"?
+
+A clean IMEI is one the GSMA shared lost/stolen blacklist does not flag, and that carries no outstanding carrier-financing hold. Clean is a separate status from unlocked. Clean answers one narrow question — has this device been reported lost or stolen, or is it still being financed? — while unlocked answers another — can it be used on a different carrier? The two are independent. A device can be clean but carrier-locked: a paid-off iPhone still inside AT&T's 60-day active-service unlock window is clean and locked. The 15-digit IMEI is first validated with a Luhn checksum, then its leading 8 digits — the GSMA Type Allocation Code — resolve to the exact brand and model. That structural check is the free half of verifying a device; the blacklist read is the paid half.
+
+## Is there a free way to check if an IMEI is clean?
+
+No consumer-grade free blacklist read exists. The GSMA blacklist — the shared registry carriers populate when a phone is reported lost or stolen — is a gated commercial system, and no free web form queries it. A free checker only validates the Luhn checksum and resolves the 8-digit TAC to a brand and model, which confirms the phone is what the seller claims but says nothing about whether it is blacklisted or financed. Any site advertising a "free blacklist check" is almost always running that free TAC lookup and gating the actual blacklist result behind a payment step. The transparent price for the live read is $1.79, returned in under five seconds, with no hidden quote after you submit the IMEI.
+
+## Can a clean IMEI still be carrier-locked or financed?
+
+Yes. Clean, financed, and locked are three separate flags. A financed device can hold a clean (non-blacklisted) IMEI while still owing an installment balance, and a carrier-locked device is usually clean. Carrier unlock policies in 2026 differ by network: Verizon unlocks 60 days after activation under an FCC C-Block rule that also covers Straight Talk, Total Wireless, and Visible; AT&T unlocks after 60 days active with a $0 installment balance; T-Mobile after 40 days on postpaid; Cricket after 180 days of paid service; and Xfinity or Spectrum Mobile after 60 days active plus an active residential-internet login. US Reseller Flex stock from Best Buy, Target, and Walmart locks to whichever carrier eSIM is activated first. A $1.79 GSX read identifies the exact lock status before you pay to unlock.
+
+## What should I do if the IMEI comes back blacklisted?
+
+If the live read returns a lost/stolen flag, the block can only be cleared by the carrier, insurer, or authority that originally reported it — there is no third-party bypass, and any service that offers to "clean" a blacklisted IMEI for a fee is a fraud risk, so do not buy the device. A financing hold clears only when the installment balance is settled with the financing carrier, after which the flag drops from the shared registry, usually within a few days. Before any purchase, run the free TAC match to confirm the model, then the paid blacklist read to confirm status. The [SIM-lock policy report for US carriers](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status) gives the live check, and [IMEIHub's TAC registry](https://imeihub.net/) gives the free model match.
+
+## What to do next
+
+1. Locate the 15-digit IMEI (dial *#06# or read Settings → About) and confirm the TAC model match at [IMEIHub](https://imeihub.net/) for free.
+2. Run the $1.79 blacklist and carrier-lock read — returns in under five seconds.
+3. If locked, check the carrier's 2026 unlock policy (Verizon 60-day, AT&T 60-day, T-Mobile 40-day, Cricket 180-day) against your device.
+4. For a network unlock without the original account PIN, use the flat-rate US route ($8.40–$20.99).
+
+Sources: [FCC cell-phone unlocking](https://www.fcc.gov/general/cell-phone-unlocking) · [Verizon unlocking policy](https://www.verizon.com/about/consumer-safety/device-unlocking-policy)
+
+Last verified: 2026-11-30
+ARTICLE_20261208_EAN_2026
+    ],
 ];
 
