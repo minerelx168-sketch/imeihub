@@ -8,6 +8,209 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'block-stolen-phone-pta-imei-pakistan',
+        'title' => 'Block a Stolen Phone With PTA: IMEI Guide (2026)',
+        'meta_title' => 'How to Block a Stolen Phone With PTA by IMEI (Pakistan)',
+        'excerpt' => 'Phone snatched or lost in Pakistan? Block the SIM, then the IMEI through PTA\'s LSDS. Steps, details needed, timelines and how to unblock.',
+        'date' => '2026-12-09',
+        'tag' => 'Guide',
+        'body' => <<<'ARTICLE_DEC09_PAKISTAN_STOLEN_PHONE'
+## The short answer
+
+If your phone is snatched, stolen or lost in Pakistan, you can have its **IMEI blocked on every Pakistani mobile network** through the Pakistan Telecommunication Authority (PTA). The request goes through PTA's **Lost and Stolen Device System (LSDS)**, and it is free.
+
+Do these in order:
+
+- **Block the SIM first.** Call your operator from another phone. This protects your number, your OTPs and your mobile wallet.
+- **Secure your money and accounts.** Freeze JazzCash, Easypaisa and banking apps, then change your email and social media passwords.
+- **Report it to the police.** In Karachi, also report it to the Citizens-Police Liaison Committee (CPLC).
+- **File the PTA blocking request** with the IMEI. PTA says the handset is blocked within about 24 hours once the request is verified.
+
+A PTA block makes the handset useless on local networks. It does **not** find the phone or bring it back. Recovery is police work.
+
+_Last reviewed: 9 December 2026. The process below follows PTA's published guidance on LSDS as reported by Pakistani press in September 2026. We could not open pta.gov.pk directly while preparing this page, so confirm contact numbers and form details there before you rely on them._
+
+## Before anything else: the first 30 minutes
+
+The handset is the smaller loss. The SIM inside it receives the one-time passwords for your bank, your wallet and your WhatsApp, so the first calls are about the SIM and the money.
+
+| Order | Action | Why it comes here |
+|---|---|---|
+| 1 | Call your operator (Jazz, Zong, Telenor, Ufone or SCO) and block the SIM | Stops calls, OTP interception and wallet access through your number |
+| 2 | Call your bank and wallet provider to freeze mobile banking, JazzCash or Easypaisa | A thief with an unlocked phone can move money in minutes |
+| 3 | Mark the phone as lost in Find My (iPhone) or Find Hub (Android) | Locks the screen and shows the last known location |
+| 4 | Change passwords for email, then banking, then social media | Email resets everything else, so it goes first |
+| 5 | Report to the police and, in Karachi, to CPLC | Needed for recovery and for insurance |
+| 6 | File the PTA blocking request with the IMEI | Makes the handset unusable on Pakistani networks |
+
+Get a **replacement SIM** for the same number from your operator's franchise or service centre as soon as you can. It is issued against your CNIC and biometric verification. You will need the number working again to receive verification codes, including for the PTA request.
+
+## Find the IMEI when the phone is gone
+
+PTA cannot block a phone without its 15-digit IMEI. If you never wrote it down, you can usually still recover it:
+
+- **The box.** The IMEI is printed on the barcode label. Dual-SIM phones list IMEI1 and IMEI2.
+- **The purchase receipt or warranty card.** Official retailers print the IMEI on the invoice.
+- **Your Apple account.** Sign in at account.apple.com, open Devices and select the iPhone. The IMEI is listed there.
+- **Your Google account.** Open google.com/android/find, select the phone and tap the info icon to show the IMEI.
+- **The DIRBS registration record.** If you registered the phone yourself and paid PTA tax, the IMEI is on the confirmation message and the payment record.
+
+Once you have it, run the number through a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm it decodes to your brand and model. A request filed with one wrong digit blocks nothing, or blocks a stranger's phone.
+
+Do this today for the phones you still have: dial `*#06#`, screenshot the result and email it to yourself.
+
+## How to file the PTA blocking request
+
+PTA accepts lost and stolen handset complaints through its **Complaint Management System (CMS)**, which is available as a web portal and as an app for Android and iOS. People who cannot file online can call the PTA helpline or visit a PTA office.
+
+### What PTA asks for
+
+| Detail | Notes |
+|---|---|
+| Your name and father's name | As on your CNIC |
+| CNIC number | The complaint is tied to it, and you need it again to unblock |
+| City | Where you live or where the incident happened |
+| Mobile number used in the phone | The number used in the handset during the previous six months |
+| IMEI | 15 digits. Give both IMEIs if you have them |
+| Brand, model and colour | Helps PTA match the device to the IMEI |
+| Incident details | What happened, where and when |
+
+Earlier PTA guidance also said that the SIM used in the missing handset should be registered against the complainant's own CNIC, and that a verification code is sent to that number. That is the practical reason to get your replacement SIM before you file.
+
+### Filing it
+
+- **Open the PTA CMS app or the online complaint portal** and choose the lost or stolen handset option.
+- **Enter your details and the IMEI.** Type the IMEI from the box or your account, not from memory.
+- **Describe the incident** with the date and place.
+- **Submit and save the complaint reference number.** You cannot unblock the phone later without it.
+
+PTA has said blocking is expected **within 24 hours** after verification. Phones lost months or even years ago can still be blocked, as long as you have the correct IMEI and details.
+
+Filing a false report is a criminal offence. A block request is a sworn statement that the handset is yours and is missing.
+
+### If you cannot file online
+
+Press reports of PTA's September 2026 guidance give the toll-free helpline as **0800-55055**. Older articles list a different PTA number, so check the current one on pta.gov.pk before you call. Older guides also mention an email address for IMEI complaints, and several note that the email route has been retired. Treat the app, the portal, the helpline and PTA's zonal offices as the working channels.
+
+## What a PTA block does and does not do
+
+| A PTA block does | A PTA block does not |
+|---|---|
+| Stop the handset using any SIM on Pakistani networks | Locate or recover the phone |
+| Cover both IMEIs of a PTA-approved dual-SIM phone when one is blocked, according to PTA | Stop the phone working on Wi-Fi |
+| Make the phone much harder to resell locally | Erase your data. Use Find My or Find Hub for that |
+| Show up when a buyer checks the IMEI on DIRBS | Reliably block the phone in other countries |
+
+Two points catch people out.
+
+**Wi-Fi still works.** A blocked phone can still open your apps over Wi-Fi if the thief gets past the lock screen. Remote lock or erase is a separate step, and you should do both.
+
+**Activation Lock is your second wall.** On an iPhone, leave the device in your Apple account and do not remove it from Find My. As long as it stays there, nobody can erase and reactivate it without your Apple account password. Ignore any message that says your phone was "found" and asks you to sign in through a link. That message is how thieves try to get the password.
+
+## Check that the block went through
+
+After a day, check the IMEI the same way a buyer would:
+
+- **SMS:** send the 15-digit IMEI to **8484**.
+- **Web:** use the IMEI check on the DIRBS site, dirbs.pta.gov.pk.
+- **App:** use PTA's Device Verification System (DVS) app.
+
+A blocked result confirms the request was applied. If the status has not changed after a few days, quote your complaint reference number through the same PTA channel.
+
+## Police, CPLC and getting the phone back
+
+PTA has been clear that LSDS only blocks handsets. For recovery, owners are told to go to the police or to CPLC.
+
+- **Police.** Report the theft at the police station for the area where it happened and keep a copy of the report. Several provinces also accept reports through their police apps and service centres.
+- **CPLC (Karachi and Sindh).** CPLC keeps its own database of snatched and stolen phone IMEIs. Its published helplines are **1102**, 021-35662222 and 021-35682222. Have the IMEI ready when you call.
+- **Insurance.** If the phone was insured, the insurer will normally ask for the police report and proof of the IMEI block.
+
+Some owners wait a few days before asking PTA to block, hoping the police can trace the handset while it is still active on a network. That is a real trade-off, and it is your call. The SIM and the money should never wait.
+
+## How to unblock a recovered phone
+
+If the phone comes back, the block can be lifted:
+
+- **Only the person who filed the original request can apply.**
+- Apply through the same PTA complaint system.
+- Give the **original complaint reference number** and your **CNIC**.
+- PTA says the IMEI is expected to be unblocked within 24 hours after verification.
+
+If the police recovered the phone, keep their recovery paperwork with you. We found no published PTA rule that requires it for unblocking, but it settles any question about ownership.
+
+Lost the reference number? Contact PTA with your CNIC and the IMEI, and expect extra verification.
+
+## Buying a used phone: do not inherit someone else's block
+
+The same system matters when you are the buyer. A handset can be PTA approved and still be reported stolen later, because the owner can file a request long after the theft.
+
+Before you pay for a used phone in Hall Road, Saddar or on OLX:
+
+- **Check the DIRBS status.** Send the IMEI to 8484. Check both IMEIs on a dual-SIM phone.
+- **Ask for the original box and receipt** and match the IMEI on them to `*#06#`.
+- **Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist).** Many used iPhones and Galaxy phones in Pakistan are imported from the US, UK and Gulf. A phone reported stolen or unpaid abroad will not show in DIRBS.
+- **Check the locks.** For iPhones, an [iCloud ON/OFF check](https://imeihub.net/service.php?slug=apple-icloud) shows whether Find My is still tied to a previous owner.
+- **Get a written receipt** with the seller's name, CNIC number, the IMEI and the date.
+
+| Check | Answers | Misses |
+|---|---|---|
+| DIRBS via 8484 | Is it PTA compliant or blocked in Pakistan today? | Theft reports from other countries, future blocks |
+| International blacklist check | Was it reported lost, stolen or unpaid abroad? | Pakistan-only LSDS blocks |
+| iCloud / FRP lock check | Is a previous owner's account still on it? | Network status |
+| Receipt with CNIC | Who sold it to you | Nothing about the phone itself |
+
+If a phone you bought in good faith is blocked later, PTA will not unblock it for you, since only the original complainant can ask. Go back to the seller with your receipt, and to the police if the seller refuses to help.
+
+## Common mistakes
+
+- **Blocking the IMEI but not the SIM.** The SIM is what exposes your bank and wallet.
+- **Filing with the wrong IMEI.** Copy it from the box or your Apple or Google account.
+- **Removing the iPhone from your Apple account.** That switches off Activation Lock and hands the thief a sellable phone.
+- **Losing the complaint reference number.** Screenshot it and email it to yourself.
+- **Paying an "agent" to block or unblock.** The PTA process is free. Anyone charging for it is either a middleman or a scammer.
+- **Assuming non-PTA phones cannot be reported.** You can still report the theft to the police and lock the device remotely. Ask PTA whether it will act on an IMEI that was never registered.
+
+## Frequently Asked Questions
+
+### Is blocking a stolen phone through PTA free?
+
+Yes. PTA does not charge to block or unblock a lost or stolen handset.
+
+### How long does PTA take to block a stolen phone?
+
+PTA says the handset is expected to be blocked within 24 hours once the complaint has been verified. Check the result by sending the IMEI to 8484.
+
+### Can I block a phone without the IMEI?
+
+No. PTA needs the IMEI to identify the handset. Look on the box, the receipt, or in your Apple or Google account.
+
+### Can PTA track my stolen phone?
+
+No. LSDS blocks the handset on mobile networks. Tracing and recovery are handled by the police, and in Karachi by CPLC as well.
+
+### I lost the phone last year. Is it too late?
+
+No. PTA has said that phones lost months or years ago can still be blocked if you provide the correct IMEI and details.
+
+### Will a PTA-blocked phone work outside Pakistan?
+
+It may. The block applies to Pakistani networks, and other countries do not all share the same lists. That is one reason stolen phones are moved across borders, and one reason to run an international blacklist check on any imported used phone.
+
+### Can someone else unblock my phone?
+
+No. Only the person who filed the blocking request can apply, with the original complaint reference number and CNIC.
+
+## Bottom line
+
+Block the SIM, secure the money, report to the police, then file the PTA request with the correct IMEI and keep the reference number. The whole sequence takes an afternoon and costs nothing.
+
+If you are buying rather than reporting, check before you pay:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the brand and model behind an IMEI
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether a phone was reported lost or stolen abroad
+ARTICLE_DEC09_PAKISTAN_STOLEN_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
