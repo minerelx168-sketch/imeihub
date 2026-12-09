@@ -16559,5 +16559,148 @@ Registering on ceir.gov.mm takes less than ten minutes. The alternative — a pe
 MD,
     ],
 
-];
+    [
+        'slug'    => 'pta-temporary-registration-120-days-overseas-pakistanis',
+        'title'   => 'PTA Temporary Registration: 120 Days Tax-Free (2026)',
+        'meta_title' => 'PTA Temporary Registration: 120 Days Tax-Free Guide',
+        'excerpt' => 'Visiting Pakistan? Register one phone free on DIRBS for 120 days. See who qualifies, the steps, and what to check before you fly.',
+        'date'    => '2026-11-29',
+        'tag'     => 'Guide',
+        'body'    => <<<MD
+## The short answer
 
+If you are an **overseas Pakistani or a foreign national visiting Pakistan**, you do not have to pay PTA tax to use your own phone on a local SIM during a short stay. The **Pakistan Telecommunication Authority (PTA)** offers a **temporary registration** through its **DIRBS** portal that keeps one phone working for **up to 120 days per visit**, free of charge.
+
+The points that catch people out:
+
+- **The 120 days run from the date you land**, not the date you apply. Apply late and you get fewer days.
+- **It covers one device per visit.** A second phone used with a Pakistani SIM needs normal, taxed registration.
+- **It is only needed for a Pakistani SIM.** A phone that stays on international roaming with its foreign SIM does not need to be registered.
+- **It does not unlock anything.** A phone that is carrier-locked abroad will still refuse a Jazz, Zong, Telenor or Ufone SIM, registered or not.
+
+_Last reviewed: 29 November 2026. This guide is based on PTA's published procedure and FAQ for temporary registration and on Pakistani press coverage. We could not open pta.gov.pk directly while preparing it, so confirm time-sensitive details on the DIRBS portal before you travel._
+
+## Why visitors need this at all
+
+Pakistan runs the **Device Identification, Registration and Blocking System (DIRBS)**. Every phone that connects to a Pakistani network with a local SIM is matched by its **IMEI** against PTA's register. A phone that was brought in from abroad and is not registered gets a warning by SMS and is then **blocked from local networks after roughly 60 days**.
+
+Permanent registration means paying **FBR duties and taxes**, which on a recent flagship can cost as much as a mid-range phone. That is reasonable for an imported phone that will stay in the country. It makes little sense for someone visiting family for three weeks, which is the gap temporary registration fills.
+
+## Who qualifies
+
+| Visitor | Eligible? | ID used |
+|---|---|---|
+| Overseas Pakistani on a short visit | Yes | Passport plus CNIC or NICOP |
+| Foreign national (tourist, business visitor) | Yes | Passport |
+| Resident of Pakistan returning from a trip with a new phone | No, this is the normal taxed route | CNIC or passport |
+| Anyone staying beyond 120 days | Only for the first 120 days | As above |
+
+Your arrival is checked against **immigration (FIA) records** when you submit the application, so the passport you enter must be the one you actually travelled on.
+
+## What you need before you start
+
+- Your **passport number**, and your **CNIC or NICOP number** if you are a Pakistani citizen.
+- Your **date of arrival** and your expected date of departure.
+- The phone's **IMEI**. Dial `*#06#`. A dual-SIM phone shows two IMEIs, and you should enter both.
+- A **Pakistani SIM number**. Buy and biometrically activate the SIM first, at an operator franchise or service centre, in your own name.
+- An **email address** you can read in Pakistan, for the one-time password.
+
+## How to apply on DIRBS, step by step
+
+- **Step 1:** Open the Device Registration System at `dirbs.pta.gov.pk/drs` and create an account, or sign in if you made one on an earlier visit.
+- **Step 2:** Choose the option for **Temporary Registration for Overseas Pakistanis and Foreign Nationals**.
+- **Step 3:** Select whether you are an overseas Pakistani or a foreigner and enter your passport details, plus CNIC or NICOP if it applies.
+- **Step 4:** Enter your arrival date and tentative departure date.
+- **Step 5:** Enter the phone's IMEI or IMEIs and the Pakistani SIM number you will use.
+- **Step 6:** Confirm the one-time password sent to your email and mobile number, then submit.
+- **Step 7:** Check the result. Send the IMEI by SMS to **8484** or look it up on the DIRBS verification page. The phone should show as registered rather than non-compliant.
+
+There is **no fee**. PTA does not charge for temporary registration, and nobody at an airport kiosk or a mobile market needs to be paid to do it for you.
+
+## How the 120 days are counted
+
+This is where most visitors lose time.
+
+| When you apply | Days of use you can expect |
+|---|---|
+| Day of arrival | Up to 120 |
+| 10 days after arrival | About 110 |
+| 30 days after arrival | About 90 |
+| 60 days after arrival | About 60 |
+| After day 120 | None. Normal registration and tax apply |
+
+The window is tied to your arrival date, and PTA's FAQ uses the 30-day example itself. Apply in your first few days. Do not wait for the warning SMS.
+
+The facility is available **on each visit**, so you apply again the next time you enter the country. Each application is tied to that trip's arrival record.
+
+## Temporary or permanent: which one fits you
+
+| | Temporary registration | Permanent registration |
+|---|---|---|
+| Cost | Free | FBR duty and taxes, set by model |
+| Duration | Up to 120 days from arrival | For the life of the phone |
+| Devices | One per visit | No fixed personal limit, each one taxed |
+| Who it suits | Visitors who will take the phone back out | Residents, or anyone leaving the phone in Pakistan |
+| Selling or gifting the phone locally | New owner must register and pay | Phone is already compliant |
+
+Tax for permanent registration depends on the model and on whether you register on a **passport** or a **CNIC**, with the passport route generally lower. FBR revised the customs values of many used models in January 2026, so figures from older blog posts are often out of date. Use the amount the DIRBS portal generates for your IMEI.
+
+## What happens when the 120 days end
+
+- **You have left Pakistan:** nothing. The registration lapses and you owe nothing.
+- **You are still in Pakistan:** the phone stops working on local SIMs until it is permanently registered and the tax is paid. Wi-Fi keeps working.
+- **You left the phone with a relative:** it will be blocked on local networks. Whoever keeps it must register it through DIRBS or an operator's customer service centre and pay the tax.
+
+An extension beyond 120 days is not part of the published scheme. If you already know you are staying five or six months, budget for permanent registration.
+
+## Check the phone before you fly
+
+Temporary registration fixes the tax problem. It does not fix a phone that has problems of its own, and those are easier to sort out before you are standing at a franchise counter in Lahore or Karachi.
+
+- **Confirm the IMEI is genuine and matches the model.** Run a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check). An IMEI that decodes to a different model is a common reason for a rejected application.
+- **Make sure the phone is not SIM-locked.** A US or UK carrier-locked iPhone will not accept a Pakistani SIM at all. An [iPhone SIM-Lock Check](https://imeihub.net/service.php?slug=apple-sim-lock) shows the lock status and the carrier holding it.
+- **Check the blacklist if the phone is second-hand.** A [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) shows whether it has been reported lost, stolen or blocked for unpaid finance.
+- **Buying a phone abroad as a gift?** Also confirm [iCloud Activation Lock status](https://imeihub.net/service.php?slug=apple-icloud-status) for iPhones or run a [Samsung Info Check](https://imeihub.net/service.php?slug=samsung-info) for Galaxy devices. Remember that a gift left behind in Pakistan needs permanent registration.
+
+## Common problems and fixes
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| Arrival record not found | Passport number mistyped, or applying within hours of landing | Recheck the number against the passport you entered on; try again the next day |
+| IMEI rejected | Typing error, or an IMEI that does not belong to that model | Re-read it from `*#06#`, then verify the IMEI |
+| No OTP received | Email filtered, or SIM not yet active | Check spam; make sure the local SIM has finished activation |
+| Second IMEI still shows non-compliant | Only one IMEI of a dual-SIM phone was entered | Contact PTA through the portal's complaint option |
+| Phone shows "No Service" with a local SIM | Carrier lock from the country of purchase | Ask the original carrier to unlock it. PTA cannot |
+
+## Frequently Asked Questions
+
+### Is PTA temporary registration really free?
+
+Yes. PTA describes the process as free of cost and fully online. If someone asks for a fee to "activate 120 days", you are paying for their time, not for the registration.
+
+### Can I register two phones for 120 days?
+
+No. The facility covers one mobile device per visit. A second phone can stay on Wi-Fi or on roaming with its foreign SIM without registration.
+
+### Do I need to register if I only use roaming?
+
+No. DIRBS applies to phones using Pakistani SIMs. A phone on international roaming with its home SIM is not blocked, though roaming charges are usually far higher than a local data package.
+
+### Can I use the 120 days again on my next trip?
+
+Yes. The facility can be used on each visit, and you submit a new application each time.
+
+### I applied a month after landing. Do I still get 120 days?
+
+No. The count starts from your arrival date, so you get roughly the 90 days that remain.
+
+### Does temporary registration make a non-PTA phone "PTA approved"?
+
+No. It is a time-limited allowance linked to your travel record. Once it lapses the phone is non-compliant again, which matters to anyone buying it from you.
+
+## Bottom line
+
+Activate a local SIM, apply on `dirbs.pta.gov.pk/drs` in your first few days, and confirm the result on 8484. That gives a visitor up to four months of normal service without paying duty. Before you travel, spend two minutes making sure the phone is unlocked and its IMEI is clean with a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check), because those are the two problems PTA cannot solve for you.
+MD,
+    ],
+];
