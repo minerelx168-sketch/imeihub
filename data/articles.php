@@ -8,6 +8,167 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'imei-checker-online-wrong-number-submitted',
+        'title' => 'IMEI Checker Online: What If You Submitted the Wrong Number?',
+        'meta_title' => 'IMEI Checker Online: Submitted the Wrong Number?',
+        'excerpt' => 'Compare the submitted IMEI with your device, preserve the order reference, and distinguish an input mistake from a failed lookup before paying again.',
+        'date' => '2026-12-09',
+        'tag' => 'IMEI Guide',
+        'body' => <<<'ARTICLE_20261209_1'
+An IMEI checker online cannot interpret the number you intended to submit. If you entered the wrong identifier, compare the saved request with the phone, keep the order reference, and ask support about that specific order. Do not relabel its report as a result for the correct phone or assume a refund has occurred.
+
+**Key Takeaways**
+
+- Compare the complete 15-digit IMEI, including its IMEI or IMEI2 label.
+- Keep the original submitted value and corrected value separately.
+- A valid input format does not confirm that you selected the intended device.
+- Free model lookup, a paid report, and a refund decision answer different questions.
+
+## How can you confirm that the submitted number is wrong?
+
+Compare the value recorded for the request with a fresh reading from the intended device. Check the field label as well as every digit. If they differ, preserve both versions and identify where the mismatch occurred before deciding whether a new lookup is necessary for your original question.
+
+**1. Reopen the device identifier.** On iPhone, use Settings > General > About and copy the IMEI. On a supported phone dialer, `*#06#` can display identifiers. Keep IMEI2 separately labeled when present; neither EID nor Apple Serial Number should be pasted into an IMEI-only field.
+
+**2. Compare the saved submission.** Use the order details or your original confirmation. If the submitted value is not visible, ask support to help identify it using the order reference instead of guessing from the returned model name.
+
+**3. Preserve the discrepancy.** Record “submitted value” and “intended value” in a private note. Do not overwrite the original entry or edit the returned report to make it appear to describe another identifier.
+
+**4. Identify the question still unanswered.** If you needed only basic model identification, a corrected free lookup may suffice. If you needed blacklist or Find My status, the result for a different identifier does not answer that question for your phone.
+
+[Apple's identifier guide](https://support.apple.com/en-us/108037) also describes computer, packaging and model-dependent physical locations. A SIM-tray or back-case marking can be an alternate source on supported models; compare it carefully rather than assuming a loose tray or box belongs to the phone.
+
+## Can a valid-looking result still be for the wrong device?
+
+Yes. Input validation and device selection are separate checks. A number can satisfy a form's requirements without being the identifier you meant to submit. Even a familiar model name is insufficient: two devices can share that model, so compare the complete identifier before applying a report to your phone.
+
+| Evidence | What it establishes | What remains unresolved |
+| --- | --- | --- |
+| Accepted IMEI input | The request passed that route's input checks | Whether you chose the intended device |
+| Free basic model result | Returned model information for the input | Blacklist, Find My or SIM Lock status |
+| Paid status report | The specific returned fields for that request | Status of a different identifier |
+| Corrected private note | Your intended value is now documented | Whether the original order can be changed |
+
+For example, accidentally pasting another phone's IMEI can produce a plausible model result. The problem is the choice of input, not necessarily an incorrect database response. That distinction helps support understand what happened without treating every discrepancy as a report defect.
+
+## What should you ask support before buying another report?
+
+Ask whether the existing order can be corrected or otherwise resolved, and include the order reference and a concise description of the mistake. Do not assume that a completed request is editable. Separate your request for help from any claim that the provider failed to deliver the service ordered.
+
+The current [IMEIHub refund policy](https://imeihub.net/refund-policy) describes automatic wallet refunds for handled provider failures. It also says processing orders remain charged and that connection errors do not establish failure. It does not promise an automatic refund for entering a different valid IMEI.
+
+A useful support message states the service, order reference, submitted identifier, intended identifier and observed order status. Send these privately through the [contact page](https://imeihub.net/contact.php). Ask what action is available; do not send account passwords or payment-card details to explain an identifier mistake.
+
+## Frequently Asked Questions
+
+A submission mistake needs an order-specific review, not a change to the phone's identity. Keep the original evidence intact while you establish which check, if any, remains necessary. These answers distinguish correcting your records from changing a processed request or receiving a wallet credit for that request.
+
+### Can I edit the IMEI after submitting a paid check?
+
+Do not assume that you can. Check the order's available controls and ask support about the specific reference if no correction option appears. Changing a number in your own note does not change the identifier already sent for processing or the report returned for it.
+
+### Will a valid IMEI always belong to my phone?
+
+No. A valid number may be copied from another device or another labeled field you did not intend to use. Compare the complete submitted value with the intended phone's IMEI. A familiar model name is supporting context, not proof of that match.
+
+### Does a typo guarantee an automatic refund?
+
+No automatic refund for a mistaken valid identifier is promised by the cited policy. Its automatic wallet-credit provision concerns handled provider failures. Explain the input mistake to support with the order reference and wait for the order-specific outcome instead of assuming those situations are equivalent.
+
+### Should I pay again immediately with the correct number?
+
+First establish the original order's status and confirm the corrected identifier and required service. A second submission is a separate request, not an edit to the first. If you are uncertain about a pending order or its charge, contact support before creating another paid request.
+
+## What is the safest next step after resolving the mistake?
+
+Keep the original order and its outcome in your records, then use the verified identifier for any genuinely missing check. Before submitting again, compare the field label, full value and selected service together. This brief review prevents the correction process from creating another report that answers the wrong question.
+
+Use [IMEIHub's service catalog](https://imeihub.net/services.php) to distinguish free basic identification from paid GSMA Blacklist, Find My or SIM Lock reports. A lookup reports information; it does not remove Activation Lock or a carrier lock.
+ARTICLE_20261209_1
+    ],
+    [
+        'slug' => 'iphone-serial-number-check-diagnostics-session',
+        'title' => 'iPhone Serial Number Check Before a Diagnostics Session',
+        'meta_title' => 'iPhone Serial Number Check Before Apple Diagnostics',
+        'excerpt' => 'Identify your iPhone before diagnostics, record the symptom and test result, and separate hardware testing from warranty, blacklist and lock reports.',
+        'date' => '2026-12-09',
+        'tag' => 'Apple',
+        'body' => <<<'ARTICLE_20261209_2'
+An iPhone serial number check helps you attach a diagnostics session to the correct device; it does not test the hardware by itself. Record the phone's serial, model and symptom, then follow Apple's current diagnostics instructions for that device. Keep the diagnostic outcome separate from warranty, blacklist and carrier-lock reports, because each answers a different question.
+
+**Key Takeaways**
+
+- Find Apple Serial Number in Settings > General > About when accessible.
+- Keep a 15-digit IMEI, IMEI2, EID and MEID separate from the requested serial.
+- Record the actual test and outcome, not merely that a session was opened.
+- Free identification and paid status reports do not perform component tests.
+
+## What should you record before starting diagnostics?
+
+Record the device identity and the specific behavior you want investigated before opening a session. A useful note connects the serial, model, symptom and circumstances, so the eventual result can be interpreted against the original problem. Avoid reducing an intermittent issue to a vague statement that the phone is broken.
+
+**1. Identify the phone.** Open Settings > General > About and copy Serial Number when possible. [Apple's identifier instructions](https://support.apple.com/en-us/108037) also explain finding identifiers through a computer or original packaging. Note which source you used if the phone itself is inaccessible.
+
+**2. Describe one reproducible symptom.** For example, record which speaker sounds distorted, which camera view is affected, or which screen area misses touches. Include whether the issue occurs consistently or only under particular circumstances. This is your observation, not a diagnosis.
+
+**3. Record the conditions.** Note relevant accessories, the app or action involved, and any recent repair. These details help you compare the original symptom with the conditions during a test without assuming that an accessory caused the problem.
+
+**4. Keep a session record.** Leave space for the test name, date, result and any reference shown. A note saying only “checked” loses the distinction between starting a session, completing a test and receiving an outcome.
+
+Do not infer the serial from a 15-digit IMEI or shorten an EID to fit a different field. Follow the label requested by the support or diagnostics workflow. Physical markings vary by model, so a SIM tray is not a universal serial-number source.
+
+## How do you choose the right diagnostics route?
+
+Use the current Apple instructions for your model and the workflow you are actually following. Requirements and entry steps can differ between software versions and repair processes. If the expected option is missing, verify eligibility and instructions before trying unrelated button combinations or buying a report to unlock the menu.
+
+Apple's current [diagnostics-mode guide](https://support.apple.com/en-us/101944) lists iPhone 14 models and later for its Recovery Assistant route and requires Wi-Fi access. It describes entering Recovery Assistant and selecting Diagnostics Mode. Follow the linked instructions on the device; this article is not a replacement for that procedure.
+
+Check eligibility before arranging a session. If your model or software does not match the documented route, use Apple Support for the appropriate path. A paid IMEI report does not add diagnostics-mode support to an unsupported device.
+
+## How should you compare diagnostics with lookup reports?
+
+Match the evidence to the question it can answer. A diagnostic test investigates a function under the test conditions, while an identifier lookup returns information associated with the submitted number. Neither should be silently substituted for the other when discussing a repair, a warranty question or a network restriction.
+
+| Check | Useful question | Separate question |
+| --- | --- | --- |
+| Serial comparison | Which phone does this record describe? | Does its hardware work? |
+| Apple diagnostic test | What did this named test find? | Does every possible fault disappear? |
+| Free basic model lookup | What model is associated with this IMEI? | Is repair needed? |
+| Paid warranty report | What coverage fields were returned? | What caused the symptom? |
+| Paid GSMA Blacklist / SIM Lock report | What equipment or carrier-lock status was returned? | Does a camera or speaker function? |
+
+[IMEIHub's service catalog](https://imeihub.net/services.php) distinguishes free identification from paid reports. Find My / Activation Lock and SIM Lock are also different from a component-test outcome. A lookup does not remove either lock or carry out a repair.
+
+If a test outcome and your experience seem inconsistent, retain both: the exact outcome and your original symptom description. That is more useful for further investigation than rewriting the outcome as “everything passed” or dismissing the symptom because a database report looked favorable.
+
+## Frequently Asked Questions
+
+The serial connects the evidence to a device, but the test name and outcome explain what was examined. Keep those details together when asking for help. These answers clarify what a session proves and why identification, component testing and status reporting remain separate parts of a useful support record.
+
+### Does a serial lookup start Apple Diagnostics?
+
+No. Reading a serial or requesting a lookup does not start tests on the phone. You must follow the applicable Apple diagnostics workflow separately. Keep a record of the test you actually completed rather than treating the existence of a serial-based report as a completed session.
+
+### Can I use an IMEI instead of a requested serial number?
+
+Use the identifier the form requests. An IMEI and Apple Serial Number are different fields, even when both describe the same phone. If you cannot retrieve the requested value, follow the support instructions for that situation rather than altering another identifier to make it fit.
+
+### Does a passed test mean every component is fault-free?
+
+Treat the result as evidence about that test under its conditions. It is not a blanket guarantee covering every possible symptom or future failure. Preserve any recurring issue description and tell support which test ran, what it reported and when the original behavior still occurs.
+
+### Does a clean blacklist report replace diagnostics?
+
+No. A blacklist report concerns the equipment status returned for an identifier; it does not exercise the display, microphones or cameras. Use diagnostics for a functional concern and the appropriate status report for a network-status question. Neither result should be presented as proof of the other.
+
+## What should you do with the completed test result?
+
+Save the device identity, test name, result and remaining symptom together so the next support conversation starts with usable evidence. If the issue persists, explain the difference between what you observed and what the test found. Keep coverage and lock questions separate unless they become relevant to the next action.
+
+Apple notes that a service provider may perform additional tests. For a separate identification or status question, choose an appropriate [IMEIHub check](https://imeihub.net/services.php); for a functional fault, continue through [Apple's support service](https://getsupport.apple.com/).
+ARTICLE_20261209_2
+    ],
+    [
         'slug' => 'imei-checker-online-match-multiple-reports',
         'title' => 'IMEI Checker Online: How Do You Match Reports to Several Phones?',
         'meta_title' => 'IMEI Checker Online: Match Reports to the Right Phone',
