@@ -8,6 +8,208 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'blokir-imei-hp-hilang-stolen-phone-indonesia',
+        'title' => 'Blokir IMEI HP Hilang: Stolen Phone Guide, Indonesia',
+        'meta_title' => 'Blokir IMEI HP Hilang: Block a Stolen Phone in Indonesia (2026)',
+        'excerpt' => 'Phone lost or stolen in Indonesia? Block the SIM, protect m-banking, file a police report, and see what IMEI blocking can and cannot do.',
+        'date' => '2026-12-10',
+        'tag' => 'Guide',
+        'body' => <<<'ARTICLE_DEC10_INDONESIA_STOLEN_PHONE'
+## The short answer
+
+If your phone is lost or stolen in Indonesia (*HP hilang* or *HP dicuri*), the SIM card and your money matter more than the IMEI in the first hour. Do these in order:
+
+- **Block the SIM card** (*blokir kartu SIM*) through your operator. This stops one-time passwords reaching the thief.
+- **Freeze mobile banking and e-wallets** such as GoPay, OVO, DANA and ShopeePay, then change your email password.
+- **Lock or erase the phone remotely** with Find My (iPhone) or Find Hub (Android).
+- **Report it to the police** and keep the loss or theft report.
+- **Ask about an IMEI block** (*blokir IMEI*) with the police report and proof of ownership.
+
+The last step is where Indonesia differs from many countries. Indonesia has run a national IMEI register (CEIR) since 2020, but it was built to block **unregistered and smuggled phones**, not stolen ones. The Ministry of Communication and Digital Affairs (Komdigi) announced a voluntary stolen-phone IMEI blocking service in late 2025. We could not confirm from an official source that it is open to the public yet.
+
+_Last reviewed: 10 December 2026. This page relies on Indonesian press coverage of Komdigi statements from September 2025 to April 2026 and on operator help pages. We could not open komdigi.go.id directly while preparing it. Check Komdigi's own channels for the current status before you rely on the IMEI blocking section._
+
+## The first 30 minutes
+
+A thief with an unlocked phone and a working SIM can reset passwords and move money long before any IMEI block takes effect. Work down this table.
+
+| Order | Action | Why it comes here |
+|---|---|---|
+| 1 | Block the SIM through your operator's call centre, app or service centre | Stops calls, SMS and OTP codes on your number |
+| 2 | Call your bank and e-wallet providers to freeze m-banking, GoPay, OVO, DANA or ShopeePay | Money can be moved in minutes |
+| 3 | Mark the phone as lost in Find My or Find Hub | Locks the screen and shows the last known location |
+| 4 | Change passwords: email first, then banking, then WhatsApp and social media | Your email account resets everything else |
+| 5 | File a police report | Needed for the SIM replacement, insurance and any IMEI block request |
+| 6 | Ask for an IMEI block | Makes the handset harder to use and resell in Indonesia |
+
+### Blocking the SIM
+
+Every Indonesian operator can suspend a number on request. Call from another phone, use the operator's app from another device, or walk into a service centre.
+
+- **Telkomsel:** call **188** and follow the menu for blocking your own number. Telkomsel also handles this through GraPARI outlets and its online GraPARI service.
+- **Indosat Ooredoo Hutchison (IM3, Tri), XLSMART (XL, Axis, Smartfren):** use the operator's app, official call centre or the nearest service centre. Take the hotline number from the operator's own website, not from a search result or a social media reply.
+
+To prove the number is yours, operators usually ask for your **KTP (NIK)**, sometimes your **family card (KK) number**, and the lost number itself. Telkomsel may also ask for recent numbers you called from that SIM.
+
+Order a **replacement SIM with the same number** at the same time. You will need it to receive verification codes while you recover your accounts. Since January 2026, SIM registration in Indonesia uses **face biometric verification**, so expect an identity check in person or in the app.
+
+Do not just let the number lapse. Until it is blocked, the old SIM keeps receiving OTP codes.
+
+## Find the IMEI when the phone is gone
+
+Any block request, police report or insurance claim is stronger with the 15-digit IMEI. You can usually still find it:
+
+- **The box.** The IMEI is on the barcode label. Dual-SIM phones list IMEI1 and IMEI2.
+- **The receipt or warranty card** (*nota* or *kartu garansi*). Official stores print the IMEI on it.
+- **Your Apple account.** Sign in at account.apple.com, open Devices and select the iPhone.
+- **Your Google account.** Open google.com/android/find, select the phone and tap the info icon.
+- **Bea Cukai paperwork.** If you registered an imported phone with customs, the IMEI is on the registration record.
+
+Run the number through a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm it decodes to your brand and model. One wrong digit means the report describes a different phone.
+
+For the phones you still have: dial `*#06#`, screenshot the result and email it to yourself today.
+
+## File a police report
+
+Go to the police station (Polsek or Polres) for the area where the phone went missing and ask for the integrated service desk (SPKT). Bring:
+
+- Your **KTP**, or passport if you are a visitor
+- The **IMEI**, brand, model and colour
+- **Proof of ownership**: receipt, box, or a photo of the box label
+- The date, time and place of the incident
+
+A **lost** phone normally gets a loss report letter (*surat keterangan kehilangan*). A **stolen or snatched** phone should be reported as a crime so that a formal police report is opened. Ask for a copy either way, and check that the IMEI on it is correct.
+
+Tourists in Bali, Jakarta or Lombok should also get the report for travel insurance. Most insurers will not pay a theft claim without one.
+
+## Can you block a stolen phone by IMEI in Indonesia?
+
+This is the part most online guides get wrong, so here is what is actually known.
+
+### What exists: CEIR for illegal imports
+
+Indonesia's Central Equipment Identity Register connects Komdigi, the Ministry of Industry (Kemenperin), Customs (Bea Cukai) and every mobile operator. Since 2020 it has blocked phones whose IMEI is **not registered** in the national database. That is the system behind the "IMEI tidak terdaftar" problem with ex-international phones.
+
+It works at the network level. A blocked IMEI gets no cellular service from any Indonesian operator, although the phone still works on Wi-Fi.
+
+### What was announced: voluntary stolen-phone blocking
+
+In late September and October 2025, Komdigi officials said the ministry was preparing rules that would let owners block the IMEI of a lost or stolen phone. As reported by Kompas, Tempo, CNN Indonesia and others, the plan was:
+
+- **Voluntary.** Owners who want the protection opt in. Nobody is forced to register.
+- **Not a transfer-of-ownership system.** After a public backlash, Komdigi said it was not introducing a "balik nama" process like the one for motor vehicles.
+- **Free**, according to the ministry.
+- **Reversible.** If the phone is found, the owner can ask for it to be unblocked.
+- **Verified.** Officials and commentators said a request would need the reporter's identity, proof of ownership such as a receipt, and the IMEI, to stop people blocking phones that are not theirs.
+
+At the time, Komdigi gave **no start date**. Press coverage in April 2026 still described the service as being prepared.
+
+### What we could not confirm
+
+Several Indonesian blogs published in 2026 describe an online Komdigi form for blocking a stolen phone and present it as live. They do not agree with each other on the web address, and we found no official announcement behind them. At least one of those guides later published a correction.
+
+Other guides say you can take a police report to your operator and have the IMEI blacklisted. Some customers report that operators accepted the request. We found no operator help page that promises this as a standard service.
+
+So treat it this way:
+
+| Route | Status as far as we can verify | What to do |
+|---|---|---|
+| SIM block through your operator | Works today, all operators | Do it immediately |
+| Remote lock and erase (Find My, Find Hub) | Works today | Do it immediately |
+| Police report | Works today | File it and keep a copy |
+| IMEI block through your operator | Not a published standard service. Reports vary | Ask at the service centre with your police report, KTP, IMEI and receipt |
+| Komdigi self-service IMEI block | Announced in 2025. Launch not confirmed by us | Check Komdigi's official website and social accounts |
+
+Be careful with any site that asks for your NIK, a selfie with your KTP and your IMEI. A government service will be on a **.go.id** address. A form on any other domain that claims to block your phone is collecting your identity documents.
+
+No legitimate IMEI block costs money. Anyone on Facebook, TikTok or Telegram who offers to "blokir IMEI" or "lacak HP" for a fee cannot do either.
+
+## What an IMEI block does and does not do
+
+| An IMEI block does | An IMEI block does not |
+|---|---|
+| Cut the handset off from cellular networks in the country that applied it | Locate or recover the phone |
+| Make the phone harder to resell locally | Stop the phone working on Wi-Fi |
+| Stay in place after a factory reset | Erase your data |
+| | Follow the phone abroad in every case |
+
+**IMEI cannot track a phone for you.** Guides that promise to "lacak HP lewat IMEI" with an app or a website are wrong. Only operators and law enforcement can match an IMEI to network activity, and they do it under a police investigation. Your own tracking tools are Find My and Find Hub.
+
+**Activation Lock is your strongest protection.** On an iPhone, mark the device as lost and leave it in your Apple account. Do not remove it. While it stays there, nobody can erase and reactivate it. Ignore messages saying your iPhone was "found" with a link to sign in. That message is the thief asking for your password.
+
+## Buying a used phone in Indonesia: do not inherit the problem
+
+Stolen phones are resold through online marketplaces, social media and counter stalls in the big electronics malls. Because Indonesia has no confirmed public stolen-phone register, the official checks will not warn you.
+
+| Check | Answers | Misses |
+|---|---|---|
+| Kemenperin IMEI check (imei.kemenperin.go.id) | Is the IMEI registered for use in Indonesia? | Whether the phone is stolen |
+| Bea Cukai IMEI check | Was an imported phone declared to customs? | Whether the phone is stolen |
+| International blacklist check | Was it reported lost, stolen or unpaid to a carrier abroad? | Thefts in Indonesia that were never blacklisted |
+| iCloud or Google lock check | Is a previous owner's account still on it? | Network status |
+| Receipt and box matching the IMEI | Does the seller have a history with this phone? | Nothing about the network |
+
+Before you pay:
+
+- **Dial `*#06#`** and match the IMEI to the box, the receipt and the Settings screen.
+- **Check Kemenperin and Bea Cukai** so you do not buy an unregistered ex-inter phone that loses signal later.
+- **Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist).** Many used iPhones in Indonesia come from the US, Japan, Korea and the Gulf. A phone reported stolen or unpaid there will not show in any Indonesian database.
+- **Check the locks.** An [iCloud ON/OFF check](https://imeihub.net/service.php?slug=apple-icloud-status) shows whether Find My is still on. If it is, the seller must sign out in front of you.
+- **Test with your own SIM** and make a call before handing over the money.
+- **Get a written receipt** with the seller's name, phone number, the IMEI and the date.
+
+A price far below the market for a phone "without box, forgot the password" is the standard description of a stolen handset.
+
+## Common mistakes
+
+- **Chasing the IMEI block first.** The SIM and the banking apps are what cost you money.
+- **Trusting a hotline number from a search result.** Fake call-centre numbers are a known scam in Indonesia. Use the operator's or bank's official app or website.
+- **Removing the iPhone from your Apple account.** That turns off Activation Lock and gives the thief a sellable phone.
+- **Paying someone to track the phone by IMEI.** Nobody outside the operators and the police can do it.
+- **Entering your KTP details on an unofficial "blokir IMEI" form.** Check for a .go.id address.
+- **Confronting the thief yourself** after Find My shows a location. Give the location to the police.
+
+## Frequently Asked Questions
+
+### Can I block my stolen phone's IMEI in Indonesia?
+
+Possibly. Komdigi announced a voluntary, free IMEI blocking service for lost and stolen phones in 2025, but we could not confirm that it has launched. In the meantime, file a police report and ask your operator whether it will act on the IMEI. Block the SIM and lock the phone remotely regardless.
+
+### Is blokir IMEI free?
+
+Komdigi said the planned service would carry no charge. Blocking a SIM is also free. Treat anyone asking for payment as a scammer.
+
+### Can the police track a phone by IMEI?
+
+Operators can see which IMEI is active on their network, and the police can request that in an investigation. Whether they do depends on the case. It is not a service you can order yourself.
+
+### Does a factory reset remove an IMEI block?
+
+No. The block is applied on the network against the IMEI, not in the phone's software. Changing an IMEI is illegal and often fails.
+
+### Will a phone blocked in Indonesia work abroad?
+
+It may. A national block covers that country's operators. Stolen phones are often moved across borders for exactly this reason, which is why an international blacklist check matters when you buy an imported phone.
+
+### I am a tourist and my phone was stolen in Bali. What should I do?
+
+Block your home SIM through your own operator, lock the phone with Find My or Find Hub, and file a police report for your insurer. Also ask your home operator to blacklist the IMEI. That block is recorded in your home country and, where the operator shares it, in international blacklist databases.
+
+### Is the stolen-phone block the same as "IMEI tidak terdaftar"?
+
+No. "IMEI tidak terdaftar" means the phone was never registered with Kemenperin or Bea Cukai, usually because it was imported without paying duty. It says nothing about theft.
+
+## Bottom line
+
+Block the SIM, freeze your banking and e-wallets, lock the phone remotely, and get a police report. Then ask about an IMEI block, and check Komdigi's official channels for the stolen-phone service rather than trusting a blog that says it is live.
+
+If you are buying rather than reporting, check before you pay:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the brand and model behind an IMEI
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether a phone was reported lost or stolen abroad
+ARTICLE_DEC10_INDONESIA_STOLEN_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
