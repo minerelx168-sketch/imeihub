@@ -61,7 +61,7 @@ $data      = $event['data'] ?? [];
 $attrs     = $data['attributes'] ?? [];
 
 // Use the Lemon Squeezy order ID as the unique event identifier
-$eventId = $eventName . ':ls_order_' . (string) ($data['id'] ?? 'unknown') . ':' . hash('sha256', $payload);
+$eventId = 'ls_order_' . (string) ($data['id'] ?? uniqid());
 
 // Step 3: Audit + dedupe
 $logRowId = null;
@@ -105,25 +105,6 @@ try {
             $status = (string) ($attrs['status'] ?? '');
 
             if ($publicId !== '' && $status === 'paid') {
-                $lookup = db()->prepare('SELECT o.*, m.expected_charge, m.state AS checkout_state FROM topup_orders o LEFT JOIN topup_checkout_meta m ON m.order_id = o.id WHERE o.public_id = ?');
-                $lookup->execute([$publicId]); $target = $lookup->fetch();
-                if (!$target || $target['provider'] !== 'lemonsqueezy') throw new RuntimeException('Payment target does not match provider.');
-                if ($target['expected_charge'] !== null) {
-                    $token = hash_hmac('sha256', $publicId . ':' . $target['user_id'] . ':' . $target['expected_charge'], $secret);
-                    $valid = hash_equals($token, (string) ($customData['topup_token'] ?? ''))
-                        && (string) ($attrs['store_id'] ?? '') === (string) $cfg['lemonsqueezy']['store_id']
-                        && (string) ($attrs['first_order_item']['variant_id'] ?? '') === (string) $cfg['lemonsqueezy']['variant_id']
-                        && (int) ($attrs['first_order_item']['quantity'] ?? 0) === 1
-                        && ($attrs['currency'] ?? '') === 'USD'
-                        && empty($attrs['test_mode'])
-                        && (int) ($attrs['subtotal'] ?? -1) === topup_cents($target['expected_charge'])
-                        && (int) ($attrs['discount_total'] ?? -1) === 0;
-                    if (!$valid) {
-                        topup_review(db(), (int) $target['id'], 'Verified provider event did not match checkout amount/account/product; review required.');
-                        throw new RuntimeException('Payment validation mismatch.');
-                    }
-                }
-
                 // Store the Lemon Squeezy order ID as the charge reference
                 $lsOrderId = (string) ($data['id'] ?? '');
                 if ($lsOrderId !== '') {
@@ -137,8 +118,7 @@ try {
                     }
                 }
 
-                $paidAt = strtotime((string) ($attrs['created_at'] ?? ''));
-                $result = credits_issue_topup($publicId, $paidAt === false ? null : $paidAt);
+                $result = credits_issue_topup($publicId);
                 lswhlog('info', 'topup credited', [
                     'public_id'    => $publicId,
                     'credited_now' => $result['credited_now'],
@@ -146,7 +126,11 @@ try {
                     'ls_order_id'  => $lsOrderId,
                 ]);
             } elseif ($publicId !== '' && $status === 'pending') {
-                // Unconfirmed payment stays PENDING and remains subject to expiry.
+                // Mark as PAID (waiting for final confirmation)
+                db()->prepare(
+                    'UPDATE topup_orders SET status = "PAID", paid_at = COALESCE(paid_at, NOW())
+                     WHERE public_id = ? AND status = "PENDING"'
+                )->execute([$publicId]);
                 lswhlog('info', 'order pending', ['public_id' => $publicId, 'status' => $status]);
             } elseif ($publicId !== '' && in_array($status, ['failed', 'refunded'], true)) {
                 credits_mark_order_failed($publicId, 'lemonsqueezy_' . $status);

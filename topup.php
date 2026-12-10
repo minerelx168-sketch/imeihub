@@ -15,13 +15,13 @@ $remaining = max(0, TOPUP_DAILY_CENTS - topup_used_cents(db(), (int) $user['id']
 $methods = array_values(array_filter($methods, fn($m) => $m['id'] !== 'local' || topup_local_available($_SERVER, $cfg)));
 $groups = [
     'card' => ['Pay by card', ['card'], 'VISA · Mastercard'],
-    'wallet' => ['Apple Pay / Google Pay', ['wallet', 'paypal'], 'Apple Pay · Google Pay'],
+    'wallet' => ['Apple Pay / Google Pay', ['wallet'], 'Apple Pay · Google Pay'],
     'local' => ['Bank / Local (min. USD 1)', ['local'], 'Eligible countries only'],
     'crypto' => ['Pay with crypto', ['crypto', 'binancepay'], 'USDT · USDC'],
 ];
 
 
-layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via card, PayPal or Binance Pay.');
+layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via Whop or crypto.');
 ?>
 <link rel="stylesheet" href="/assets/topup-categories.css">
     <section class="topup-shell">

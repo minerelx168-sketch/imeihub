@@ -33,7 +33,8 @@ function topup_used_cents(PDO $pdo, int $userId, ?int $now = null): int
 {
     [$start, $end] = topup_day_bounds($now);
     $s = $pdo->prepare('SELECT COALESCE(SUM(ct.amount),0) FROM credit_transactions ct
-        JOIN topup_orders o ON ct.reference_type = "TopUpOrder" AND ct.reference_id = o.public_id
+        JOIN topup_orders o ON ((ct.reference_type = "TopUpOrder" AND ct.reference_id = o.public_id)
+          OR (ct.reference_type = "WhopOrder" AND SUBSTRING_INDEX(ct.reference_id, ":", 1) = o.public_id))
         WHERE ct.user_id = ? AND ct.type = "TOPUP" AND ct.amount > 0 AND o.currency = "USD"
           AND o.provider NOT LIKE "crypto%" AND o.provider <> "binancepay"
           AND ct.created_at >= FROM_UNIXTIME(?) AND ct.created_at < FROM_UNIXTIME(?)');
@@ -56,8 +57,8 @@ function topup_local_available(array $server, array $cfg): bool
 {
     $country = topup_country($server, $cfg);
     $enabled = array_filter(array_map('trim', explode(',', $cfg['topup']['local_countries'])));
-    // Only documented/merchant-confirmed ACH support is currently integrated. No Thai rail.
-    return $country === 'US' && in_array($country, $enabled, true);
+    // Merchant-confirmed Whop local methods only. Unknown and Thai IPs stay hidden.
+    return $country !== '' && $country !== 'TH' && in_array($country, $enabled, true);
 }
 
 /** Keep history; never delete an abandoned attempt or touch the ledger. */

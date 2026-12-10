@@ -155,6 +155,8 @@ function credits_issue_topup(string $publicId, ?int $verifiedPaidAt = null): arr
             throw new RuntimeException('Top-up order not found: ' . $publicId);
         }
 
+        if ($order['provider'] === 'whop') throw new RuntimeException('Whop credits must use verified Whop settlement.');
+
         if ($order['status'] === 'CREDITED') {
             $pdo->commit();
             return ['order' => $order, 'credited_now' => false];

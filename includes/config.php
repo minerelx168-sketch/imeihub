@@ -129,9 +129,15 @@ return [
         'api_key' => env('RESEND_API_KEY', ''),
         'from'    => env('RESEND_FROM', 'onboarding@resend.dev'),
     ],
+    'whop' => [
+        'enabled' => filter_var(env('WHOP_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'api_key' => env('WHOP_API_KEY', ''),
+        'webhook_secret' => env('WHOP_WEBHOOK_SECRET', ''),
+        'mode' => env('WHOP_MODE', 'live'),
+        'account_id' => env('WHOP_ACCOUNT_ID', 'biz_FKv268M0W1G8LW'),
+        'product_id' => env('WHOP_PRODUCT_ID', 'prod_l7JBBTJg06HZS'),
+    ],
     'lemonsqueezy' => [
-        'store_id' => env('LEMONSQUEEZY_STORE_ID', ''),
-        'variant_id' => env('LEMONSQUEEZY_TOPUP_VARIANT_ID', ''),
         'api_key'        => env('LEMONSQUEEZY_API_KEY', ''),
         'webhook_secret' => env('LEMONSQUEEZY_WEBHOOK_SECRET', ''),
         'store_slug'     => env('LEMONSQUEEZY_STORE_SLUG', 'imeihub'),
