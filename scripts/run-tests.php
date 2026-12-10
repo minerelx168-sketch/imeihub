@@ -30,6 +30,8 @@ require __DIR__ . '/../includes/db.php';
 require __DIR__ . '/../includes/credits.php';
 require __DIR__ . '/../includes/credits_write.php';
 
+if (!str_ends_with((string) db()->query('SELECT DATABASE()')->fetchColumn(), '_test')) { throw new RuntimeException('Use an isolated _test database.'); }
+
 $failures = 0;
 $current  = '';
 
@@ -89,6 +91,7 @@ function with_test_user(callable $fn): void
     } finally {
         db()->prepare('DELETE FROM credit_transactions WHERE user_id = ?')->execute([$userId]);
         db()->prepare('DELETE FROM service_usages    WHERE user_id = ?')->execute([$userId]);
+        db()->prepare('DELETE m FROM topup_checkout_meta m JOIN topup_orders o ON o.id=m.order_id WHERE o.user_id = ?')->execute([$userId]);
         db()->prepare('DELETE FROM topup_orders     WHERE user_id = ?')->execute([$userId]);
         db()->prepare('DELETE FROM users            WHERE id      = ?')->execute([$userId]);
     }
@@ -139,12 +142,12 @@ with_test_user(function (int $userId) {
 // =========================================================================
 section('T2. Top-up credits the wallet');
 with_test_user(function (int $userId) {
-    with_topup_order($userId, 500.00, function (string $publicId) use ($userId) {
+    with_topup_order($userId, 50.00, function (string $publicId) use ($userId) {
         $result = credits_issue_topup($publicId);
         $b = reconcile($userId);
         assert_that('credit_now flag',        $result['credited_now'] === true);
         assert_that('status -> CREDITED',     $result['order']['status'] === 'CREDITED');
-        assert_that('ledger == 500',          abs($b['ledger'] - 500.00) < 0.01, "ledger=$b[ledger]");
+        assert_that('ledger == 50',          abs($b['ledger'] - 50.00) < 0.01, "ledger=$b[ledger]");
         invariant($userId, 'after topup');
     });
 });
@@ -154,7 +157,7 @@ with_test_user(function (int $userId) {
 // =========================================================================
 section('T3. Webhook replay does not double-credit');
 with_test_user(function (int $userId) {
-    with_topup_order($userId, 300.00, function (string $publicId) use ($userId) {
+    with_topup_order($userId, 30.00, function (string $publicId) use ($userId) {
         $r1 = credits_issue_topup($publicId);
         $r2 = credits_issue_topup($publicId);
         $r3 = credits_issue_topup($publicId);
@@ -162,7 +165,7 @@ with_test_user(function (int $userId) {
         assert_that('first call credits',          $r1['credited_now'] === true);
         assert_that('second call is no-op',        $r2['credited_now'] === false);
         assert_that('third call is no-op',         $r3['credited_now'] === false);
-        assert_that('balance == 300 (single credit)', abs($b['ledger'] - 300.00) < 0.01, "ledger=$b[ledger]");
+        assert_that('balance == 30 (single credit)', abs($b['ledger'] - 30.00) < 0.01, "ledger=$b[ledger]");
         // Confirm only ONE ledger row exists.
         $stmt = db()->prepare('SELECT COUNT(*) FROM credit_transactions WHERE user_id = ? AND type = "TOPUP"');
         $stmt->execute([$userId]);

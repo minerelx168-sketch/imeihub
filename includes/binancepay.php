@@ -112,6 +112,7 @@ function binancepay_create_order(string $publicId, string $amountUsd, string $we
         'env' => [
             'terminalType' => 'WEB',
         ],
+        'orderExpireTime' => (time() + 1800) * 1000,
         'merchantTradeNo' => preg_replace('/[^A-Za-z0-9]/', '', $publicId),
         'orderAmount'     => number_format((float) $amountUsd, 2, '.', ''),
         'currency'        => 'USDT',

@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/db.php';
 require_once __DIR__ . '/ulid.php';
+require_once __DIR__ . '/topup_policy.php';
 
 /**
  * MUTATING credit helpers. Every function in this file:
@@ -103,6 +104,9 @@ function credits_create_topup_order(
     $stmt->execute([$idempotencyKey]);
     $existing = $stmt->fetch();
     if ($existing) {
+        if ((int) $existing['user_id'] !== $userId || $existing['provider'] !== $provider || $existing['currency'] !== $currency || topup_cents($existing['amount']) !== topup_cents($amount)) {
+            throw new RuntimeException('Idempotency key does not match this top-up.');
+        }
         return $existing;
     }
 
@@ -139,7 +143,7 @@ function credits_attach_charge_id(int $orderId, string $chargeId): void
  * together in the credit history view.
  */
 if (!function_exists('credits_issue_topup')) {
-function credits_issue_topup(string $publicId): array
+function credits_issue_topup(string $publicId, ?int $verifiedPaidAt = null): array
 {
     $pdo = db();
     $pdo->beginTransaction();
@@ -151,11 +155,13 @@ function credits_issue_topup(string $publicId): array
             throw new RuntimeException('Top-up order not found: ' . $publicId);
         }
 
+        if ($order['provider'] === 'whop') throw new RuntimeException('Whop credits must use verified Whop settlement.');
+
         if ($order['status'] === 'CREDITED') {
             $pdo->commit();
             return ['order' => $order, 'credited_now' => false];
         }
-        if (!in_array($order['status'], ['PENDING', 'PAID'], true)) {
+        if (!in_array($order['status'], ['PENDING', 'PAID', 'EXPIRED'], true)) {
             throw new RuntimeException('Top-up cannot be credited in status: ' . $order['status']);
         }
 
@@ -165,6 +171,34 @@ function credits_issue_topup(string $publicId): array
         $user = $stmt->fetch();
         if (!$user) {
             throw new RuntimeException('User not found for top-up: ' . $order['user_id']);
+        }
+
+        $review = $pdo->prepare('SELECT reason FROM topup_checkout_meta WHERE order_id = ? AND state = "REVIEW"');
+        $review->execute([$order['id']]);
+        $reason = $review->fetchColumn();
+        if ($reason !== false && $order['status'] === 'PAID') {
+            $pdo->commit();
+            return ['order' => $order, 'credited_now' => false, 'review_required' => true];
+        }
+
+        // Serialize the daily-cap decision with the same user lock as the ledger write.
+        // A verified payment outside policy is retained for manual refund/reconciliation.
+        if (topup_is_limited((string) $order['provider'])) {
+            $created = $pdo->prepare('SELECT UNIX_TIMESTAMP(created_at) FROM topup_orders WHERE id = ?');
+            $created->execute([$order['id']]);
+            $createdAt = (int) $created->fetchColumn();
+            $deadline = $createdAt + TOPUP_CHECKOUT_SECONDS;
+            if ($verifiedPaidAt !== null && ($verifiedPaidAt < $createdAt || $verifiedPaidAt > time() + 300)) $verifiedPaidAt = null;
+            $expired = time() >= $deadline && ($verifiedPaidAt === null || $verifiedPaidAt >= $deadline);
+            $over = topup_used_cents($pdo, (int) $order['user_id']) + topup_cents($order['amount']) > TOPUP_DAILY_CENTS;
+            if ($expired || $over) {
+                $reason = $expired ? 'Payment received after checkout expiry: review/refund required.' : 'Paid amount exceeds the successful-credit daily limit: review/refund required.';
+                topup_review($pdo, (int) $order['id'], $reason);
+                $pdo->prepare('UPDATE topup_orders SET status = "PAID", paid_at = COALESCE(paid_at, NOW()) WHERE id = ?')->execute([$order['id']]);
+                $pdo->commit();
+                $order['status'] = 'PAID';
+                return ['order' => $order, 'credited_now' => false, 'review_required' => true];
+            }
         }
 
         // Source of truth balance (ledger). Don't trust cached_balance.
@@ -270,6 +304,12 @@ function credits_mark_order_failed(string $publicId, string $reason = ''): void
          SET status = "FAILED", updated_at = NOW()
          WHERE public_id = ? AND status IN ("PENDING", "PAID")'
     )->execute([$publicId]);
+    $q = db()->prepare('SELECT id, status FROM topup_orders WHERE public_id = ?');
+    $q->execute([$publicId]);
+    $row = $q->fetch();
+    if ($row && $row['status'] === 'FAILED') {
+        db()->prepare('INSERT INTO topup_checkout_meta (order_id, state, reason) VALUES (?, "FAILED", ?) ON DUPLICATE KEY UPDATE state = "FAILED", reason = VALUES(reason)')->execute([$row['id'], substr($reason, 0, 255)]);
+    }
 }
 }
 

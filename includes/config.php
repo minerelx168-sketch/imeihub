@@ -32,6 +32,11 @@ function env(string $key, ?string $default = null): ?string
 }
 
 return [
+    'topup' => [
+        'timezone' => env('TOPUP_DAILY_TIMEZONE', 'Asia/Bangkok'),
+        'local_countries' => env('TOPUP_LOCAL_COUNTRIES', ''),
+        'trusted_geo_proxies' => env('TOPUP_TRUSTED_GEO_PROXIES', ''),
+    ],
     'app' => [
         'name'  => env('APP_NAME', 'imeihub'),
         'url'   => rtrim((string) env('APP_URL', 'http://localhost:8080'), '/'),
@@ -123,6 +128,14 @@ return [
     'resend' => [
         'api_key' => env('RESEND_API_KEY', ''),
         'from'    => env('RESEND_FROM', 'onboarding@resend.dev'),
+    ],
+    'whop' => [
+        'enabled' => filter_var(env('WHOP_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'api_key' => env('WHOP_API_KEY', ''),
+        'webhook_secret' => env('WHOP_WEBHOOK_SECRET', ''),
+        'mode' => env('WHOP_MODE', 'live'),
+        'account_id' => env('WHOP_ACCOUNT_ID', 'biz_FKv268M0W1G8LW'),
+        'product_id' => env('WHOP_PRODUCT_ID', 'prod_l7JBBTJg06HZS'),
     ],
     'lemonsqueezy' => [
         'api_key'        => env('LEMONSQUEEZY_API_KEY', ''),

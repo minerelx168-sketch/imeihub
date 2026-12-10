@@ -3,14 +3,27 @@ declare(strict_types=1);
 require __DIR__ . '/includes/layout.php';
 require __DIR__ . '/includes/auth.php';
 require __DIR__ . '/includes/credits.php';
+require __DIR__ . '/includes/topup_policy.php';
 
 $user      = auth_require();
 $balance   = credits_get_balance((int) $user['id'], true);
 $cancelled = isset($_GET['cancelled']);
 $methods   = require __DIR__ . '/data/payment_methods.php';
+$cfg = require __DIR__ . '/includes/config.php';
+topup_expire(db(), (int) $user['id']);
+$remaining = max(0, TOPUP_DAILY_CENTS - topup_used_cents(db(), (int) $user['id']));
+$methods = array_values(array_filter($methods, fn($m) => $m['id'] !== 'local' || topup_local_available($_SERVER, $cfg)));
+$groups = [
+    'card' => ['Pay by card', ['card'], 'VISA · Mastercard'],
+    'wallet' => ['Apple Pay / Google Pay', ['wallet'], 'Apple Pay · Google Pay'],
+    'local' => ['Bank / Local (min. USD 1)', ['local'], 'Eligible countries only'],
+    'crypto' => ['Pay with crypto', ['crypto', 'binancepay'], 'USDT · USDC'],
+];
 
-layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via card, PayPal or Binance Pay.');
+
+layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via Whop or crypto.');
 ?>
+<link rel="stylesheet" href="/assets/topup-categories.css">
     <section class="topup-shell">
         <div class="container container--narrow">
             <p class="breadcrumbs"><a href="/dashboard.php">Dashboard</a> &rsaquo; Top up</p>
@@ -22,15 +35,16 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
 
             <?php if ($cancelled): ?>
                 <div class="alert alert-warning" style="margin-top:20px;">
-                    Top-up cancelled. No charge was made &mdash; pick another method or try again.
+                    Checkout was closed. Check your payment status before trying again; closing the page does not confirm cancellation.
                 </div>
             <?php endif; ?>
 
-            <form id="topup-form" class="topup-form" autocomplete="off">
+            <div class="topup-allowance"><strong>$<?= number_format($remaining / 100, 2) ?> remaining today</strong><p>$100 daily limit for successful non-crypto credits. Pending, failed and expired attempts do not reduce this amount. Resets at midnight <?= htmlspecialchars($cfg['topup']['timezone'], ENT_QUOTES, 'UTF-8') ?>.</p><p>New payment checkouts expire after 30 minutes.</p></div>
+            <form id="topup-form" data-remaining="<?= $remaining ?>" class="topup-form" autocomplete="off">
                 <fieldset>
                     <legend>Choose an amount</legend>
                     <div class="topup-presets">
-                        <?php foreach ([5, 10, 25, 50, 100, 250] as $preset): ?>
+                        <?php foreach ([5, 10, 25, 50, 100] as $preset): ?>
                             <label>
                                 <input type="radio" name="amount" value="<?= $preset ?>"<?= $preset === 25 ? ' checked' : '' ?>>
                                 <span class="preset-card">
@@ -42,7 +56,7 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
 
                     <label class="topup-custom">
                         <span>Or enter a custom amount</span>
-                        <input type="number" name="custom" min="1" max="3000" step="1" placeholder="e.g. 20">
+                        <input type="number" name="custom" min="1" max="3000" step="0.01" placeholder="e.g. 20">
                     </label>
                 </fieldset>
 
@@ -51,7 +65,12 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
                     <p id="topup-error" class="field-error" hidden></p>
 
                     <div class="pm-list">
-                        <?php foreach ($methods as $m): if (!($m['enabled'] ?? true)) continue; ?>
+                        <?php foreach ($groups as [$groupLabel, $ids, $brands]):
+                            $groupMethods = array_values(array_filter($methods, fn($m) => in_array($m['id'], $ids, true) && ($m['enabled'] ?? true)));
+                            if (!$groupMethods) continue;
+                        ?>
+                        <details class="payment-category"><summary><svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7"><path d="<?= htmlspecialchars($groupMethods[0]['icon'], ENT_QUOTES, 'UTF-8') ?>"/></svg><span><?= htmlspecialchars($groupLabel, ENT_QUOTES, 'UTF-8') ?></span><small><?= htmlspecialchars($brands, ENT_QUOTES, 'UTF-8') ?></small></summary>
+                        <?php foreach ($groupMethods as $m): ?>
                             <div class="pm-card" data-method="<?= htmlspecialchars((string) $m['id'], ENT_QUOTES, 'UTF-8') ?>" data-fee="<?= (float) $m['fee_pct'] ?>">
                                 <span class="pm-card-icon" aria-hidden="true">
                                     <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -86,15 +105,16 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
                                 </button>
                             </div>
                         <?php endforeach; ?>
+                        </details>
+                        <?php endforeach; ?>
                     </div>
                 </fieldset>
             </form>
 
             <p class="topup-foot">
-                Card and PayPal add a 5% processing fee &mdash; each button shows the
+                Non-crypto payments add a 5% processing fee &mdash; each button shows the
                 exact total you'll be charged, and your wallet is credited the amount
-                you picked above. You'll only be charged once the top-up succeeds
-                &mdash; cancelled or failed orders never touch your wallet.
+                you picked above. Available payment options are confirmed by the payment provider for your device and country. Payments requiring review appear in your order status before any credit is added.
                 Need help? <a href="/contact.php">Contact us</a>.
             </p>
         </div>
@@ -109,11 +129,11 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
         function selectedAmount() {
             var custom = form.elements['custom'].value.trim();
             if (custom) {
-                var c = parseInt(custom, 10);
+                var c = Number(custom);
                 if (isFinite(c)) return c;
             }
             var radio = form.querySelector('input[name="amount"]:checked');
-            return radio ? parseInt(radio.value, 10) : 0;
+            return radio ? Number(radio.value) : 0;
         }
 
         function fmtUsd(n) {
@@ -150,7 +170,7 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
             updateTotals();
         });
         form.querySelectorAll('input[name="amount"]').forEach(function (r) {
-            r.addEventListener('change', updateTotals);
+            r.addEventListener('change', function () { form.elements['custom'].value = ''; updateTotals(); });
         });
         updateTotals();
 
@@ -162,9 +182,9 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
             var sig = amount + ':' + method;
             var saved;
             try { saved = JSON.parse(sessionStorage.getItem('topup_idem')); } catch (e) { saved = null; }
-            if (!saved || saved.sig !== sig) {
+            if (!saved || saved.sig !== sig || !saved.at || Date.now() - saved.at >= 1800000) {
                 saved = {
-                    sig: sig,
+                    sig: sig, at: Date.now(),
                     key: 'idem-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 12),
                 };
                 sessionStorage.setItem('topup_idem', JSON.stringify(saved));
@@ -200,6 +220,9 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
                     return;
                 }
 
+                if (method !== 'binancepay' && Math.round(amount * 100) > Number(form.dataset.remaining)) {
+                    showError('This amount exceeds your remaining successful-credit allowance today.'); return;
+                }
                 form.querySelectorAll('.pm-btn').forEach(function (b) { b.disabled = true; });
                 btn.classList.add('loading');
 
@@ -215,9 +238,9 @@ layout_head('Top up credit · imeihub', 'Add credit to your imeihub wallet via c
                     return r.json().then(function (j) { return { status: r.status, body: j }; });
                 }).then(function (resp) {
                     if (!resp.body || !resp.body.ok || !resp.body.url) {
+                        if (resp.status === 409) sessionStorage.removeItem('topup_idem');
                         throw new Error((resp.body && resp.body.error) || 'Top-up failed (HTTP ' + resp.status + ').');
                     }
-                    sessionStorage.removeItem('topup_idem');
                     window.location.href = resp.body.url;
                 }).catch(function (e) {
                     showError(e.message || 'Network error.');

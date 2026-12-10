@@ -342,3 +342,62 @@ INSERT IGNORE INTO `schema_migrations` (`version`) VALUES
     ('dhru-async'),
     ('payment-intent'),
     ('ledger-unique');
+
+-- Additive audit/checkout metadata. Existing ledger and service tables are unchanged.
+CREATE TABLE IF NOT EXISTS topup_checkout_meta (
+    order_id BIGINT UNSIGNED NOT NULL PRIMARY KEY,
+    state VARCHAR(24) NOT NULL DEFAULT 'CREATING',
+    reason VARCHAR(255) DEFAULT NULL,
+    checkout_url TEXT DEFAULT NULL,
+    provider_checkout_id VARCHAR(255) DEFAULT NULL,
+    expected_charge DECIMAL(12,2) DEFAULT NULL,
+    expires_at DATETIME DEFAULT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    CONSTRAINT fk_checkout_order FOREIGN KEY (order_id) REFERENCES topup_orders(id) ON DELETE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+INSERT IGNORE INTO schema_migrations (version) VALUES ('topup-checkout-policy');
+
+CREATE TABLE IF NOT EXISTS whop_orders (
+ public_id CHAR(26) NOT NULL PRIMARY KEY,
+ user_id BIGINT UNSIGNED NOT NULL,
+ idempotency_key CHAR(64) NOT NULL UNIQUE,
+ credit_cents INT UNSIGNED NOT NULL,
+ charge_cents INT UNSIGNED NOT NULL,
+ account_id VARCHAR(64) NOT NULL,
+ product_id VARCHAR(64) NOT NULL,
+ mode VARCHAR(16) NOT NULL,
+ variant_id VARCHAR(64) DEFAULT NULL UNIQUE,
+ checkout_id VARCHAR(64) DEFAULT NULL UNIQUE,
+ checkout_url VARCHAR(2048) DEFAULT NULL,
+ payment_id VARCHAR(64) DEFAULT NULL UNIQUE,
+ credited_cents INT UNSIGNED NOT NULL DEFAULT 0,
+ ledger_version INT UNSIGNED NOT NULL DEFAULT 0,
+ last_checked_at DATETIME DEFAULT NULL,
+ last_error VARCHAR(255) DEFAULT NULL,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ KEY whop_scan (last_checked_at,created_at),
+ CONSTRAINT whop_topup FOREIGN KEY (public_id) REFERENCES topup_orders(public_id) ON DELETE RESTRICT,
+ CONSTRAINT whop_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS whop_events (
+ event_id VARCHAR(255) NOT NULL PRIMARY KEY,
+ payment_id VARCHAR(64) NOT NULL,
+ processed_at DATETIME DEFAULT NULL,
+ attempts INT UNSIGNED NOT NULL DEFAULT 0,
+ last_error VARCHAR(255) DEFAULT NULL,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ KEY whop_pending (processed_at,created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+INSERT IGNORE INTO schema_migrations(version) VALUES ('whop');
+
+CREATE TABLE IF NOT EXISTS whop_closed_checkouts (
+    public_id CHAR(26) NOT NULL PRIMARY KEY,
+    closed_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT whop_closed_order FOREIGN KEY(public_id) REFERENCES whop_orders(public_id) ON DELETE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+INSERT IGNORE INTO schema_migrations(version) VALUES ('z-whop-checkout-closure');

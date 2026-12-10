@@ -99,14 +99,15 @@ function admin_nav(string $active = ''): void
         'index'  => ['/admin/index.php',  'Overview'],
         'users'  => ['/admin/users.php',  'Users'],
         'topups' => ['/admin/topups.php', 'Top-ups & reconcile'],
+        'usage' => ['/admin/service-usage.php', 'All service usage'],
     ];
     echo '<div class="container" style="padding-top:24px">';
     echo '<div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;border-bottom:1px solid #1f2937;padding-bottom:12px;margin-bottom:24px">';
     echo '<strong style="font-size:18px">Admin</strong>';
     foreach ($items as $key => [$href, $label]) {
         $style = $key === $active
-            ? 'color:#fff;font-weight:600'
-            : 'color:#9ca3af';
+            ? 'color:#4f46e5;font-weight:700'
+            : 'color:#64748b';
         echo '<a href="' . admin_h($href) . '" style="' . $style . ';text-decoration:none">' . admin_h($label) . '</a>';
     }
     echo '</div></div>';

@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS whop_closed_checkouts (
+    public_id CHAR(26) NOT NULL PRIMARY KEY,
+    closed_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT whop_closed_order FOREIGN KEY(public_id) REFERENCES whop_orders(public_id) ON DELETE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
