@@ -8,6 +8,179 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'cek-imei-kemenperin-check-imei-indonesia-guide',
+        'title'   => 'Cek IMEI Kemenperin: Check Any Phone IMEI in Indonesia',
+        'meta_title' => 'Cek IMEI Kemenperin: Check Any Phone IMEI in Indonesia (2026)',
+        'excerpt' => 'How to check an IMEI on imei.kemenperin.go.id, what "IMEI tidak terdaftar" really means, and how to avoid a blocked ex-inter phone.',
+        'date'    => '2026-11-30',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_NOV30_CEK_IMEI_KEMENPERIN'
+To **check an IMEI in Indonesia**, dial `*#06#` to display the phone's 15-digit IMEI, open `imei.kemenperin.go.id`, type the number into the search box and submit. The Ministry of Industry (Kemenperin) site answers with one of two lines: **IMEI terdaftar di database Kemenperin** (registered) or **IMEI tidak terdaftar di database Kemenperin** (not registered). Registered means the phone was imported or built for the Indonesian market by an official distributor. Not registered does not always mean the phone is illegal, and that gap is where most buyers get confused.
+
+This guide walks through the check in English, explains each result, shows the second database most people forget, and covers what to do if a phone has lost signal. It reflects publicly available guidance as of **30 November 2026**. Rules and portal addresses change, so confirm time-sensitive details with Bea Cukai on **1500225** or the Komdigi call centre on **159**.
+
+## Why Indonesia Checks Every IMEI
+
+Since **2020**, Indonesian mobile networks have only served phones whose IMEI appears in the national **Centralized Equipment Identity Register (CEIR)**. The system was introduced to shut out black-market handsets that avoided import duty and VAT. Any phone, tablet or cellular laptop that takes a SIM is covered. Wi-Fi-only devices are not.
+
+An IMEI can reach the CEIR through three different doors, each run by a different body:
+
+| Route | Who uses it | Run by | Where to check |
+|---|---|---|---|
+| Official distribution | Phones sold new by authorised brands and distributors | Kemenperin (Ministry of Industry) | `imei.kemenperin.go.id` |
+| Passenger import | Phones bought abroad and carried in by a traveller | Bea Cukai (Customs) | `beacukai.go.id/cek-imei.html` |
+| Tourist registration | Foreign visitors using a local SIM for a short stay | Mobile operators | Operator service centre |
+
+This is the single most important thing to understand: **the Kemenperin website only shows the first route**. A phone that a traveller registered correctly with Customs can show "tidak terdaftar" on the Kemenperin site and still work perfectly.
+
+## How to Find Your IMEI
+
+- Dial `*#06#`. The IMEI appears on screen at once.
+- On iPhone, open Settings, then General, then About.
+- On Android, open Settings, then About Phone, then Status.
+- Check the SIM tray, the back of the phone, or the label on the original box.
+
+Dual-SIM phones carry **two IMEIs**, and eSIM models list a separate IMEI for the eSIM. Check every one. A phone with only one of its two IMEIs registered will have signal in one slot and none in the other.
+
+## How to Cek IMEI on Kemenperin, Step by Step
+
+- Step 1: Open `imei.kemenperin.go.id` in a browser. Type the address yourself. Copycat sites exist that harvest IMEIs or sell "registration" that has no effect.
+- Step 2: Enter the 15-digit IMEI in the search field. Do not add spaces, slashes or the software version digits that some phones show after the IMEI.
+- Step 3: Press the search button and wait. The site is slow at peak hours and sometimes times out. Reload and try again before assuming a problem.
+- Step 4: Read the result and take a screenshot with the IMEI visible.
+- Step 5: Repeat for the second IMEI on a dual-SIM phone.
+
+The check is free and needs no account. No official Indonesian service charges a fee to look up an IMEI.
+
+## What the Kemenperin Result Means
+
+| Result shown | Plain-English meaning | What to do |
+|---|---|---|
+| IMEI terdaftar di database Kemenperin | The unit was registered by an official manufacturer or importer | Good sign for network access; still run the other checks below |
+| IMEI tidak terdaftar di database Kemenperin | The unit is not in the distributor database | Check the Bea Cukai database before deciding |
+| No result, error or timeout | Server load or a mistyped number | Count the digits, wait, and try again |
+
+A registered result is not proof that the phone is genuine, unlocked or free of a theft report. It only tells you how the unit entered Indonesia.
+
+## The Second Check Most Buyers Skip: Bea Cukai
+
+If Kemenperin says not registered, look the IMEI up in the Customs database at `beacukai.go.id/cek-imei.html`. Phones carried in from abroad and declared at the airport live here, not at Kemenperin.
+
+| Kemenperin result | Bea Cukai result | What it usually means |
+|---|---|---|
+| Registered | Not needed | Official Indonesian unit |
+| Not registered | Registered | Legitimate personal import, declared at Customs |
+| Not registered | Data IMEI Tidak Ditemukan | Not registered anywhere: a grey-market unit, a tourist's phone, or a phone whose registration has not synced yet |
+
+Freshly registered phones can take time to appear, and Customs has acknowledged queues when sending data to the CEIR in the past. If you registered properly and the phone still has no signal after a few days, raise it with Bea Cukai or the Komdigi call centre and keep your registration receipt.
+
+## What "IMEI Tidak Terdaftar" Looks Like on the Phone
+
+A phone that is not in the CEIR still powers on, connects to Wi-Fi and runs every app. The symptoms are on the cellular side only:
+
+- No signal bars, or "No Service", "Emergency calls only" or "SOS" in the status bar
+- A local SIM that works in another phone but not in this one
+- Signal on one SIM slot and not the other
+- Signal that worked for weeks or months and then vanished
+
+That last pattern is the classic sign of an **ex-inter** phone: a unit made for another country and brought in outside the official channel. Some are sold with a temporary IMEI "unlock" that keeps them online for a few months. When the network refreshes its list, the signal disappears and the seller is hard to find.
+
+A factory reset, a software update or a new SIM will not fix it. The block is applied by the network against the IMEI, not by anything on the phone.
+
+## How to Fix an Unregistered IMEI
+
+What you can do depends on how the phone reached Indonesia.
+
+| Your situation | Realistic fix |
+|---|---|
+| You are about to arrive with a phone bought abroad | Register it with Bea Cukai on arrival. The personal exemption of USD 500 applies only when you declare at the airport. Limit of two devices per passenger. |
+| You already left the airport | Register at a Customs office as soon as possible. Sources commonly cite a 60-day window from arrival, and the USD 500 exemption no longer applies. |
+| You are a tourist on a short visit | Ask a mobile operator service centre for tourist registration with your passport. It is commonly valid for up to 90 days. |
+| You bought a new phone from an Indonesian shop and it shows not registered | Return it to the seller with your receipt. Registering stock is the distributor's legal duty, not yours. |
+| You bought a used ex-inter phone locally | There is no official route for a buyer to register a phone someone else imported. Ask the seller for a refund, or use the phone on Wi-Fi only. |
+
+Be very careful with anyone advertising **jasa unlock IMEI** or "IMEI registration" on social media. These services are not official, the results are often temporary, and you have no recourse when the signal drops again. Changing or cloning an IMEI is illegal.
+
+For the tax arithmetic and the airport process in detail, see our Bea Cukai registration guides in the [imeihub articles section](https://imeihub.net/articles.php).
+
+## Buying a Used Phone in Indonesia: Pre-Payment Checklist
+
+Whether you are shopping at ITC Roxy Mas in Jakarta, on Tokopedia or Shopee, or from a seller in a Facebook group in Bali, do these checks before you pay.
+
+- Dial `*#06#` on the phone itself and compare the IMEI with the box and the SIM tray. Any mismatch ends the deal.
+- Check **both** IMEIs on `imei.kemenperin.go.id`, and on the Bea Cukai page if Kemenperin says not registered.
+- Insert your own active SIM, make a call and load a web page on mobile data. Do this in both SIM slots.
+- Confirm the IMEI decodes to the model on sale with a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check). A cloned IMEI often belongs to a completely different, cheaper handset.
+- Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist). Ex-inter stock comes from the US, Japan, Singapore and elsewhere, and a phone reported lost or unpaid abroad can be barred there even if it works in Indonesia.
+- For an iPhone, confirm [Find My is off](https://imeihub.net/service.php?slug=apple-icloud-status) and check the [SIM-lock status](https://imeihub.net/service.php?slug=apple-sim-lock). Many cheap ex-inter iPhones are locked to a foreign carrier.
+- Get a receipt that lists the IMEI, the seller's name and the date.
+
+Listings marked "all operator" or "IMEI aman permanen" are seller claims. Verify them yourself.
+
+## What the Official Checks Do Not Cover
+
+Kemenperin and Bea Cukai answer one question: is this IMEI allowed on Indonesian networks? A used-phone buyer needs more than that.
+
+| Question | Kemenperin / Bea Cukai | imeihub |
+|---|---|---|
+| Is the IMEI registered for Indonesian networks? | Yes | No |
+| Does the IMEI match the brand and model on sale? | No | Yes, free TAC lookup |
+| Is the phone blacklisted as lost or stolen abroad? | No | Yes, from $0.05 |
+| Is an iPhone iCloud locked (Find My ON)? | No | Yes, from $0.01 |
+| Is it locked to a foreign carrier? | No | Yes, SIM-lock report |
+| Is it still under manufacturer warranty? | No | Yes, warranty report |
+
+The two sets of checks complement each other. imeihub has no access to the Indonesian CEIR and cannot tell you whether a phone is registered there. Only the government portals can. But a phone can pass the Kemenperin check and still be carrier locked, iCloud locked or blacklisted overseas.
+
+## Lost or Stolen Phones in Indonesia
+
+Indonesia's IMEI system was built for tax and import control, not theft. The Ministry of Communication and Digital Affairs (Komdigi) has said it is preparing an **optional** service that lets owners request an IMEI block on a lost or stolen phone and reverse it if the phone is found. As reported during 2026, that service was still being designed, so do not count on it yet.
+
+For now:
+
+- Ask your operator to block the SIM and issue a replacement.
+- File a police report and keep a copy.
+- Lock or erase the phone with Find My (Apple) or Find My Device (Google).
+- Change the passwords and PINs for banking and e-wallet apps such as GoPay, OVO and DANA.
+
+## Frequently Asked Questions
+
+### Is cek IMEI Kemenperin free?
+
+Yes. The lookup on `imei.kemenperin.go.id` is free and needs no login. Treat any site or person that charges for a lookup as unofficial.
+
+### Kemenperin says not registered, but my phone has signal. Why?
+
+The phone was most likely registered through Bea Cukai as a personal import, is on a temporary tourist registration, or was already active on Indonesian networks before enforcement began in 2020. Check the Bea Cukai database to confirm.
+
+### Can I register an ex-inter phone I bought from a local seller?
+
+Not through any official channel. Customs registration is for the traveller who carried the phone in, backed by a passport and travel record. Ask the seller to resolve it or refund you.
+
+### Does a registered IMEI mean the phone is original?
+
+No. It means the IMEI is in the database. Counterfeit and refurbished phones can carry a cloned IMEI copied from a registered unit, which is why the model match matters.
+
+### Will my phone work in Indonesia as a tourist?
+
+Yes. International roaming on your home SIM is not affected. If you want a local SIM, ask the operator for tourist registration with your passport, or use an eSIM data plan from a travel provider that roams onto Indonesian networks.
+
+### Can an IMEI block be removed with a reset or a software flash?
+
+No. The network blocks the IMEI itself. Nothing you change on the phone affects it, and altering the IMEI is illegal.
+
+## Check the Phone Before You Pay
+
+Run the official Indonesian checks first, then cover what they leave out:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the brand and model behind any IMEI, with no sign-up
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether an imported phone has been reported lost or stolen abroad
+- [iCloud ON/OFF Check](https://imeihub.net/service.php?slug=apple-icloud-status) to make sure a used iPhone is not activation locked
+
+Five minutes of checking is cheaper than a phone that loses signal three months after you buy it.
+ARTICLE_NOV30_CEK_IMEI_KEMENPERIN,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
