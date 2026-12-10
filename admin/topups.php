@@ -1,100 +1,59 @@
 <?php
 declare(strict_types=1);
-
-/**
- * Money-integrity dashboard.
- *
- * Two anti-fraud / anti-bug checks the operator should watch:
- *   1. Wallet integrity — any user whose cached_balance no longer equals
- *      SUM(ledger). Drift means a bug or tampering; the ledger is truth.
- *   2. Top-up reconciliation — every CREDITED order should trace back to
- *      a signature-VERIFIED provider webhook. A credited order with no
- *      verified webhook is suspicious (manual/forged credit) and gets
- *      flagged here.
- */
-
 require __DIR__ . '/../includes/admin.php';
 require __DIR__ . '/../includes/layout.php';
-
+require __DIR__ . '/../includes/admin_reports.php';
 admin_require();
-$pdo = db();
-
-// --- 1. wallet integrity (cached_balance vs ledger) ---
-$drift = $pdo->query(
-    'SELECT x.id, x.email, x.cached, x.ledger FROM (
-        SELECT u.id, u.email, u.cached_balance AS cached,
-               (SELECT COALESCE(SUM(amount),0) FROM credit_transactions ct WHERE ct.user_id = u.id) AS ledger
-        FROM users u
-     ) x WHERE ABS(x.cached - x.ledger) >= 0.01 ORDER BY ABS(x.cached - x.ledger) DESC LIMIT 100'
-)->fetchAll();
-
-// --- 2. top-up reconciliation: CREDITED orders vs verified webhooks ---
-$orders = $pdo->query(
-    'SELECT public_id, user_id, amount, provider, provider_charge_id, status, created_at
-     FROM topup_orders WHERE status = "CREDITED" ORDER BY id DESC LIMIT 100'
-)->fetchAll();
-
-$verifyStmt = $pdo->prepare(
-    'SELECT COUNT(*) FROM webhook_events
-     WHERE signature_ok = 1 AND provider = ? AND raw_body LIKE CONCAT("%", ?, "%")'
-);
-$rows = [];
-$flagged = 0;
-foreach ($orders as $o) {
-    $needle = (string) ($o['provider_charge_id'] ?: $o['public_id']);
-    $verifyStmt->execute([(string) $o['provider'], $needle]);
-    $ok = (int) $verifyStmt->fetchColumn() > 0;
-    if (!$ok) $flagged++;
-    $o['verified'] = $ok;
-    $rows[] = $o;
-}
-
-$th = 'padding:8px 10px;text-align:left;color:#9ca3af;border-bottom:1px solid #1f2937';
-$td = 'padding:8px 10px;border-bottom:1px solid #111827';
-
-layout_head('Admin · Top-ups & reconcile');
-admin_nav('topups');
+header('Cache-Control: private, no-store');
+$pdo = db(); $f = report_filters($_GET);
+$statuses = ['CREDITED', 'PENDING', 'PAID', 'FAILED', 'EXPIRED', 'REFUNDED'];
+// Display expiry immediately, even between cron runs. This page performs no writes.
+$statusExpr = 'CASE WHEN o.status = "PENDING" AND o.provider NOT LIKE "crypto%" AND o.created_at <= DATE_SUB(NOW(), INTERVAL 30 MINUTE) THEN "EXPIRED" ELSE o.status END';
+[$where, $args] = report_where($f, 'o', $statusExpr, $statuses, 'CONCAT_WS(" ", o.public_id, u.email, o.provider, o.provider_charge_id)');
+$join = ' FROM topup_orders o JOIN users u ON u.id = o.user_id LEFT JOIN topup_checkout_meta m ON m.order_id = o.id ';
+$summary = report_query($pdo, 'SELECT ' . $statusExpr . ' AS display_status, COUNT(*) AS n, COALESCE(SUM(o.amount),0) AS amount' . $join . 'WHERE ' . $where . ' GROUP BY display_status', $args);
+$totals = []; $total = 0; foreach ($summary as $r) { $totals[$r['display_status']] = $r; $total += (int) $r['n']; }
+$f['page'] = min($f['page'], max(1, (int) ceil($total / 50)));
+$offset = ($f['page'] - 1) * 50;
+$reviewCount = report_query($pdo, 'SELECT COUNT(*) AS n' . $join . 'WHERE ' . $where . ' AND m.state = "REVIEW" AND o.status <> "CREDITED"', $args)[0]['n'];
+$rows = report_query($pdo, 'SELECT o.*, u.email, m.state AS checkout_state, m.reason, ' . $statusExpr . ' AS display_status' . $join . 'WHERE ' . $where . ' ORDER BY o.id DESC LIMIT 50 OFFSET ' . $offset, $args);
+$verify = $pdo->prepare('SELECT COUNT(*) FROM webhook_events WHERE signature_ok = 1 AND provider = ? AND LOCATE(?, raw_body) > 0');
+$drift = $pdo->query('SELECT x.* FROM (SELECT u.id, u.email, u.cached_balance AS cached, (SELECT COALESCE(SUM(amount),0) FROM credit_transactions ct WHERE ct.user_id = u.id) AS ledger FROM users u) x WHERE ABS(cached-ledger) >= 0.01 ORDER BY ABS(cached-ledger) DESC LIMIT 100')->fetchAll();
+layout_head('Admin · Top-ups & reconcile'); admin_nav('topups');
 ?>
-<div class="container" style="padding-bottom:60px">
-
-  <h2 style="font-size:16px;margin:0 0 8px">Wallet integrity</h2>
-  <?php if (!$drift): ?>
-    <p style="background:#064e3b;color:#d1fae5;padding:10px 14px;border-radius:8px">All wallets reconcile — cached_balance matches the ledger.</p>
-  <?php else: ?>
-    <p style="background:#7f1d1d;color:#fee2e2;padding:10px 14px;border-radius:8px"><strong><?= count($drift) ?> wallet(s) drifted</strong> from the ledger. Investigate — the ledger is the source of truth.</p>
-    <div style="overflow-x:auto;margin-bottom:14px"><table style="width:100%;border-collapse:collapse;font-size:13px">
-      <thead><tr><th style="<?= $th ?>">User</th><th style="<?= $th ?>;text-align:right">cached</th><th style="<?= $th ?>;text-align:right">ledger</th><th style="<?= $th ?>;text-align:right">diff</th></tr></thead>
-      <tbody>
-      <?php foreach ($drift as $d): ?>
-        <tr><td style="<?= $td ?>"><a href="/admin/user.php?id=<?= (int) $d['id'] ?>" style="color:#60a5fa">#<?= (int) $d['id'] ?> <?= admin_h($d['email']) ?></a></td>
-            <td style="<?= $td ?>;text-align:right">$<?= number_format((float) $d['cached'], 2) ?></td>
-            <td style="<?= $td ?>;text-align:right">$<?= number_format((float) $d['ledger'], 2) ?></td>
-            <td style="<?= $td ?>;text-align:right;color:#f87171"><?= number_format((float) $d['cached'] - (float) $d['ledger'], 2) ?></td></tr>
-      <?php endforeach; ?>
-      </tbody>
-    </table></div>
-  <?php endif; ?>
-
-  <h2 style="font-size:16px;margin:26px 0 8px">Top-up reconciliation
-    <span style="font-weight:400;color:<?= $flagged ? '#f87171' : '#6b7280' ?>;font-size:13px">
-      &middot; <?= $flagged ?> of <?= count($rows) ?> credited orders lack a verified webhook
-    </span>
-  </h2>
-  <p style="color:#9ca3af;margin:0 0 10px;font-size:13px">A credited order with no signature-verified provider webhook may be a manual or forged credit. Manual admin adjustments intentionally have none.</p>
-  <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:13px">
-    <thead><tr><th style="<?= $th ?>">When</th><th style="<?= $th ?>">User</th><th style="<?= $th ?>">Provider</th><th style="<?= $th ?>;text-align:right">Amount</th><th style="<?= $th ?>">Charge id</th><th style="<?= $th ?>">Webhook</th></tr></thead>
-    <tbody>
-    <?php foreach ($rows as $o): ?>
-      <tr style="<?= $o['verified'] ? '' : 'background:#fef2f2' ?>">
-        <td style="<?= $td ?>"><?= admin_h(substr((string) $o['created_at'], 0, 16)) ?></td>
-        <td style="<?= $td ?>"><a href="/admin/user.php?id=<?= (int) $o['user_id'] ?>" style="color:#60a5fa">#<?= (int) $o['user_id'] ?></a></td>
-        <td style="<?= $td ?>"><?= admin_h($o['provider']) ?></td>
-        <td style="<?= $td ?>;text-align:right">$<?= number_format((float) $o['amount'], 2) ?></td>
-        <td style="<?= $td ?>;color:#6b7280"><?= admin_h($o['provider_charge_id'] ?? '—') ?></td>
-        <td style="<?= $td ?>"><?= $o['verified'] ? '<span style="color:#059669;font-weight:600">verified</span>' : '<span style="color:#b91c1c;font-weight:600">&#9888; none</span>' ?></td>
-      </tr>
-    <?php endforeach; if (!$rows): ?><tr><td colspan="6" style="<?= $td ?>;color:#6b7280">No credited orders yet.</td></tr><?php endif; ?>
-    </tbody>
-  </table></div>
+<link rel="stylesheet" href="/assets/admin-reports.css">
+<main class="container ar">
+<div class="ar-head"><div><h1>Top-ups &amp; reconcile</h1><p>Successful credits, open checkouts and unsuccessful attempts in one place.</p></div><a class="ar-button" href="/admin/service-usage.php">View all service usage →</a></div>
+<?php report_form($f, $statuses, 'Email, order, provider or payment reference'); ?>
+<div class="ar-grid">
+<?php report_card('Needs review', number_format((int) $reviewCount), 'Includes unconfirmed checkout requests');
+report_card('All attempts', number_format($total), 'Within the selected filters');
+foreach (['CREDITED' => 'Credited', 'PENDING' => 'Pending', 'PAID' => 'Paid · awaiting credit', 'FAILED' => 'Failed', 'EXPIRED' => 'Expired', 'REFUNDED' => 'Refunded'] as $state => $label) {
+    $item = $totals[$state] ?? ['n' => 0, 'amount' => 0];
+    report_card($label, number_format((int) $item['n']), '$' . number_format((float) $item['amount'], 2) . ' requested credit');
+} ?>
 </div>
-<?php layout_foot();
+<p class="ar-notice">The $100 daily non-crypto limit counts successful TOPUP ledger credits only. Failed and expired attempts remain in history. “Paid · awaiting credit” is not wallet credit and may require review.</p>
+<div class="ar-table-wrap"><table><thead><tr><th>Created / Order</th><th>Customer</th><th>Method</th><th>Credit amount</th><th>Status</th><th>Reconciliation / reference</th></tr></thead><tbody>
+<?php foreach ($rows as $o): ?>
+<tr><td><?= admin_h($o['created_at']) ?><small><?= admin_h($o['public_id']) ?></small></td>
+<td><a href="/admin/user.php?id=<?= (int) $o['user_id'] ?>">#<?= (int) $o['user_id'] ?></a><small><?= admin_h($o['email']) ?></small></td>
+<td><?= admin_h($o['provider']) ?></td><td>$<?= number_format((float) $o['amount'], 2) ?></td>
+<td><?= report_badge($o['display_status']) ?><?php if ($o['checkout_state'] === 'REVIEW' && $o['display_status'] !== 'CREDITED'): ?><small>Needs review</small><?php endif ?><small><?= admin_h($o['reason']) ?></small></td>
+<td><?php
+if (str_starts_with($o['provider'], 'crypto-')) { echo 'On-chain reference · webhook not applicable'; }
+elseif ($o['status'] === 'CREDITED') {
+    $verify->execute([$o['provider'], $o['provider_charge_id'] ?: $o['public_id']]);
+    echo $verify->fetchColumn() ? 'Signed webhook found' : 'No matching webhook in retained logs · review evidence';
+} else { echo 'Not credited'; }
+?><small><?= admin_h($o['provider_charge_id'] ?: 'No payment reference') ?></small></td></tr>
+<?php endforeach ?>
+<?php if (!$rows): ?><tr><td colspan="6" class="ar-empty">No top-ups match these filters.</td></tr><?php endif ?>
+</tbody></table></div>
+<?php report_pages($f, $total); ?>
+<details class="ar-notice" style="margin-top:24px"><summary>Wallet integrity · <?= $drift ? count($drift) . ' discrepancies (up to 100 shown)' : 'All wallet balances match the ledger' ?></summary>
+<p>This comparison is read-only. No balances are repaired or changed here.</p>
+<?php if ($drift): ?><div class="ar-table-wrap"><table><tr><th>User</th><th>Cached balance</th><th>Ledger balance</th></tr><?php foreach ($drift as $d): ?><tr><td><?= admin_h($d['email']) ?></td><td><?= admin_h($d['cached']) ?></td><td><?= admin_h($d['ledger']) ?></td></tr><?php endforeach ?></table></div><?php endif ?>
+</details>
+<p>Report dates use the database session timezone. Daily allowance uses the configured business timezone.</p>
+</main><?php layout_foot(); ?>

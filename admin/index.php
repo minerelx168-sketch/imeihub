@@ -58,6 +58,7 @@ admin_nav('index');
   </div>
 
   <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px">
+    <a href="/admin/service-usage.php" style="color:#4f46e5">All service usage &rarr;</a>
     <a href="/admin/users.php" style="color:#60a5fa">Manage users &rarr;</a>
     <a href="/admin/topups.php" style="color:#60a5fa">Top-ups &amp; reconciliation &rarr;</a>
   </div>

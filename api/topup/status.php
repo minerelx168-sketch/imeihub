@@ -6,6 +6,7 @@ header('Cache-Control: no-store, max-age=0');
 
 require __DIR__ . '/../../includes/auth.php';
 require __DIR__ . '/../../includes/db.php';
+require __DIR__ . '/../../includes/topup_policy.php';
 
 $user = auth_user();
 if (!$user) {
@@ -29,10 +30,11 @@ try {
     exit;
 }
 
+topup_expire($pdo, (int) $user['id']);
 $stmt = $pdo->prepare(
-    'SELECT public_id, amount, currency, status, paid_at, credited_at, created_at
-     FROM topup_orders
-     WHERE public_id = ? AND user_id = ?
+    'SELECT o.public_id, o.amount, o.currency, o.status, o.paid_at, o.credited_at, o.created_at, m.state AS checkout_state
+     FROM topup_orders o LEFT JOIN topup_checkout_meta m ON m.order_id = o.id
+     WHERE o.public_id = ? AND o.user_id = ?
      LIMIT 1'
 );
 $stmt->execute([$publicId, $user['id']]);
@@ -50,6 +52,7 @@ echo json_encode([
     'amount'      => number_format((float) $order['amount'], 2, '.', ''),
     'currency'    => $order['currency'],
     'status'      => $order['status'],
+    'review_required' => $order['checkout_state'] === 'REVIEW' && $order['status'] !== 'CREDITED',
     'paid_at'     => $order['paid_at'],
     'credited_at' => $order['credited_at'],
     'created_at'  => $order['created_at'],

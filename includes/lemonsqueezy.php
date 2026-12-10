@@ -101,3 +101,42 @@ function lemonsqueezy_verify_webhook(string $payload, string $signature, string 
     return hash_equals($expected, $signature);
 }
 }
+
+/** API-created checkout with a provider-enforced expiry (static buy URLs cannot expire). */
+function lemonsqueezy_timed_checkout(array $order, string $charge, array $user, array $cfg, int $deadline): array
+{
+    $ls = $cfg['lemonsqueezy'];
+    if ($ls['api_key'] === '' || $ls['webhook_secret'] === '' || !ctype_digit((string) $ls['store_id']) || !ctype_digit((string) $ls['variant_id'])) {
+        throw new RuntimeException('Timed checkout requires LEMONSQUEEZY_API_KEY, STORE_ID and TOPUP_VARIANT_ID.');
+    }
+    $payload = ['data' => ['type' => 'checkouts', 'attributes' => [
+        'custom_price' => topup_cents($charge),
+        'expires_at' => gmdate('Y-m-d\TH:i:s\Z', $deadline),
+        'checkout_options' => ['discount' => false],
+        'product_options' => ['enabled_variants' => [(int) $ls['variant_id']],
+            'redirect_url' => $cfg['app']['url'] . '/topup/lemon-return.php?id=' . rawurlencode($order['public_id'])],
+        'checkout_data' => ['email' => $user['email'], 'custom' => [
+            'topup_public_id' => $order['public_id'], 'user_id' => (string) $user['id'],
+            'topup_token' => hash_hmac('sha256', $order['public_id'] . ':' . $user['id'] . ':' . $charge, $ls['webhook_secret']),
+        ], 'variant_quantities' => [['variant_id' => (int) $ls['variant_id'], 'quantity' => 1]]],
+    ], 'relationships' => [
+        'store' => ['data' => ['type' => 'stores', 'id' => (string) $ls['store_id']]],
+        'variant' => ['data' => ['type' => 'variants', 'id' => (string) $ls['variant_id']]],
+    ]]];
+    $ch = curl_init('https://api.lemonsqueezy.com/v1/checkouts');
+    curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_CONNECTTIMEOUT => 10, CURLOPT_TIMEOUT => 25,
+        CURLOPT_HTTPHEADER => ['Accept: application/vnd.api+json', 'Content-Type: application/vnd.api+json',
+            'Authorization: Bearer ' . $ls['api_key']], CURLOPT_POSTFIELDS => json_encode($payload, JSON_THROW_ON_ERROR)]);
+    $raw = curl_exec($ch); $code = curl_getinfo($ch, CURLINFO_HTTP_CODE); curl_close($ch);
+    if ($raw === false || $code < 200 || $code >= 300) {
+        throw new RuntimeException('Checkout creation could not be confirmed. Please contact support before retrying.');
+    }
+    $data = json_decode($raw, true, 512, JSON_THROW_ON_ERROR)['data'] ?? [];
+    $url = $data['attributes']['url'] ?? '';
+    $host = parse_url($url, PHP_URL_HOST);
+    if (parse_url($url, PHP_URL_SCHEME) !== 'https' || !is_string($host) || !str_ends_with($host, '.lemonsqueezy.com') || empty($data['id'])) {
+        throw new RuntimeException('Unexpected checkout response. Please contact support.');
+    }
+    return ['url' => $url, 'id' => (string) $data['id']];
+}
