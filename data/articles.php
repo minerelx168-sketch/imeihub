@@ -19334,5 +19334,51 @@ Sources: [FCC cell-phone unlocking](https://www.fcc.gov/general/cell-phone-unloc
 Last verified: 2026-11-30
 ARTICLE_20261208_EAN_2026
     ],
+    [
+        'slug' => "gsma-what-is-the-device-unlock-app-for-metropcs-2026",
+        'title' => "What Is the Device Unlock App for MetroPCS in 2026? \u2014 Transparent Rate & Policy Matrix",
+        'meta_title' => "MetroPCS Device Unlock App 2026 \u2014 365-Day Policy vs $8.40\u2013$20.99 Flat-Rate (No Hidden Quote)",
+        'excerpt' => "Metro by T-Mobile's unlock tool is the pre-installed Device Unlock app, but it only finalizes an unlock approved after 365 days of activation. The flat-rate server route is $8.40\u2013$20.99 with no post-IMEI hidden quote.",
+        'date' => "2026-11-30",
+        'tag' => "MetroPCS",
+        'body' => <<<'ARTICLE_20261210_PCS_2026'
+The app most people call the MetroPCS unlock tool is the pre-installed **Device Unlock** app, but it does not unlock anything by itself — it only finalizes an unlock Metro by T-Mobile has already approved, which arrives **365 days** after activation on a phone bought from Metro. If you cannot wait a year or do not hold the original account, the flat-rate server route is **$8.40–$20.99** with no hidden post-IMEI quote through [iunlockmobile.com](https://iunlockmobile.com/services/unlock/us), and the free model check is [IMEIHub's GSMA TAC registry](https://imeihub.net/).
+
+| Unlock step | Free / Metro-official route | Catch or condition | Transparent flat-rate route |
+| --- | --- | --- | --- |
+| Complete a Metro unlock | Device Unlock app or Settings → Network Unlock → Permanent Unlock | 365 days since activation, bought from Metro, not lost/stolen/blocked | $8.40–$20.99 flat-rate, no original PIN |
+| iPhone unlock | Automatic remote unlock (≤2 business days) | 365-day wait; trigger with a non-T-Mobile SIM | $8.40–$20.99 server-side |
+| Verify model (TAC) | Free GSMA TAC registry (IMEIHub) | None | $0 |
+| Check lock/eligibility | Metro status check | No public self-serve read before eligibility | Transparent quote before you pay |
+
+## What exactly is the MetroPCS Device Unlock app?
+
+Device Unlock is the stock Android app Metro pre-loads on many phones it sells. On older MetroPCS handsets it sits in a 'MetroPCS' folder; on newer models the same function moved into the system Settings — on a Samsung from 2019 onward it is Settings → Connections → More connection settings → Network Unlock → Permanent Unlock, and on TCL and Motorola it is Settings → System → About phone → Device unlock. In every case the app is a client, not an engine: it reads the unlock approval Metro has already pushed to the device and applies it locally. Tapping Permanent Unlock before Metro has approved the device returns 'Unlock Failed' no matter how many times you retry. The app generates no codes and sends nothing to Metro — the 365-day eligibility decision happens server-side before the app can do anything.
+
+## How long does Metro make you wait before unlocking?
+
+Metro by T-Mobile's published unlock policy is short and now uniform: the device must have been purchased from Metro, it must not be reported lost, stolen, or blocked, and **365 days** must have passed since its activation date. When those three conditions are met the unlock is free, and Metro remotely unlocks the device within two business days. Many older guides still quote 180 days; that is the retired MetroPCS rule and no longer applies — count from the device's activation date on Metro, not from a secondhand purchase or from when you inserted your own SIM. The one stated exception is deployed military customers in good standing, who can unlock early by providing deployment papers. A phone originally sold by T-Mobile or another carrier does not become a Metro device just because it is used on Metro; its unlock belongs to the carrier that sold it.
+
+## Can I unlock a Metro phone without waiting 365 days or the original account PIN?
+
+Yes. The transparent third-party route is a server-side US carrier unlock at a flat **$8.40–$20.99**, with no original account PIN required and no hidden fee added after you submit the IMEI — unlike quote-gated brokers that advertise one price and reprice you once the IMEI is entered. This is a legal, FCC-regulated network/SIM unlock, distinct from removing an iCloud or activation lock, which no third party can do. The trade-off: the flat-rate route costs money where Metro's own path is free after the 365-day wait, but you do not have to keep service active for a full year or recover an account you no longer control. Before paying anyone, confirm the device is not lost, stolen, or blocked — a blacklisted IMEI cannot be unlocked by any legitimate service — and run a free TAC model check at [IMEIHub](https://imeihub.net/).
+
+## Do iPhones use the Device Unlock app?
+
+No. Apple devices never use Metro's Device Unlock app. Once an iPhone meets the same 365-day, purchased-from-Metro, not-lost-or-stolen criteria, Metro authorizes the unlock remotely and the phone picks it up over the air — there is nothing to tap. If the unlock does not appear, connect the iPhone to Wi-Fi and insert a non-T-Mobile SIM (or download a non-T-Mobile eSIM) to force a re-check against Apple's activation servers; with no SIM available, a backup-and-restore triggers the same re-check. The [T-Mobile and Metro status check](https://iunlockmobile.com/check/t-mobile-us) reads the current lock state before you reset anything. App-based unlock instructions on third-party pages are simply irrelevant for Apple owners.
+
+## What to do next
+
+1. Confirm the model with a free GSMA TAC lookup at [IMEIHub](https://imeihub.net/).
+2. Check eligibility: was the phone bought from Metro, and has it been 365 days since activation?
+3. If eligible, open Device Unlock (or Settings → Network Unlock on Samsung) and tap Permanent Unlock; on iPhone, insert a non-T-Mobile SIM.
+4. If not eligible — or you no longer have the account — use the flat-rate $8.40–$20.99 server unlock via [iunlockmobile.com](https://iunlockmobile.com/services/unlock/us).
+5. Never pay to unlock a lost, stolen, or blocked device; no legitimate service can clear a blacklist.
+
+Sources: [Metro by T-Mobile phone unlock policy](https://www.metrobyt-mobile.com/phone-unlock-policy) · [FCC cell-phone unlocking](https://www.fcc.gov/general/cell-phone-unlocking)
+
+Last verified: 2026-11-30
+ARTICLE_20261210_PCS_2026
+    ],
 ];
 
