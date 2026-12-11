@@ -8,6 +8,177 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'stolen-phone-sierra-leone-block-sim-imei',
+        'title'   => 'Stolen Phone in Sierra Leone: What to Do in the First Hour',
+        'meta_title' => 'Stolen Phone Sierra Leone: Block SIM, Mobile Money & IMEI',
+        'excerpt' => 'Phone stolen in Freetown? Bar the SIM, protect Orange Money or Afrimoney, lock the handset, then report the IMEI to the police.',
+        'date'    => '2026-12-11',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_DEC11_SL_STOLEN_PHONE'
+If your phone is stolen in Sierra Leone, **you cannot block the handset by IMEI yourself, and no website can track it from its 15 digits**. Sierra Leone has no national IMEI blacklist. What you can do, and should do within the first hour, is have the SIM barred so nobody reaches your **Orange Money** or **Afrimoney** wallet, lock the phone remotely through your Apple or Google account, and report the theft to the police with the IMEI written into the statement. The IMEI is your proof of ownership and the number investigators work from, so it matters. It is simply not the first thing to deal with.
+
+This guide reflects publicly available information as of **11 December 2026**. Short codes and procedures change, so confirm them with your operator.
+
+## The first hour: what to do, in order
+
+| Order | Action | Why it comes here |
+|---|---|---|
+| 1 | Call your operator and bar the SIM | Your number receives the codes for mobile money, banking and WhatsApp |
+| 2 | Ask for the mobile money wallet to be blocked | A barred line and a blocked wallet are not always the same request |
+| 3 | Lock the phone with Find My or Find Hub | It only works while the phone is still signed in and online |
+| 4 | Change your email password, then your other accounts | Email is how every other password gets reset |
+| 5 | Report to the police with the IMEI | Creates the record that operators and investigators ask for |
+| 6 | Replace the SIM in person | Puts your number and your wallet back in your hands |
+
+Most people do this backwards. They spend the first hour searching for a way to "trace the IMEI" while the thief, holding a working SIM, requests password resets by SMS.
+
+## Step 1: Bar the SIM and protect your mobile money
+
+In Sierra Leone the SIM is often worth more to a thief than the handset. It carries the wallet, and it receives every verification code sent to your number.
+
+- **Orange Sierra Leone** (wallet: **Orange Money**)
+- **Africell** (wallet: **Afrimoney**)
+- **Qcell** (wallet: **QMoney**)
+
+Borrow a phone on the same network and call customer care. Both Orange and Africell have published **111** as their customer care short code, dialled from one of their own lines. Confirm the current number on your SIM pack or the operator's website, and if you cannot get through, go straight to the nearest operator shop.
+
+When you reach an agent:
+
+- Say the phone was **stolen**, not lost, and give the number.
+- Ask for the **line to be suspended**.
+- Ask separately for the **mobile money account to be blocked**. Do not assume the first request covers the second.
+- Write down the time of the call and the agent's name. If money leaves the wallet afterwards, that note is your evidence of when you reported it.
+
+Your wallet PIN protects the balance only for as long as the thief cannot guess it. If your PIN is a birth year or `1234`, treat the money as exposed until the account is blocked. If you use a banking app or have a bank account linked to your wallet, call the bank as well.
+
+## Step 2: Lock the phone remotely
+
+This works only while the phone is still signed in to your account and able to reach the internet, so do it immediately from any browser or a friend's phone.
+
+| Phone | Where to go | What to choose |
+|---|---|---|
+| iPhone | [icloud.com/find](https://www.icloud.com/find) | **Mark As Lost**. It locks the screen, suspends Apple Pay and shows your message |
+| Android | [android.com/find](https://www.android.com/find) | **Secure device**. It locks the screen and signs you out of your Google Account |
+| Samsung | [smartthingsfind.samsung.com](https://smartthingsfind.samsung.com/) | **Lock**, which also works alongside the Google tool |
+
+Three points people get wrong:
+
+- **Do not remove the phone from your account.** On an iPhone, removing the device switches off Activation Lock and hands the thief a phone they can set up and sell. Leave it in your device list, in Lost Mode, permanently if need be.
+- **Erase only as a last resort.** An erased iPhone stays Activation Locked, but you lose the ability to see its location.
+- **Do not go to the location yourself.** If the map shows a pin, give it to the police. People have been hurt confronting someone at an address on a screen.
+
+Expect messages afterwards claiming to be from Apple or Google, saying your phone has been found and asking you to sign in through a link. They are sent by the person holding your phone, and the goal is your password so they can remove the lock. Apple and Google do not send these.
+
+## Step 3: Change passwords in the right order
+
+1. **Email first.** Whoever controls your email can reset everything else.
+2. **Mobile money and banking PINs**, once your line is back or through the operator and bank directly.
+3. **WhatsApp.** Re-register your number on a new phone as soon as you have the replacement SIM. Registering signs the thief's copy out. If you had set a two-step verification PIN, the thief cannot re-register your number without it.
+4. **Facebook, Instagram, TikTok and anything else** that was logged in on the phone. Use the "log out of all devices" option where there is one.
+
+Tell family and close contacts that the phone is gone. The most common follow-on fraud is a message from "you" asking relatives to send money urgently.
+
+## Step 4: Report to the police with the IMEI
+
+Go to the nearest police station and make a statement. The **Sierra Leone Police Cyber Unit** investigates stolen-phone cases and has recovered handsets and charged suspects, in some cases many months after the theft. The police advise owners to keep three things for exactly this purpose:
+
+- The **IMEI number**
+- The **make and model** of the phone
+- The **purchase receipt** or any related documents
+
+Ask for the IMEI to be written into the statement, and keep a copy or the reference. Operators and banks commonly ask for a police report before restoring an account or looking into a disputed transaction.
+
+### How to find your IMEI when the phone is gone
+
+| Where to look | How |
+|---|---|
+| The original box | Printed on the barcode label |
+| The receipt or invoice | Many shops write or print the IMEI on it |
+| Your Apple account | Sign in at [account.apple.com](https://account.apple.com/), open **Devices** and select the iPhone |
+| Your Google account | Open [android.com/find](https://www.android.com/find), select the phone and tap the information icon |
+| Your Samsung account | Sign in at SmartThings Find and open the device details |
+
+If you still have the box and want to confirm you are reading the right number, a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) returns the brand and model that the IMEI belongs to. It should match the phone you lost.
+
+## Step 5: Replace your SIM
+
+A SIM replacement puts your number on a new card and makes the stolen card useless. Expect to do this **in person** at an operator shop, with identification. Since the national **SIM-NIN linkage** exercise run by the regulator, NatCA, your line is tied to your **National Identification Number**, so bring the ID you registered the SIM with. If the SIM was registered in someone else's name, that person will normally have to come with you.
+
+Ask the agent to confirm that your mobile money wallet is intact and that the balance matches what you expect before you leave the counter. Then set a new wallet PIN.
+
+## Can the IMEI be blocked in Sierra Leone?
+
+Not in the way people expect, and it is better to know this now than after a week of waiting.
+
+| Question | Honest answer |
+|---|---|
+| Is there a national IMEI blacklist? | No. As of December 2026 NatCA has not announced a central equipment identity register |
+| Can I block the IMEI online myself? | No. No public portal exists for it |
+| Will barring my SIM stop the handset working? | No. The thief can insert a different SIM |
+| Can my operator block the handset on its own network? | Ask, with your police report. There is no published public procedure, so do not rely on it |
+| Does the global blacklist cover Sierra Leone? | Only where an operator reports to it and other operators apply it. Coverage here is not something we can confirm |
+
+The practical consequence is that **the account lock is your real protection**. An iPhone in Lost Mode with Activation Lock on, or an Android phone protected by Google's factory reset protection, cannot be set up by a new owner anywhere in the world. That removes most of its resale value, with or without a blacklist.
+
+## Can a stolen phone be tracked by IMEI?
+
+Not by you, and not by any website. Sites and "agents" that offer to locate a phone from its IMEI for a fee are selling something that does not exist. Only a mobile operator can see which SIM is being used in a handset on its own network, and it releases that information to the police through a formal request, not to the public.
+
+That is why the police report matters. It is the only route by which the IMEI can lead to the phone.
+
+The same applies to our own service. **imeihub cannot locate a phone, identify who is using it, or block it.** An IMEI check reads a device's model, lock and blacklist records. It is a tool for checking a phone before you buy it, not for finding one after it is taken.
+
+## Buying the replacement: do not inherit someone else's problem
+
+Most replacement phones in Sierra Leone are bought used, often in a hurry, and often from the same markets where stolen phones are resold. Before you pay:
+
+- Dial `*#06#` on the handset yourself and run a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check). The model returned must match the phone in your hand.
+- Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether it was reported lost, stolen or unpaid abroad. A large share of "UK used" and "US used" stock has a history.
+- For an iPhone, check [iCloud Activation Lock](https://imeihub.net/service.php?slug=apple-icloud). A phone that is still locked to its previous owner is exactly what your own stolen phone has just become: unusable.
+- For a Samsung, check [Samsung Info + Knox Guard](https://imeihub.net/service.php?slug=samsung-info).
+- Ask the seller to reset the phone in front of you before any money changes hands, and get a receipt with the IMEI written on it.
+
+## Protect the next phone today
+
+Ten minutes now saves most of the damage described above.
+
+- **Record the IMEI.** Dial `*#06#`, screenshot it, and email it to yourself. Keep the box and the receipt.
+- **Set a SIM PIN.** On iPhone: Settings, then Mobile Service, then SIM PIN. On Android: Settings, then Security, then SIM card lock. A thief who moves your SIM to another phone is asked for the PIN, and three wrong attempts lock the card.
+- **Turn on Find My or Find Hub**, and on iPhone also turn on **Stolen Device Protection**.
+- **Use a six-digit screen passcode**, not a pattern that leaves a trail on the glass.
+- **Choose a mobile money PIN that is not a date**, and never keep it in a note or a contact on the phone.
+- **Set a WhatsApp two-step verification PIN** under Settings, then Account.
+- **Hide message previews on the lock screen** so verification codes cannot be read from a locked phone.
+
+## Frequently asked questions
+
+**Can I block my stolen phone using the IMEI in Sierra Leone?**
+Not by yourself. There is no national IMEI blacklist and no public portal. Bar the SIM, lock the phone through your Apple or Google account, and give the IMEI to the police.
+
+**Will the thief be able to use my Orange Money or Afrimoney?**
+Only with your wallet PIN, or by using your number to reset other accounts. Having the line suspended and the wallet blocked closes both routes, which is why it comes first.
+
+**Can the police find my phone with the IMEI?**
+Sometimes. The Sierra Leone Police Cyber Unit has recovered phones this way, but it can take months and is never guaranteed. Without the IMEI there is very little to investigate.
+
+**I do not have the IMEI. What now?**
+Check the box, the receipt, and your Apple, Google or Samsung account, all of which list it. Report the theft anyway, with the make, model and your phone number.
+
+**Is it safe to buy a phone that someone says was "found"?**
+No. It is likely to be locked to its owner's account, and being in possession of stolen property is your problem, not the seller's.
+
+## Before you buy the replacement
+
+Deal with the SIM and the police report first. When you are ready to buy again, check the phone before you pay for it:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) — confirm the model matches the handset
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) — see whether it was reported lost or stolen
+- [iCloud Activation Lock](https://imeihub.net/service.php?slug=apple-icloud) — confirm a used iPhone is not locked to someone else
+
+For SIM registration rules and any future device register, see NatCA at [natca.gov.sl](https://natca.gov.sl/). For line suspension and wallet recovery, your operator's shop is the final authority.
+ARTICLE_DEC11_SL_STOLEN_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
