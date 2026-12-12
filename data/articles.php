@@ -8,6 +8,193 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'telephone-original-ou-faux-togo',
+        'title'   => 'Téléphone Original ou Faux? How to Check in Togo',
+        'meta_title' => 'Téléphone Original ou Faux au Togo: 7 IMEI & Phone Tests',
+        'excerpt' => 'Buying a phone in Lomé? Seven tests, starting with the IMEI, that separate an original iPhone, Samsung or Tecno from a clone before you pay.',
+        'date'    => '2026-12-12',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_DEC12_TG_ORIGINAL_PHONE'
+To know whether a phone is original (*téléphone original*) or a fake, **dial `*#06#`, look up the IMEI, and compare the model it returns with the phone in your hand**. A genuine handset has an IMEI that belongs to exactly that brand and model, matches the number in Settings and on the box, and is recognised by the manufacturer. A clone fails at least one of those three points. The whole check takes about five minutes at the stall, and it should be done before any money or mobile money transfer changes hands.
+
+This guide is written for buyers in Togo, where most phones are sold through markets and small shops in Lomé, Kara and Sokodé, and where there is no government website that tells you whether a handset is genuine. It reflects publicly available information as of **12 December 2026**.
+
+## Original, reconditionné, or fake: three different things
+
+Sellers use "original" loosely. Before testing anything, be clear about what you are being offered.
+
+| What it is | What it means | Is it a problem? |
+|---|---|---|
+| **Original, new** (*neuf, scellé*) | Made by the brand, never used | No, if the price and the seal are real |
+| **Original, used** (*occasion*, "venant") | Made by the brand, used abroad or locally | No, if it is not stolen, locked or blacklisted |
+| **Reconditionné** (refurbished) | Genuine phone, repaired or re-cased, sometimes with non-original screen or battery | Only if it is sold as new |
+| **Clone / copie** | A cheap Android phone built to look like an iPhone, Galaxy or Tecno | Yes. It is a different product |
+| **Genuine phone, false description** | A real phone sold as a newer model or with more storage than it has | Yes. You overpay |
+
+Most buyers worry about the fourth row. In practice the fifth row and a refurbished phone sold as *neuf* are just as common, and the same tests catch all of them.
+
+## Test 1: the IMEI must appear in three places and match
+
+- Dial `*#06#` on the phone itself. A 15-digit IMEI appears (two of them on a dual-SIM phone).
+- Open **Settings → About phone** (Android) or **Settings → General → About** (iPhone) and read the IMEI there.
+- Read the IMEI on the box label, and on the SIM tray or back of the phone if it is printed there.
+
+All of them must be identical. Do not accept a photo or a screenshot from the seller; type the code yourself.
+
+What a mismatch means:
+
+- **Box differs from phone:** the box belongs to another handset. Common with used phones "re-boxed" to look new.
+- **`*#06#` differs from Settings:** the software has been tampered with. Walk away.
+- **Nothing appears, or the number is shorter than 15 digits:** not a genuine GSM handset.
+
+## Test 2: look up the IMEI and compare the model
+
+The first eight digits of an IMEI are the **TAC**, a code the GSMA allocates to one specific brand and model. A phone cannot honestly carry the TAC of a different model.
+
+Enter the IMEI in a [free IMEI check](https://imeihub.net/service.php?slug=free-imei-check) and read the result against the phone:
+
+| Lookup result | What it tells you |
+|---|---|
+| Same brand and model as the phone | The IMEI is consistent. Continue with the other tests |
+| A different brand or model (the "iPhone 16 Pro Max" returns an unknown Android, or an iPhone 8) | Clone, or a phone with a rewritten IMEI |
+| A cheaper version of what is advertised (a Galaxy A15 sold as an A55) | Genuine phone, false description |
+| Invalid IMEI | The number fails the checksum. No real manufacturer issued it |
+
+One limit to understand: better clones copy a valid IMEI from a real phone. A correct lookup result is necessary, but it is not enough on its own. That is why the manufacturer tests below matter. For background on how the code works, see [TAC vs IMEI](https://imeihub.net/article/tac-vs-imei).
+
+## Test 3: ask the manufacturer
+
+A clone can imitate the screen and the box. It cannot make the brand's own records recognise it.
+
+| Brand | Official check | What a genuine phone shows |
+|---|---|---|
+| **Apple** | [checkcoverage.apple.com](https://checkcoverage.apple.com/) with the serial number from Settings | The correct model name and a coverage status |
+| **Tecno** | Warranty check on [tecno-mobile.com/tg/warranty](https://www.tecno-mobile.com/tg/warranty/) with the IMEI | The model and warranty dates |
+| **Infinix, itel** | The warranty or verification page on the brand's official site, or a Carlcare service centre | The model and warranty dates |
+| **Xiaomi, Redmi, POCO** | [mi.com/global/verify](https://www.mi.com/global/verify) with the IMEI or serial number | Confirmation that the product is authentic |
+| **Samsung** | No single public authenticity site for every country. Use the on-device tests below, or a [Samsung info check by IMEI](https://imeihub.net/service.php?slug=samsung-info) | Model code, origin and Knox details that match the phone |
+
+Tecno, Infinix and itel belong to the same group (Transsion), and **Carlcare** is their official after-sales service. If the brand's website does not find the IMEI, a Carlcare centre can check it in its own system. Type the website addresses yourself; do not follow a link the seller sends you.
+
+Two cautions on reading the result:
+
+- A phone that is **not found** is a warning sign, not final proof. Units sold for another region sometimes do not appear on a country page.
+- A warranty that **started many months ago** on a phone sold as new means the phone is not new.
+
+## Test 4: checks that work on a suspect iPhone
+
+Fake iPhones are Android phones with an imitation of iOS on top. They look convincing for thirty seconds.
+
+- **Open the App Store.** On a clone, the icon opens Google Play or a web page.
+- **Ask Siri something, or press and hold the side button.** A clone opens Google Assistant, or nothing.
+- **Check Settings → General → About.** A genuine iPhone lists Model Name, Model Number, Serial Number and IMEI. Tap the Model Number: it switches to a code made of the letter **A** followed by four digits.
+- **Read the first letter of the Model Number.** **M** means sold new at retail. **F** means refurbished by Apple. **N** means a replacement unit issued by Apple service. **P** means personalised with engraving. A phone sold as *neuf* that begins with F or N is not a new retail unit.
+- **Look for "Parts and Service History"** on the same About screen. If a screen, battery or camera is listed as **Unknown Part**, it has been replaced with a non-genuine or unverified component.
+- **Connect to a computer** if one is available. A real iPhone is recognised by Finder or iTunes as an iPhone. A clone appears as an Android storage device.
+
+Then check the one thing that makes even a genuine iPhone unusable: [iCloud Activation Lock](https://imeihub.net/service.php?slug=apple-icloud). An original iPhone still tied to the previous owner's Apple Account cannot be set up by you.
+
+## Test 5: checks that work on a suspect Samsung
+
+- **Dial `*#0*#`.** Genuine Galaxy phones open a hardware test menu with tiles for the screen colours, touch, sensors and cameras. Most clones do nothing. (Some operator-customised Galaxy models have this menu disabled, so treat a blank result as one signal among several.)
+- **Check Settings → About phone.** The model number should start with **SM-** and match what the IMEI lookup returned.
+- **Open the Galaxy Store and Samsung Members.** Both are built in on a genuine Galaxy. Samsung Members has a **Diagnostics** section that tests the hardware.
+- **Check Settings → About phone → Status information** for the IMEI and serial number, and compare them again with `*#06#`.
+
+## Test 6: checks for Tecno, Infinix, itel, Xiaomi and other Android phones
+
+- **Play Protect certification.** Open the Play Store, tap your profile picture, then **Settings → About**. A genuine phone from a known brand shows **"Device is certified"**. Many clones are uncertified, or have no working Play Store at all.
+- **System update.** Open Settings and look for the system update screen. Genuine phones connect to the brand's update server. Clones usually show a blank or fake page.
+- **Storage that is really there.** Clones often display "512 GB" while holding 16 or 32 GB. Record a few minutes of video at the highest quality, then check whether it plays back. Fake storage fails as soon as it is filled.
+- **Camera count.** Cover each rear lens with a finger in turn while the camera app is open. Decorative lenses that do nothing are a classic clone feature.
+- **Speed.** A phone sold as a flagship that stutters when opening the camera or scrolling is not that flagship.
+
+## Test 7: the box, the label and the price
+
+- **Printing.** Look for spelling mistakes, blurred logos and a label that is a sticker placed over another sticker.
+- **Seal.** A factory seal is clean and applied once. Re-sealing with ordinary tape or a heat gun leaves wrinkles and residue.
+- **Charger.** A plug type that does not match the phone's stated origin suggests the box contents were assembled locally. This is normal for used phones and suspicious for "new" ones.
+- **Approval marking.** ARCEP Togo, the regulator, requires equipment models to be approved (*homologation*) before they are sold in the country, and its updated 2026 rules are reported to include labelling of approved equipment. A missing label does not prove a fake, since many honest phones arrive in travellers' luggage, but a retail shop selling a new phone should be able to say where its stock comes from.
+- **Price.** A new flagship offered at half the going rate in Déckon or Assigamé is not a bargain. Nobody sells a genuine sealed phone at a loss.
+
+## Which test catches what
+
+| Problem | IMEI model lookup | Manufacturer check | On-device tests | Blacklist / iCloud check |
+|---|---|---|---|---|
+| Clone with an invented IMEI | Yes | Yes | Yes | No |
+| Clone with a copied IMEI | No | Sometimes | **Yes** | No |
+| Older or cheaper model sold as a newer one | **Yes** | Yes | Sometimes | No |
+| Used or refurbished phone sold as new | No | **Yes** (warranty already started, F or N model number) | Sometimes | No |
+| Genuine phone reported stolen abroad | No | No | No | **Yes** |
+| Genuine iPhone locked to another owner | No | No | Only after a reset | **Yes** |
+
+No single test covers every row. The IMEI lookup and the on-device tests together take five minutes and cover the first four.
+
+## An original phone can still be a bad purchase
+
+Passing every authenticity test tells you the phone is real. It does not tell you that it is yours to use. Togo has no public national IMEI blacklist, so the checks that matter for an imported phone are the international ones:
+
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist): whether the IMEI was reported lost, stolen or unpaid by an operator abroad
+- [iCloud Activation Lock](https://imeihub.net/service.php?slug=apple-icloud): whether an iPhone is still attached to someone else's Apple Account
+- [SIM-lock status](https://imeihub.net/service.php?slug=apple-sim-lock): whether the phone is locked to a foreign operator and will refuse a Yas or Moov Africa SIM
+- [MDM status](https://imeihub.net/service.php?slug=apple-mdm): whether a company still manages the device remotely
+
+imeihub does not query any Togolese government or operator database, because no public one exists. These checks read manufacturer records and the international blacklist.
+
+## If you have already bought a fake
+
+- **Go back the same day** with the phone, the box and any receipt. Your position weakens with every day that passes.
+- **Keep the evidence:** the receipt, the seller's phone number, the mobile money transaction reference and the chat messages.
+- **Do not sign in** to your banking apps, mobile money app or main email on the phone. Clones run unknown software, and some are sold with malware already installed. If you have already signed in, change those passwords from another device.
+- **Complain formally** if the seller refuses. A report to the police or gendarmerie with the receipt and the IMEI creates a record, and consumer associations in Togo, such as the Ligue des Consommateurs du Togo (LCT), take up disputes with traders.
+- **Do not resell it as genuine.** That passes the fraud to the next buyer and puts your name on it.
+
+## Checklist at the stall
+
+- Dial `*#06#` yourself and compare with Settings and the box.
+- Run the IMEI through a free model lookup on your own phone.
+- Check the brand's official site or app.
+- Open the App Store (iPhone) or check Play Protect certification (Android).
+- Test the cameras, record a video, make a call with your own SIM.
+- Run the blacklist check, and the iCloud check for an iPhone.
+- Get a receipt with the IMEI, the seller's name and phone number written on it.
+- Pay only after all of the above.
+
+## Frequently asked questions
+
+**Is there an official Togolese website to check whether a phone is original?**
+No. ARCEP Togo approves equipment models for the market, but it does not offer a public page where you enter an IMEI and get an authenticity result. Use the manufacturer's own check and the IMEI model lookup.
+
+**The IMEI check returns the right model. Is the phone definitely original?**
+Not definitely. Good clones copy an IMEI from a real phone. If the lookup is correct, confirm with the on-device tests in this guide: the App Store on an iPhone, the `*#0*#` menu on a Samsung, Play Protect certification on other Android phones.
+
+**What does "IMEI invalide" mean?**
+The 15 digits fail the checksum every real IMEI must pass, or the number was mistyped. Type it again carefully. If it still fails, no manufacturer issued that number.
+
+**Are phones "venant" from Europe originals?**
+Usually yes. They are genuine used phones. The risks are different: a lock to a foreign operator, a blacklist entry for theft or unpaid instalments, or an iCloud lock. Check those three before paying.
+
+**Is a refurbished phone a fake?**
+No. A refurbished phone is a genuine handset that has been repaired or cleaned up. It becomes a problem only when it is sold at the price of a new one, or when the replaced parts are poor copies.
+
+**My Tecno is not found on the Tecno warranty page. Is it fake?**
+Not necessarily. It may have been sold for another country. Take it to a Carlcare service centre and ask them to check the IMEI before you conclude anything.
+
+**Can a fake phone work normally with a Yas or Moov Africa SIM?**
+Yes, calls and data often work, which is why clones stay undetected for weeks. A working SIM proves nothing about authenticity.
+
+## Before you pay
+
+A fake phone, a re-boxed used phone and a locked original all look the same across a counter. The IMEI separates them:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the real brand and model
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to make sure it was not reported lost or stolen
+- [iCloud Activation Lock](https://imeihub.net/service.php?slug=apple-icloud) to confirm an iPhone is free of its previous owner
+
+For regulator information, see ARCEP Togo at [arcep.tg](https://arcep.tg/). For IMEI rules in other countries, see our [IMEI check by country](https://imeihub.net/article/imei-check-by-country) guide.
+ARTICLE_DEC12_TG_ORIGINAL_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
