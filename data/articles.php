@@ -589,7 +589,7 @@ ARTICLE_20261207_1
     [
         'slug' => 'iphone-imei-check-generate-esim-qr-code',
         'title' => 'iPhone IMEI Check: Can It Generate an eSIM QR Code?',
-        'meta_title' => 'iPhone IMEI Check: Can It Generate an eSIM QR Code?',
+        'meta_title' => 'Why an iPhone IMEI Check Cannot Issue an eSIM QR Code',
         'excerpt' => 'An IMEI report cannot issue an eSIM activation code. Learn which identifier to give your carrier and where an authorized QR code belongs.',
         'date' => '2026-12-07',
         'tag' => 'iPhone',
