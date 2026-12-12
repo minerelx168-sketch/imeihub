@@ -341,12 +341,15 @@
 
         if (paid && code) {
             // Auth-required, paid path. Deducts credit, refunds on failure.
-            fetchPromise = fetch('/api/services/use.php', Object.assign({
+            window.ihAnalytics?.event('begin_checkout', code);
+            fetchPromise = Promise.resolve(window.ihAnalytics?.context()).catch(function () { return null; }).then(function (analytics) {
+                return fetch('/api/services/use.php', Object.assign({
                 method: 'POST',
                 credentials: 'same-origin',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ code: code, input: { imei: imei } })
-            }, fetchOpts));
+                body: JSON.stringify({ code: code, input: { imei: imei }, analytics: analytics })
+                }, fetchOpts));
+            });
         } else {
             // Anonymous free path - posts to the legacy check endpoint.
             var body = new URLSearchParams();
@@ -426,3 +429,4 @@
             });
     });
 })();
+

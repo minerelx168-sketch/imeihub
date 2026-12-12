@@ -342,3 +342,136 @@ INSERT IGNORE INTO `schema_migrations` (`version`) VALUES
     ('dhru-async'),
     ('payment-intent'),
     ('ledger-unique');
+
+CREATE TABLE IF NOT EXISTS whop_orders (
+ public_id CHAR(26) NOT NULL PRIMARY KEY,
+ user_id BIGINT UNSIGNED NOT NULL,
+ idempotency_key CHAR(64) NOT NULL UNIQUE,
+ credit_cents INT UNSIGNED NOT NULL,
+ charge_cents INT UNSIGNED NOT NULL,
+ account_id VARCHAR(64) NOT NULL,
+ product_id VARCHAR(64) NOT NULL,
+ mode VARCHAR(16) NOT NULL,
+ variant_id VARCHAR(64) DEFAULT NULL UNIQUE,
+ checkout_id VARCHAR(64) DEFAULT NULL UNIQUE,
+ checkout_url VARCHAR(2048) DEFAULT NULL,
+ payment_id VARCHAR(64) DEFAULT NULL UNIQUE,
+ credited_cents INT UNSIGNED NOT NULL DEFAULT 0,
+ ledger_version INT UNSIGNED NOT NULL DEFAULT 0,
+ last_checked_at DATETIME DEFAULT NULL,
+ last_error VARCHAR(255) DEFAULT NULL,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ KEY whop_scan (last_checked_at,created_at),
+ CONSTRAINT whop_topup FOREIGN KEY (public_id) REFERENCES topup_orders(public_id) ON DELETE RESTRICT,
+ CONSTRAINT whop_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS whop_events (
+ event_id VARCHAR(255) NOT NULL PRIMARY KEY,
+ payment_id VARCHAR(64) NOT NULL,
+ processed_at DATETIME DEFAULT NULL,
+ attempts INT UNSIGNED NOT NULL DEFAULT 0,
+ last_error VARCHAR(255) DEFAULT NULL,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ KEY whop_pending (processed_at,created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT IGNORE INTO schema_migrations(version) VALUES ('whop');
+
+CREATE TABLE IF NOT EXISTS crypto_deposits (
+ public_id CHAR(26) NOT NULL PRIMARY KEY,
+ user_id BIGINT UNSIGNED NOT NULL,
+ idempotency_key CHAR(64) NOT NULL UNIQUE,
+ chain_id INT NOT NULL DEFAULT 56,
+ token VARCHAR(8) NOT NULL,
+ contract_address CHAR(42) NOT NULL,
+ destination CHAR(42) NOT NULL,
+ requested_cents INT UNSIGNED NOT NULL,
+ amount_e4 BIGINT UNSIGNED DEFAULT NULL,
+ confirmations_required INT UNSIGNED NOT NULL,
+ start_block BIGINT UNSIGNED NOT NULL,
+ scan_block BIGINT UNSIGNED NOT NULL,
+ status VARCHAR(16) NOT NULL DEFAULT 'pending',
+ tx_hash CHAR(66) DEFAULT NULL UNIQUE,
+ credited_cents INT UNSIGNED DEFAULT NULL,
+ confirmations INT UNSIGNED NOT NULL DEFAULT 0,
+ created_epoch BIGINT UNSIGNED NOT NULL,
+ expires_epoch BIGINT UNSIGNED NOT NULL,
+ last_checked_epoch BIGINT UNSIGNED NOT NULL DEFAULT 0,
+ last_error VARCHAR(128) DEFAULT NULL,
+ KEY crypto_route (destination,contract_address,amount_e4),
+ KEY crypto_worker (status,last_checked_epoch),
+ CONSTRAINT crypto_deposit_user FOREIGN KEY(user_id) REFERENCES users(id) ON DELETE RESTRICT,
+ CONSTRAINT crypto_deposit_order FOREIGN KEY(public_id) REFERENCES topup_orders(public_id) ON DELETE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE IF NOT EXISTS crypto_review_transfers (
+ tx_hash CHAR(66) NOT NULL PRIMARY KEY,
+ reason VARCHAR(128) NOT NULL,
+ first_seen TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ last_seen TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+INSERT IGNORE INTO schema_migrations(version) VALUES ('crypto-deposits');
+
+-- Additive: no member, credit, top-up or service-usage tables are changed.
+CREATE TABLE IF NOT EXISTS guest_orders (
+ public_id CHAR(26) PRIMARY KEY,
+ idempotency_key CHAR(64) NOT NULL UNIQUE,
+ request_hash CHAR(64) NOT NULL,
+ service_code VARCHAR(32) NOT NULL,
+ service_name VARCHAR(128) NOT NULL,
+ provider_service VARCHAR(64) NOT NULL,
+ provider_type VARCHAR(8) NOT NULL,
+ details_encrypted MEDIUMTEXT NOT NULL,
+ price_cents INT UNSIGNED NOT NULL,
+ charge_cents INT UNSIGNED NOT NULL,
+ method VARCHAR(8) NOT NULL,
+ payment_status VARCHAR(24) NOT NULL DEFAULT 'pending',
+ fulfillment_status VARCHAR(24) NOT NULL DEFAULT 'pending',
+ account_id VARCHAR(64), product_id VARCHAR(64), mode VARCHAR(16),
+ variant_id VARCHAR(64) UNIQUE, checkout_id VARCHAR(64) UNIQUE, checkout_url TEXT,
+ payment_id VARCHAR(80) UNIQUE,
+ provider_order_id VARCHAR(128), result_encrypted MEDIUMTEXT,
+ analytics_context TEXT,
+ analytics_visitor CHAR(64),
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ paid_at TIMESTAMP NULL, delivered_at TIMESTAMP NULL,
+ submission_started_at TIMESTAMP NULL,
+ last_checked_at TIMESTAMP NULL, last_error VARCHAR(128),
+ KEY guest_work (last_checked_at,created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE IF NOT EXISTS guest_crypto_invoices (
+ public_id CHAR(26) PRIMARY KEY,
+ destination CHAR(42) NOT NULL,
+ contract_address CHAR(42) NOT NULL,
+ token VARCHAR(8) NOT NULL,
+ amount_e4 BIGINT UNSIGNED NOT NULL,
+ start_block BIGINT UNSIGNED NOT NULL,
+ scan_block BIGINT UNSIGNED NOT NULL,
+ created_epoch BIGINT UNSIGNED NOT NULL,
+ expires_epoch BIGINT UNSIGNED NOT NULL,
+ confirmations_required INT UNSIGNED NOT NULL,
+ tx_hash CHAR(66) UNIQUE,
+ CONSTRAINT guest_crypto_order FOREIGN KEY(public_id) REFERENCES guest_orders(public_id),
+ UNIQUE KEY guest_crypto_amount (destination,contract_address,amount_e4)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE IF NOT EXISTS imeihub_ga4_events (
+ transaction_id VARCHAR(80) PRIMARY KEY,
+ state VARCHAR(16) NOT NULL,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE IF NOT EXISTS guest_notifications (
+ public_id CHAR(26) NOT NULL,
+ phase VARCHAR(16) NOT NULL,
+ state VARCHAR(16) NOT NULL,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ PRIMARY KEY(public_id,phase)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+INSERT IGNORE INTO schema_migrations(version) VALUES ('guest-checkout');
+
+CREATE TABLE IF NOT EXISTS imeihub_ga4_member_context (
+ public_id CHAR(26) PRIMARY KEY,
+ context_json TEXT NOT NULL,
+ visitor_hash CHAR(64) NOT NULL,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
