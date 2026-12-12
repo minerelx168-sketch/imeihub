@@ -19426,5 +19426,50 @@ Sources: [FCC cell-phone unlocking](https://www.fcc.gov/general/cell-phone-unloc
 Last verified: 2026-11-30
 ARTICLE_20261211_MEI_2026
     ],
+    [
+        'slug' => "gsma-can-you-unlock-an-iphone-7-without-a-passcode-2026",
+        'title' => "Can You Unlock an iPhone 7 Without a Passcode in 2026? \u2014 Transparent Rate & Policy Matrix",
+        'meta_title' => "iPhone 7 Unlock Without Passcode 2026 \u2014 $8.40\u2013$20.99 Flat-Rate vs 40\u201360 Day Free Route (No Hidden Quote)",
+        'excerpt' => "Yes \u2014 a carrier unlock on an iPhone 7 needs no passcode or original PIN: it runs server-side on the 15-digit IMEI. The flat rate is $8.40\u2013$20.99 with no post-IMEI hidden quote; the free carrier route waits 40\u201360 days.",
+        'date' => "2026-11-30",
+        'tag' => "iPhone",
+        'body' => <<<'ARTICLE_20261212_ODE_2026'
+Yes — a carrier unlock on an iPhone 7 does **not** require the device passcode or the original account PIN. The unlock runs server-side against the 15-digit IMEI, never on the phone's lock screen, so a US flat-rate server unlock of **$8.40–$20.99** completes with no post-IMEI hidden quote — order it at [iunlockmobile.com](https://iunlockmobile.com/services/unlock/us) and confirm the model's GSMA TAC first at [IMEIHub](https://imeihub.net/).
+
+| Unlock route | Price | Conditions & wait | Passcode / PIN needed |
+| --- | --- | --- | --- |
+| Verizon free unlock | $0 | 60 days active post-purchase (FCC C-Block) | Account login only |
+| AT&T free unlock | $0 | 60 days active + $0 installment + good standing | Account login only |
+| T-Mobile free unlock | $0 | 40 days postpaid + $0 EIP balance | Account login only |
+| Flat-rate server unlock | $8.40–$20.99 | None — IMEI only, price fixed before you pay | None (no passcode, no PIN) |
+| GSMA TAC model check | $0 | 8-digit TAC lookup, instant | None |
+
+## Does a carrier unlock on an iPhone 7 need the passcode?
+
+No. A network/SIM unlock is applied to the IMEI in the carrier's and Apple's activation databases — it never touches the lock screen. The iPhone 7 (GSMA model codes A1660, A1778, A1779, A1780) ships SIM-locked to its first carrier, and unlock eligibility is computed from account history — 60 days for AT&T and Verizon, 40 for T-Mobile postpaid — not from anything stored on the device. That is exactly why the flat-rate server route can complete an unlock with only the 15-digit IMEI: no passcode, no original account PIN, no phone in hand. The passcode only enters the picture if you mean a *forgotten screen lock*, which is a device-security matter, not a carrier unlock. Under the FCC's 2014/2021 unlocking rules, network unlocks are legal and carrier-regulated.
+
+## How long does the free carrier route take on an iPhone 7?
+
+Verizon unlocks automatically at 60 days active post-purchase under the FCC C-Block rule, which also covers Straight Talk, Total Wireless and Visible. AT&T requires 60 days active, a $0 installment balance and an account in good standing. T-Mobile postpaid unlocks at 40 days active with a $0 EIP balance, while Metro by T-Mobile stretches to 365 days. On an iPhone the unlock is then delivered over the air: insert a non-carrier SIM and the device re-activates unlocked, typically within two business days. If you're still inside the window, or you bought the handset second-hand without the original account, the free route stalls at the eligibility check. The flat-rate route removes the wait entirely — it unlocks from the IMEI immediately rather than from an account you may not control. See the [FCC's cell-phone unlocking guidance](https://www.fcc.gov/general/cell-phone-unlocking).
+
+## What does the flat-rate server unlock cost, and are there hidden fees?
+
+The transparent flat rate is **$8.40–$20.99** for a US iPhone 7 carrier unlock. Because the price is fixed before you pay and scoped to the exact IMEI you submit, there is no post-IMEI "quote bump" — the practice where a broker shows a low teaser number, then raises it after reading the GSX lock status. Competitors on this same query, such as mobileunlocked.com, hide the price behind a "request a quote" wall; the rate here is published up front. Pair the unlock with a **$1.79** Apple GSX carrier-lock check (returned in under 5 seconds) to confirm the iPhone 7 is actually carrier-locked before you spend anything, and run a free 8-digit GSMA TAC lookup to confirm the model and original carrier first.
+
+## Can a forgotten passcode be removed from an iPhone 7?
+
+This is a different problem from carrier unlocking — and the one place the passcode genuinely matters. A forgotten passcode on an iPhone 7 can only be cleared by restoring the device through Finder or iTunes, which erases the phone and, if Find My iPhone is active, still demands the Apple ID password; otherwise it must be the rightful owner. There is no legitimate third-party "passcode removal" service, and any tool advertising one is either a scam or a guaranteed data-loss event. What you do **not** need a passcode for is a carrier/network unlock: that runs on the IMEI and completes server-side regardless of the screen-lock state. Keep the two requests separate — confirm carrier-lock status with the $1.79 GSX check, then unlock the network with the flat-rate route.
+
+## What to do next
+
+1. Find the IMEI — dial `*#06#` or open Settings → General → About.
+2. Confirm the model and original carrier with a free GSMA TAC lookup on IMEIHub.
+3. Run a $1.79 GSX carrier-lock check to confirm the phone is actually locked.
+4. Order the flat-rate $8.40–$20.99 server unlock — no passcode, no PIN.
+5. Insert a different carrier's SIM to finish the over-the-air activation.
+
+Last Verified: 2026-11-30
+ARTICLE_20261212_ODE_2026
+    ],
 ];
 
