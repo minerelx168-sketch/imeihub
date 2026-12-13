@@ -8,6 +8,153 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'telephone-vole-senegal-bloquer-sim-imei',
+        'title'   => 'Téléphone Volé au Sénégal: Block SIM, Wave & IMEI',
+        'meta_title' => 'Téléphone Volé au Sénégal: Block SIM, Money & IMEI (2026)',
+        'excerpt' => 'Phone stolen in Dakar? Block your SIM, lock Orange Money and Wave, file a police report and flag the IMEI, in the right order, within the first hour.',
+        'date'    => '2026-12-13',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_DEC13_SN_STOLEN_PHONE'
+If your phone has been stolen in Senegal (*téléphone volé*), do these four things **in this order**: (1) block your SIM with your operator so the thief cannot receive your codes, (2) freeze Orange Money, Wave and any other mobile money or banking app, (3) lock or erase the phone remotely, and (4) file a declaration at the police or gendarmerie with your **IMEI number**. The first two steps protect your money and should be done within the hour. The last two protect your data and give you a document you will need for insurance, a replacement SIM and any later IMEI block.
+
+This guide is written for people in Dakar, Thiès, Saint-Louis, Touba and the rest of Senegal, where a phone carries your phone number, your mobile money wallet and often your WhatsApp business. It reflects publicly available information as of **13 December 2026**. Procedures change, so always confirm phone numbers and fees in your operator's official app or at an official agency.
+
+## Why speed matters in Senegal
+
+In Senegal the phone number is the key to almost everything: Orange Money, Wave, Mixx by Yas, bank OTP codes, WhatsApp and social media accounts. A thief who has your SIM can request one-time codes and reset passwords on many of those services. Most money lost after a phone theft is lost through the **SIM**, not through the handset.
+
+That is why the first call is to your operator, not to the police. The declaration is important, but it can wait an hour. Your balance cannot.
+
+## Step 1: Block your SIM card (first 15 minutes)
+
+Borrow a phone from a friend or a family member and call your operator's customer service. Ask them to **suspend the line** (*suspendre la ligne*) because the phone has been stolen.
+
+| Operator | Mobile money linked | How to block the SIM |
+|---|---|---|
+| **Orange Sénégal** (Sonatel) | Orange Money | Call customer service from another phone or visit an Orange agency (*agence*) |
+| **Yas** (formerly Free Sénégal) | Mixx by Yas (formerly Free Money) | Call customer service or visit a Yas shop |
+| **Expresso Sénégal** | — | Call customer service or visit an Expresso agency |
+
+The customer service short numbers are printed in each operator's app, on their official website and on your SIM card holder. Use only those sources. Scammers sometimes post fake "service client" numbers on social media to target people who have just lost their phone.
+
+To prove the line is yours, you will usually be asked for:
+
+- Your full name and **carte nationale d'identité (CNI)** or passport number used when the SIM was registered
+- Recent numbers you called, or your last recharge
+- Sometimes your Orange Money or Mixx account details
+
+Suspending the line stops calls, SMS and data on the stolen SIM immediately. It does **not** lose your number: you will get it back on a new SIM in Step 5.
+
+## Step 2: Freeze Orange Money, Wave and your bank apps
+
+Blocking the SIM stops new SMS codes, but some wallets can still be accessed if the phone was unlocked when it was taken. Freeze each service separately.
+
+- **Orange Money:** ask Orange customer service to block the wallet at the same time as the SIM. Say clearly that the phone was stolen.
+- **Wave:** Wave is not an operator, so blocking your Orange or Yas SIM does not block Wave. Contact Wave support through the official channels listed on wave.com or in the app on another device, and ask them to block your account.
+- **Mixx by Yas:** request a block through Yas customer service.
+- **Banks:** call your bank to block card payments and mobile banking. If you use a banking app with SMS validation, tell them the SIM is suspended.
+- **WhatsApp:** email support@whatsapp.com with the subject "Lost/Stolen: Deactivate my account" and your number in international format (+221...). This stops the thief reading or sending messages in your name.
+
+Tell your contacts through a family member's phone or on social media that your phone was stolen. A very common follow-up scam is a message "from you" asking relatives to send money by Wave or Orange Money.
+
+## Step 3: Lock or erase the phone remotely
+
+If location services were on, you can lock the phone and sometimes see where it is. Do **not** try to recover the phone yourself in a market or neighbourhood; give the location to the police.
+
+| Phone | Where to go | What to do |
+|---|---|---|
+| **iPhone** | icloud.com/find on any computer or phone | Mark As Lost, show a contact number, then Erase if recovery is unlikely |
+| **Samsung** | smartthings.com/find or the Samsung Find app | Lock, display a message, erase |
+| **Tecno, Infinix, Itel, Xiaomi and other Android** | google.com/android/find | Secure device, then Erase |
+
+On an iPhone, **Activation Lock** stays on even after you erase it, as long as you do not remove the phone from your Apple Account. That makes the phone much less valuable to a thief. Do not remove it from your account after erasing it.
+
+Then change the passwords of your Google or Apple account, your email and Facebook/Instagram, from another device.
+
+## Step 4: Find your IMEI and file a police declaration
+
+The **IMEI** is the 15-digit number that identifies the handset itself (dual-SIM phones have two). The police declaration and any request to block the phone need it.
+
+If you no longer have the phone, find the IMEI:
+
+- **On the box** (label on the side or back) or on the purchase invoice (*facture*)
+- **iPhone:** appleid.apple.com → Devices → select the phone, or Settings → [your name] on another Apple device
+- **Android:** Google account → Security → Your devices, or the Samsung account device list
+- **Your operator:** in some cases the operator can see which IMEI was last used with your SIM
+
+Then go to the nearest **commissariat de police** or **brigade de gendarmerie** and make a declaration of theft (*déclaration de vol*). Bring:
+
+- Your CNI or passport
+- The phone's brand, model, colour and **IMEI**
+- The box or invoice if you have it
+- The date, time and place of the theft
+
+Ask for a copy or a receipt of the declaration (*récépissé*). Insurers, your operator and your employer may ask for it. In an emergency, Police Secours can be reached on **17**.
+
+## Can the stolen phone be blocked by IMEI in Senegal?
+
+This is the question most people ask, and the honest answer is: **it depends on the operator and the case**.
+
+- Senegal does not have a public website, like some other countries, where you can register a stolen IMEI yourself or check a phone's status against a national stolen-phone list.
+- Operators can block an IMEI on their own network, and some share data through the **GSMA Device Registry**, the international stolen-phone database. Whether your IMEI is blocked, and on which networks, depends on the operator's policy and usually requires a police declaration.
+- A phone blocked on one network can sometimes still work on another, or abroad. That is why the remote lock in Step 3 matters as much as the IMEI block.
+
+When you visit your operator in Step 5, bring your police declaration and ask directly: *"Pouvez-vous bloquer l'IMEI de mon téléphone volé ?"* Write down the name of the agent and the date.
+
+## Step 5: Get your number back on a new SIM
+
+Go to an official agency of your operator (not a street reseller) with your CNI, and if possible the police declaration. Ask for a **duplicate SIM** (*duplicata de carte SIM*) on the same number. A small fee may apply. Once the new SIM is active:
+
+1. Log in again to Orange Money / Mixx and change your PIN.
+2. Reinstall Wave on your new phone and follow its account recovery process.
+3. Re-register WhatsApp with your number; this ends any session the thief started.
+4. Check your mobile money history for any transaction you did not make and report it immediately.
+
+## How to avoid buying a stolen phone in Senegal
+
+Many stolen phones are resold within days in markets such as Sandaga, HLM or Colobane, or online on WhatsApp groups and marketplaces. Before you pay for a used phone:
+
+- Dial `*#06#` and compare the IMEI with Settings and with the box. All must match.
+- Run a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the brand and model match the phone in your hand.
+- Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether the IMEI has been reported lost or stolen in the GSMA database, including phones stolen in France, Europe or the US and shipped to Dakar.
+- On an iPhone, check that Find My is off and that no Apple Account is signed in. Use an [iCloud status check](https://imeihub.net/service.php?slug=apple-icloud-status) if the seller refuses to reset it in front of you.
+- Ask for an invoice or a written receipt with the IMEI, the seller's name and CNI number.
+
+| Warning sign | What it usually means |
+|---|---|
+| Price far below the market | Stolen, locked or clone |
+| Seller will not let you dial `*#06#` | IMEI does not match or is blacklisted |
+| "Compte iCloud bloqué mais ça marche" | Activation Locked iPhone; it will stop working after a reset |
+| No box, no receipt, wants Wave payment immediately | High risk of a stolen phone |
+
+## Frequently asked questions
+
+**Q: Can the police track my phone with the IMEI?**
+A: Tracking a handset by IMEI requires the operator's cooperation and a legal request, so it is reserved for police investigations. Your fastest option is Find My (iPhone) or Find My Device (Android) if location was on.
+
+**Q: Will I lose my number if I block my SIM?**
+A: No. Suspension blocks the SIM card, not the number. You get the same number back on a duplicate SIM at an official agency with your CNI.
+
+**Q: Does blocking my Orange SIM also block Wave?**
+A: No. Wave is a separate service. Contact Wave support directly to block your account.
+
+**Q: The thief has already taken money from my Orange Money or Wave. What can I do?**
+A: Report the transactions immediately to the provider and mention them in your police declaration. Recovery is not guaranteed, but reporting quickly gives the best chance of the receiving account being frozen.
+
+**Q: I found my phone after declaring it stolen. Can it be unblocked?**
+A: Yes, in most cases. Go back to your operator with your CNI and proof of ownership and ask them to lift any block they applied, then switch off Lost Mode in Find My or Find My Device.
+
+---
+
+## Check a phone before it costs you
+
+Whether you are replacing a stolen phone or buying a used one in Dakar, a two-minute check avoids buying someone else's stolen device:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) — confirm brand, model and basic device information
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) — see whether the IMEI is reported lost or stolen in the GSMA database
+ARTICLE_DEC13_SN_STOLEN_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
