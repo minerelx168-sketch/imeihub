@@ -35,7 +35,29 @@ declare(strict_types=1);
  * maintenance etc.), set 'enabled' => false.
  */
 
-return [
+$configuration = require __DIR__ . '/../includes/config.php';
+$whop = $configuration['whop'];
+$cryptoDeposits = $configuration['crypto_deposits']['enabled'];
+$cryptoMethod = [
+    'id'=>'crypto', 'label'=>'Crypto: USDT / USDC', 'provider'=>'crypto', 'currency'=>'USD',
+    'fee_pct'=>0, 'min_usd'=>1, 'max_usd'=>3000, 'bonus_pct'=>0,
+    'badges'=>['BNB Smart Chain', 'Automatic verification'],
+    'enabled'=>true, 'route'=>'/topup/crypto.php',
+    'icon'=>'M12 2 4 8v8l8 6 8-6V8zM12 2v20M4 8l8 6 8-6',
+];
+if ($whop['enabled']) {
+    $methods = [[
+        'id'=>'whop', 'label'=>'Card, wallets & local payments', 'provider'=>'whop',
+        'currency'=>'USD', 'fee_pct'=>5, 'min_usd'=>1, 'max_usd'=>500, 'bonus_pct'=>0,
+        'badges'=>['Whop checkout', 'No crypto'],
+        'enabled'=>$whop['api_key'] !== '' && $whop['webhook_secret'] !== '',
+        'icon'=>'M3 8h18v12H3zM3 11h18M7 16h3',
+    ]];
+    if ($cryptoDeposits) $methods[] = $cryptoMethod;
+    return $methods;
+}
+
+$methods = [
     [
         'id'        => 'card',
         'label'     => 'Card',
@@ -94,3 +116,10 @@ return [
         'icon'      => 'M12 2 4 8v8l8 6 8-6V8zM12 2v20M4 8l8 6 8-6',
     ],
 ];
+
+
+if ($cryptoDeposits) {
+    $methods = array_values(array_filter($methods, fn($m) => !in_array($m['id'], ['crypto', 'binancepay'], true)));
+    $methods[] = $cryptoMethod;
+}
+return $methods;

@@ -54,6 +54,18 @@ return [
         'url'             => env('IMEI_API_URL', 'https://api.unlock-service.net'),
         'default_service' => env('IMEI_API_DEFAULT_SERVICE', '1'),
     ],
+    'guest' => [
+        'enabled' => filter_var(env('GUEST_CHECKOUT_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'secret' => env('GUEST_CHECKOUT_SECRET', ''),
+        'crypto_enabled' => filter_var(env('GUEST_CRYPTO_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'crypto_address' => env('GUEST_CRYPTO_ADDRESS', ''),
+    ],
+    'analytics' => [
+        'enabled' => filter_var(env('GA4_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'measurement_id' => env('GA4_MEASUREMENT_ID', 'G-FLX8X5L00G'),
+        'server_enabled' => filter_var(env('GA4_SERVER_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'secret' => env('GA4_MP_API_SECRET', ''),
+    ],
     'google' => [
         'client_id'     => env('GOOGLE_CLIENT_ID', ''),
         'client_secret' => env('GOOGLE_CLIENT_SECRET', ''),
@@ -84,6 +96,12 @@ return [
     // Direct on-chain crypto top-ups: the user sends USDT to our address, then
     // pastes the TxID and we verify it via a public blockchain API and credit
     // the wallet for whatever amount actually landed.
+    'crypto_deposits' => [
+        'enabled' => filter_var(env('CRYPTO_DEPOSITS_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'address' => env('CRYPTO_DEPOSITS_ADDRESS', ''),
+        'rpc_url' => env('CRYPTO_BNB_RPC_URL', ''),
+        'confirmations' => (int) env('CRYPTO_DEPOSITS_CONFIRMATIONS', '15'),
+    ],
     'crypto' => [
         'min_usd' => (float) env('CRYPTO_MIN_USD', '1'),
         'trc20' => [
@@ -124,9 +142,18 @@ return [
         'api_key' => env('RESEND_API_KEY', ''),
         'from'    => env('RESEND_FROM', 'onboarding@resend.dev'),
     ],
+    'whop' => [
+        'enabled' => filter_var(env('WHOP_ENABLED', 'false'), FILTER_VALIDATE_BOOLEAN),
+        'api_key' => env('WHOP_API_KEY', ''),
+        'webhook_secret' => env('WHOP_WEBHOOK_SECRET', ''),
+        'mode' => env('WHOP_MODE', 'live'),
+        'account_id' => env('WHOP_ACCOUNT_ID', 'biz_FKv268M0W1G8LW'),
+        'product_id' => env('WHOP_PRODUCT_ID', 'prod_l7JBBTJg06HZS'),
+    ],
     'lemonsqueezy' => [
         'api_key'        => env('LEMONSQUEEZY_API_KEY', ''),
         'webhook_secret' => env('LEMONSQUEEZY_WEBHOOK_SECRET', ''),
         'store_slug'     => env('LEMONSQUEEZY_STORE_SLUG', 'imeihub'),
     ],
 ];
+

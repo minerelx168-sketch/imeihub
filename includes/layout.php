@@ -110,6 +110,7 @@ function layout_head(string $title, string $description = '', string $extraHead 
 <?php endif; ?>
 <link rel="alternate" type="application/rss+xml" title="imeihub Articles RSS Feed" href="https://imeihub.net/rss.xml">
 <?= $extraHead ?>
+<?php require_once __DIR__.'/analytics.php'; ih_analytics_head(); ?>
 <link rel="icon" href="data:image/svg+xml;charset=utf-8,<?= $favicon ?>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -221,3 +222,4 @@ function layout_foot(): void
 </html>
     <?php
 }
+
