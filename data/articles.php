@@ -8,6 +8,152 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'iphone-serial-number-check-trade-in-kit-quote-id',
+        'title' => 'iPhone Serial Number Check: Which Apple Trade In Kit Is Mine?',
+        'meta_title' => 'iPhone Serial Number Check: Match Your Apple Trade In Kit',
+        'excerpt' => 'Use the serial number to identify each iPhone, then match the Quote ID on the return label to the Apple confirmation email. Pack one phone per kit.',
+        'date' => '2026-12-13',
+        'tag' => 'iPhone',
+        'body' => <<<'ARTICLE_20261213_1'
+An iPhone serial number check tells you which phone you’re holding. To choose the right Apple Trade In kit, match the Quote ID on its return label to the Quote ID in the confirmation email for that device. Pack one phone per kit, even when both phones are identical.
+
+**Key Takeaways**
+
+- Open **Settings > General > About** on each old iPhone before erasing it.
+- Record the Apple serial number and the corresponding trade-in reference together.
+- Use the 15-digit IMEI for a model lookup. Neither a free model result nor a paid Find My report identifies a shipping kit.
+
+## How do I match two iPhones to two return labels?
+
+Start with the device whose trade-in record you can identify confidently. Compare its serial number with your own records, locate the corresponding confirmation email, then compare the full Quote ID with the label. Finish that pairing before opening the second kit.
+
+### Make one record for each phone
+
+- **1. Identify the old device.** In About, press and hold Serial Number to copy it. Check that you’re recording the phone you plan to return, rather than the replacement you just set up.
+- **2. Connect the phone to the quote.** Use the notes or order details you saved when you requested the trade-in. If the email only describes the model, look for another record linking that specific unit to the transaction.
+- **3. Connect the quote to the kit.** Follow [Apple’s packing instructions](https://support.apple.com/en-us/102914): compare the Quote ID on the return label with the one in the email. Keep the matching label with its kit.
+- **4. Prepare and pack.** Follow [Apple’s trade-in preparation steps](https://support.apple.com/en-us/109511) to back up, transfer and erase your data. Keep each erased phone beside its matched box until sealed.
+
+### What if both confirmations say the same model?
+
+Imagine two blue phones with the same storage. Your notes link the serial ending in 7K to quote A and the one ending in 9M to quote B. Kit B arrives first. The phone ending in 9M goes in that kit once the full Quote ID matches. Those short labels are just examples; compare the complete values privately.
+
+If you never recorded which phone went with which quote, matching both emails to both boxes still leaves the phones unidentified. Ask Apple to resolve that missing link before dispatch.
+
+## Which number should I compare at each step?
+
+The serial number identifies an individual iPhone, while the Quote ID connects an offer to a return label. A tracking number follows a parcel. An IMEI lookup can help distinguish different models, but it cannot tell you which offer Apple associates with either phone.
+
+| Reference | Where to check | What it settles |
+| --- | --- | --- |
+| Apple serial number | About and your device records | Which physical unit you selected |
+| Quote ID | Confirmation email and return label | Which kit belongs to that offer |
+| Tracking number | Shipping receipt or label | Which parcel to follow after handoff |
+| Free IMEIHub model lookup | 15-digit IMEI | Brand and model associated with the TAC, the first eight digits |
+| Paid Find My status report | Selected IMEIHub service | Reported Find My status, without removing Activation Lock or assigning a kit |
+
+## Frequently Asked Questions
+
+If you have already erased a phone or misplaced a label, recover the missing reference before shipping. A box barcode may help identify a device, but only the matching trade-in paperwork connects the package to the offer you intended to use.
+
+### Can I use my IMEI instead of the Quote ID?
+
+No. An IMEI identifies cellular equipment. The Quote ID identifies the trade-in transaction. Even if you recorded the IMEI when requesting the offer, you still need to compare the reference on the shipping label with the confirmation for that offer.
+
+### Where can I find my serial number after erasing the iPhone?
+
+Check the original packaging if you know it belongs to that phone. [Apple’s identifier guide](https://support.apple.com/en-us/108037) also describes other places to look. An engraving on a supported SIM tray may be an IMEI, so check the label before treating it as a serial number.
+
+### Can I put both iPhones in one Apple Trade In box?
+
+No. Apple instructs customers trading in multiple devices to use a separate kit for each one. If only one kit arrives, confirm its Quote ID and use it for the matching device. Follow up with Apple about the missing kit.
+
+### What if I already shipped the wrong iPhone?
+
+Contact Apple with the relevant trade-in confirmations, the tracking receipt and the device identifiers you recorded. Explain which phone went into which package. Keep the second phone until Apple advises you how to proceed, since swapping labels now may compound the mismatch.
+
+## What should I check before sealing the box?
+
+Confirm that your device record points to the correct offer and that the label carries its full Quote ID. If the phones are different models, the [free IMEIHub model lookup](https://imeihub.net/) can help sort them first. For identical models, rely on your serial records.
+ARTICLE_20261213_1
+    ],
+    [
+        'slug' => 't-mobile-imei-check-sim-protection-upgrade',
+        'title' => 'T-Mobile IMEI Check Passed: Can SIM Protection Still Stop My Upgrade?',
+        'meta_title' => 'T-Mobile IMEI Check vs SIM Protection During an Upgrade',
+        'excerpt' => 'A compatible IMEI does not authorize a SIM change. Check the affected T-Mobile line and learn why Apple eSIM transfers are an exception.',
+        'date' => '2026-12-13',
+        'tag' => 'Carrier',
+        'body' => <<<'ARTICLE_20261213_2'
+A T-Mobile IMEI check can show that a replacement phone is compatible while SIM Protection still prevents a SIM change on your line. Check which transfer method you’re using first. T-Mobile specifically says its SIM Protection feature does not block eSIM transfers on Apple devices.
+
+**Key Takeaways**
+
+- Check the destination phone’s 15-digit IMEI with **Settings > General > About** on iPhone or dial `*#06#` on a supported phone.
+- In **T-Life > Account**, select the line you intend to move before starting a SIM change.
+- Free model checks and paid carrier reports cannot authorize an account change.
+
+## Why does a compatible phone still need line approval?
+
+Compatibility describes the phone you want to use. SIM Protection controls whether certain changes can be made to an existing T-Mobile line. A family account can protect just one number, so a successful upgrade on another line tells you little about the affected one.
+
+Suppose two people upgrade to the same handset. Both devices pass [T-Mobile’s compatibility check](https://www.t-mobile.com/resources/bring-your-own-phone/). One person activates a new physical SIM while the other sees a protection notice. Compare the two line settings before comparing the phones again.
+
+| Check | What it answers | What it cannot do |
+| --- | --- | --- |
+| Free IMEIHub model lookup | Which model matches the IMEI’s eight-digit TAC? | Read T-Mobile account settings |
+| T-Mobile BYOD check | Is this device compatible with the network? | Approve the requested SIM change |
+| Paid Carrier Lock report | What carrier restriction does the report show? | Remove a SIM Lock or change SIM Protection |
+| Paid GSMA Blacklist report | Is there a reported block for this IMEI in the checked data? | Explain who can manage a line |
+| T-Mobile account settings | Is SIM Protection enabled for this line? | Unlock a phone restricted to another carrier |
+
+## How do I check a physical SIM upgrade in T-Life?
+
+For an upgrade you initiated, check the affected number and your account permissions before changing any settings. T-Mobile’s physical SIM instructions call for SIM Protection to be off during activation. Keep protection in place if you did not request the change.
+
+### Follow the number you are moving
+
+- **1. Confirm access.** [T-Mobile’s SIM Protection guide](https://www.t-mobile.com/support/plans-features/sim-protection/) lists the Primary Account Holder or a user with the required authorized access. Ask the account holder for help if the control is unavailable.
+- **2. Check the scope.** Sign in to T-Mobile and review SIM Protection. For a planned change, adjust only the affected line where possible. Avoid changing protection for everyone on the account.
+- **3. Start the correct request.** While connected to T-Mobile’s network, open T-Life, choose **Account**, select the number and tap **SIM transfer or activation > Get Started**.
+- **4. Identify the destination.** Enter the new phone’s IMEI when prompted, choose the SIM card option and follow [T-Mobile’s activation instructions](https://www.t-mobile.com/support/devices/sim-esim). After activation, test a call on that line and restore its protection.
+
+## What changes when I transfer an eSIM between iPhones?
+
+T-Mobile explicitly excludes eSIM transfers on Apple devices from the SIM Protection block. If the new iPhone cannot find your old plan during Apple’s transfer process, check the transfer requirements and the prompt on your previous iPhone before changing account security settings.
+
+### Identify the screen where progress stopped
+
+In [Apple’s eSIM Quick Transfer instructions](https://support.apple.com/en-us/118669), the new iPhone offers a plan under **Settings > Cellular > Add eSIM**. If no numbers appear, look for **Transfer From Nearby iPhone**. Keep the previous iPhone nearby and check it for a confirmation request.
+
+If you instead see a request for an IMEI in T-Life, note the selected line and the exact message. Tell support which app displayed it. That detail distinguishes an account request from a missing nearby transfer prompt.
+
+## Frequently Asked Questions
+
+The quickest way to narrow down an upgrade problem is to identify the line, the destination device and the transfer method. Each determines a different part of the process. Repeating the same IMEI lookup cannot reveal a change to the account’s protection settings.
+
+### Can I tell whether SIM Protection is on from an IMEI report?
+
+No. SIM Protection is a T-Mobile account feature that can apply to individual lines or the whole account. Check the number in an authorized account session. A report about the replacement phone cannot show whether your current line is protected.
+
+### Should I enter the old phone’s IMEI or the new one?
+
+For a T-Life SIM change, enter the IMEI of the phone receiving service. If About lists IMEI and IMEI2, follow the specific prompt. If it is unclear which to use, ask T-Mobile before submitting another request. An EID is a separate identifier.
+
+### Does T-Mobile Prepaid have the same SIM Protection switch?
+
+T-Mobile lists this particular feature for postpaid customers and excludes T-Mobile Prepaid, Metro by T-Mobile and T-Mobile for Business. If you use one of those services, follow its own SIM change process instead of looking for the postpaid control.
+
+### Will turning off SIM Protection unlock my phone?
+
+No. Changing SIM Protection affects eligible SIM changes on the account. A carrier lock restricts the networks a phone can use. If the phone is locked to a different carrier, contact that carrier about unlocking it before trying to activate T-Mobile service.
+
+## Which check should I run next?
+
+If the phone passed compatibility and the screen names SIM Protection, check the line with T-Mobile. If you still need to identify the replacement handset, start with the [free IMEIHub model lookup](https://imeihub.net/) and consult the [paid report catalog](https://imeihub.net/services.php) only for a separate device question.
+ARTICLE_20261213_2
+    ],
+    [
         'slug' => 'samsung-tablet-imei-check-paused-work-profile',
         'title' => 'Samsung Tablet IMEI Check: Why Are Work Apps Gray?',
         'meta_title' => 'Samsung Tablet IMEI Check: Paused Work Apps Explained',
