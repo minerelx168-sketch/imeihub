@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/includes/check-guides.php';
 // AI Content Negotiation: serve clean Markdown summary when AI agents request Accept: text/markdown
 if (stripos((string) ($_SERVER['HTTP_ACCEPT'] ?? ''), 'text/markdown') !== false && is_file(__DIR__ . '/llms.txt')) {
     header('Content-Type: text/markdown; charset=utf-8');
@@ -94,7 +95,7 @@ try {
 $brandName     = 'imeihub';
 $siteUrl       = 'https://imeihub.net';
 $datePublished = '2024-06-01';
-$dateModified  = '2026-11-22';
+$dateModified  = IH_GUIDE_DATE;
 
 // Single source of truth for homepage FAQs so visible HTML and FAQPage JSON-LD match verbatim.
 $homeFaqs = [
@@ -198,6 +199,7 @@ $jsonLdScript = '<script type="application/ld+json">' . "\n"
 layout_head(
     $homeTitle,
     $homeDesc,
+    ih_head() .
     '<meta name="keywords" content="IMEI check, IMEI checker, free IMEI lookup, phone IMEI check, check IMEI number, IMEI info, device info, phone verification">' . "\n"
     . '<meta property="og:title" content="' . htmlspecialchars($homeTitle, ENT_QUOTES, 'UTF-8') . '">' . "\n"
     . '<meta property="og:description" content="' . htmlspecialchars($homeDesc, ENT_QUOTES, 'UTF-8') . '">' . "\n"
@@ -291,6 +293,11 @@ layout_head(
             </form>
 
             <div id="result" class="result" hidden></div>
+            <nav class="ih-options" aria-label="Popular checks">
+                <?= ih_link('apple-carrier-lite', 'Find iPhone carrier') ?>
+                <?= ih_link('apple-icloud-status', 'Check Find My') ?>
+                <?= ih_link('blacklist', 'Check blacklist') ?>
+            </nav>
 
             <div class="hero-stats hero-stats--counters">
                 <div class="stat">
@@ -645,7 +652,7 @@ layout_head(
                 &middot; Support: <a href="mailto:support@imeihub.net">support@imeihub.net</a>
             </span>
             <span>
-                Last updated: <time datetime="<?= htmlspecialchars($dateModified, ENT_QUOTES, 'UTF-8') ?>">November 22, 2026</time>
+                Last updated: <time datetime="<?= htmlspecialchars($dateModified, ENT_QUOTES, 'UTF-8') ?>"><?= ih_escape($dateModified) ?></time>
             </span>
         </div>
     </section>

@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/includes/check-guides.php';
 require __DIR__ . '/includes/layout.php';
 $services = require __DIR__ . '/data/services.php';
 
@@ -33,7 +34,9 @@ $plainName = strip_tags(html_entity_decode($name, ENT_QUOTES, 'UTF-8'));
 $siteUrl   = 'https://imeihub.net';
 $pageUrl   = $siteUrl . '/service.php?slug=' . urlencode($slug);
 $ogImage   = $siteUrl . '/assets/img/og-image.png';
-$dateMod   = '2026-11-22';
+$dateMod   = IH_GUIDE_DATE;
+[$question, $answer, $followUp, $boundary, $otherChecks] = ih_topics()[$slug];
+$related = ih_related_articles($slug);
 
 // Canonical fallback prices (USD) matching index.php / sql/seed.sql
 $fallbackPrices = [
@@ -42,6 +45,7 @@ $fallbackPrices = [
     'APPLE_ICLOUD_CLEAN'  => '0.03',
     'APPLE_ICLOUD_STATUS' => '0.01',
     'APPLE_WARRANTY'      => '0.04',
+    'APPLE_CARRIER_LITE'  => '0.08',
     'APPLE_SIM_LOCK'      => '0.05',
     'APPLE_MDM'           => '0.35',
     'APPLE_FULL_GSX'      => '2.30',
@@ -54,6 +58,17 @@ $fallbackPrices = [
     'PIXEL_INFO'          => '0.20',
 ];
 $priceUsd = $fallbackPrices[$service['code']] ?? ($service['free'] ? '0.00' : '0.10');
+require_once __DIR__ . '/includes/db.php';
+$available = true;
+try {
+    $query = db()->prepare('SELECT cost, active FROM service_prices WHERE code = ?');
+    $query->execute([$service['code']]);
+    $row = $query->fetch(PDO::FETCH_ASSOC);
+    $available = $row && (int)$row['active'] === 1;
+    if ($available) $priceUsd = (string)$row['cost'];
+} catch (Throwable $e) {
+    // Static exports have no database. The use endpoint always enforces the live price.
+}
 $priceDisplay = ((float) $priceUsd === 0.0) ? 'Free ($0.00)' : '$' . number_format((float) $priceUsd, 2) . ' USD';
 
 // Extract returned fields from data/service_result_fields.php for the Sample Report table
@@ -68,6 +83,8 @@ if (!$fieldNames && $service['code'] === 'IMEI_BASIC') {
 }
 
 $serviceFaqs = [
+    ['q' => $question, 'a' => $answer],
+    ['q' => $followUp, 'a' => $boundary],
     [
         'q' => 'How much does the ' . $plainName . ' cost?',
         'a' => $service['free']
@@ -109,23 +126,27 @@ $jsonLdGraph = [
                     '@type'         => 'Offer',
                     'price'         => number_format((float) $priceUsd, 2, '.', ''),
                     'priceCurrency' => 'USD',
-                    'availability'  => 'https://schema.org/InStock',
+                    'availability'  => $available ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
                     'url'           => $pageUrl,
                 ],
             ],
             [
                 '@type'         => 'WebPage',
+                '@id'           => $pageUrl . '#page',
+                'mainEntity'    => ['@id' => $pageUrl . '#service'],
+                'relatedLink'   => array_map(static fn($a) => $siteUrl . '/article/' . $a['slug'], $related),
                 'url'           => $pageUrl,
                 'name'          => $plainName . ' · imeihub',
                 'description'   => strip_tags((string) $service['tagline']),
                 'isPartOf'      => ['@id' => $siteUrl . '/#website'],
-                'datePublished' => '2024-06-01',
+                'datePublished' => $slug === 'apple-carrier-lite' ? IH_GUIDE_DATE : '2024-06-01',
                 'dateModified'  => $dateMod,
                 'author'        => ['@id' => $siteUrl . '/#organization'],
                 'publisher'     => ['@id' => $siteUrl . '/#organization'],
             ],
             [
                 '@type'      => 'FAQPage',
+                'about'      => ['@id' => $pageUrl . '#service'],
                 'mainEntity' => array_map(
                     static fn(array $item): array => [
                         '@type'          => 'Question',
@@ -149,11 +170,12 @@ $seoKeywords = implode(', ', array_filter([
     'device info',
 ]));
 $pageTitle = $plainName . ' · imeihub';
-$pageDesc  = strip_tags((string) $service['tagline']) . ' Price: ' . $priceDisplay . '. Instant results on imeihub.';
+$pageDesc  = $question . ' ' . $answer;
 
 layout_head(
     $pageTitle,
     $pageDesc,
+    ih_head() . '<link rel="canonical" href="' . ih_escape($pageUrl) . '">' .
     '<meta name="keywords" content="' . htmlspecialchars($seoKeywords, ENT_QUOTES, 'UTF-8') . '">' . "\n"
     . '<meta property="og:title" content="' . htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') . '">' . "\n"
     . '<meta property="og:description" content="' . htmlspecialchars($pageDesc, ENT_QUOTES, 'UTF-8') . '">' . "\n"
@@ -188,11 +210,12 @@ layout_head(
                     <?php endif; ?>
                 </h1>
             </div>
-            <p class="lede"><?= htmlspecialchars($service['tagline'], ENT_QUOTES, 'UTF-8') ?></p>
+            <p class="lede"><strong><?= ih_escape($question) ?></strong> <?= ih_escape($answer) ?></p>
+            <?php if ($available): ?>
 
-            <form id="imei-form" class="lookup-form lookup-form--hero" autocomplete="off" novalidate
+            <form id="imei-form" method="post" data-service-name="<?= ih_escape($plainName) ?>" class="lookup-form lookup-form--hero" autocomplete="off" novalidate
                   toolname="run_imei_service"
-                  tooldescription="Run the <?= htmlspecialchars($plainName, ENT_QUOTES, 'UTF-8') ?> verification for a 15-digit IMEI or Apple serial number."
+                  tooldescription="Run the <?= htmlspecialchars($plainName, ENT_QUOTES, 'UTF-8') ?> verification for a 15-digit IMEI."
                   data-code="<?= htmlspecialchars((string) $service['code'], ENT_QUOTES, 'UTF-8') ?>"
                   data-paid="<?= $service['free'] ? '0' : '1' ?>">
                 <label for="imei" class="sr-only">IMEI number</label>
@@ -203,10 +226,10 @@ layout_head(
                     type="text"
                     inputmode="numeric"
                     pattern="\d*"
-                    maxlength="17"
+                    maxlength="32"
                     value="<?= htmlspecialchars($prefillImei, ENT_QUOTES, 'UTF-8') ?>"
                     placeholder="Enter 15-digit IMEI"
-                    aria-label="15-digit IMEI or Apple serial number"
+                    aria-label="15-digit IMEI"
                     required>
                 <button type="submit" id="submit-btn">
                     <span class="btn-label"><?= $service['free'] ? 'Check' : 'Run paid check' ?></span>
@@ -214,7 +237,11 @@ layout_head(
                 </button>
             </form>
 
-            <div id="result" class="result" hidden></div>
+            <div id="result" class="result" hidden aria-live="polite"></div>
+            <?php ih_next_checks($slug); ?>
+            <?php else: ?>
+                <p>Currently unavailable. <a href="/services.php">See other checks</a></p>
+            <?php endif; ?>
         </div>
     </section>
 
@@ -225,7 +252,7 @@ layout_head(
 
             <?php if ($fieldNames): ?>
             <h2>What this report returns</h2>
-            <p>Fields included when available from the registry (pricing as of November 2026: <strong><?= htmlspecialchars($priceDisplay, ENT_QUOTES, 'UTF-8') ?></strong>):</p>
+            <p>Fields included when available from the registry (price per check: <strong><?= htmlspecialchars($priceDisplay, ENT_QUOTES, 'UTF-8') ?></strong>):</p>
             <div class="geo-table-wrap" style="margin:16px 0 28px">
                 <table class="geo-table">
                     <thead>
@@ -248,6 +275,14 @@ layout_head(
             </div>
             <?php endif; ?>
 
+            <nav class="ih-reading" aria-label="Related checks and guides">
+                <h2>Which check do I need?</h2>
+                <p><?= ih_escape($boundary) ?></p>
+                <div class="ih-options"><?php foreach ($otherChecks as $target) echo ih_link($target); ?></div>
+                <ul><?php foreach ($related as $guide): ?>
+                    <li><a href="/article/<?= ih_escape($guide['slug']) ?>"><?= ih_escape($guide['title']) ?></a></li>
+                <?php endforeach; ?></ul>
+            </nav>
             <h3>How to find your IMEI</h3>
             <ul>
                 <li>Dial <code>*#06#</code> on the phone &mdash; the 15-digit IMEI shows up immediately.</li>
@@ -285,7 +320,7 @@ layout_head(
                 &middot; Support: <a href="mailto:support@imeihub.net">support@imeihub.net</a>
             </span>
             <span>
-                Last updated: <time datetime="<?= $dateMod ?>">November 22, 2026</time>
+                Last updated: <time datetime="<?= $dateMod ?>"><?= ih_escape($dateMod) ?></time>
             </span>
         </div>
     </section>
