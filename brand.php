@@ -137,7 +137,7 @@ layout_head(
             <?php ih_article_tool(match ($slug) {
                 'apple' => 'apple-carrier-lite', 'samsung' => 'samsung-info',
                 'huawei' => 'huawei-info', 'xiaomi' => 'xiaomi-status',
-                'google' => 'pixel-info', default => 'blacklist',
+                'google' => 'pixel-info', 'motorola' => 'motorola-info', default => 'blacklist',
             }); ?>
         </div>
     </section>

@@ -1,7 +1,7 @@
 {
   "paths": [
     "/sitemap.php",
-    "/assets/js/check-guides.js?v=1",
+    "/assets/js/check-guides.js?v=2",
     "/assets/css/check-guides.css?v=1",
     "/",
     "/service.php?slug=free-imei-check",
@@ -9,7 +9,6 @@
     "/service.php?slug=apple-icloud",
     "/service.php?slug=apple-icloud-status",
     "/service.php?slug=apple-warranty",
-    "/service.php?slug=apple-carrier-lite",
     "/service.php?slug=apple-sim-lock",
     "/service.php?slug=apple-mdm",
     "/service.php?slug=apple-full-gsx",
@@ -32,7 +31,6 @@
     "/brand.php?slug=google"
   ],
   "questions": {
-    "apple-carrier-lite": "How can I find the carrier on a locked iPhone before I buy it?",
     "apple-sim-lock": "Can I check if an iPhone is carrier locked without a SIM?",
     "free-imei-check": "What can I check for free with an IMEI?",
     "blacklist": "How do I check if a used phone is blacklisted?",
@@ -53,7 +51,6 @@
     "apple-icloud": "APPLE_ICLOUD_CLEAN",
     "apple-icloud-status": "APPLE_ICLOUD_STATUS",
     "apple-warranty": "APPLE_WARRANTY",
-    "apple-carrier-lite": "APPLE_CARRIER_LITE",
     "apple-sim-lock": "APPLE_SIM_LOCK",
     "apple-mdm": "APPLE_MDM",
     "apple-full-gsx": "APPLE_FULL_GSX",

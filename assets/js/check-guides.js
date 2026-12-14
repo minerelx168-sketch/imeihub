@@ -7,7 +7,18 @@
     const key = 'imeihub.check-transfer.v1';
     const next = document.querySelector('.ih-next');
     const popular = document.querySelector('nav.ih-options');
-    const code = () => form.querySelector('select[name=code]')?.value || form.dataset.code;
+    const select = form.querySelector('select[name=code]');
+    const code = () => select?.value || form.dataset.code;
+    // Only select an existing, enabled option. Never submit or set the cost.
+    const requested = new URLSearchParams(location.search).get('check');
+    const shortcuts = ['APPLE_CARRIER_LITE', 'SAMSUNG_KNOX', 'MOTOROLA_INFO'];
+    const choose = select && location.hash === '#checker' && shortcuts.includes(requested);
+    const enabled = value => [...select.options].some(option =>
+        option.value === value && !option.matches(':disabled'));
+    if (choose && enabled(requested)) {
+        select.value = requested;
+        select.dispatchEvent(new Event('change', {bubbles:true}));
+    }
     function valid(value) {
         if (!/^\d{15}$/.test(value) || /^0+$/.test(value)) return false;
         return [...value].reduce((sum, c, i) => {
@@ -27,8 +38,11 @@
     } catch (_) { /* Still allow manual entry when browser storage is unavailable. */ }
     document.addEventListener('click', event => {
         const link = event.target.closest?.('a.ih-choice[data-service-code]');
-        if (!link || link.origin !== location.origin || link.pathname !== '/service.php' ||
+        if (!link || link.origin !== location.origin ||
             event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        const target = link.dataset.serviceCode;
+        if (link.pathname !== '/service.php' &&
+            !(shortcuts.includes(target) && link.getAttribute('href') === '/?check=' + target + '#checker')) return;
         try {
             sessionStorage.removeItem(key);
             if (valid(field.value)) sessionStorage.setItem(key, JSON.stringify({
@@ -48,21 +62,33 @@
             n < 15 ? n + ' of 15 digits' : valid(field.value) ? '15 digits · Format valid' :
             n === 15 ? 'Check the digits against your phone. The checksum failed.' : 'Enter only one 15-digit IMEI.';
     }
-    explain();
+    if (choose && code() !== requested) {
+        hint.textContent = 'That report is unavailable. Select a service and review its price before continuing.';
+        select.selectedIndex = -1;
+    } else if (choose) {
+        hint.textContent = 'Selected: ' + select.selectedOptions[0].textContent.trim() + '. Review before submitting.';
+        select.focus({preventScroll:true});
+    } else explain();
     field.addEventListener('input', () => {
         explain();
         if (next) next.hidden = true;
     });
     // The home form can already run a paid check. Never suggest the same report again.
-    if (popular) {
+    if (popular && select) {
         const refresh = () => popular.querySelectorAll('[data-service-code]').forEach(link => {
-            link.hidden = link.dataset.serviceCode === code();
+            link.hidden = link.dataset.serviceCode === code() || !enabled(link.dataset.serviceCode);
         });
-        form.querySelector('select[name=code]')?.addEventListener('change', refresh);
+        select.addEventListener('change', () => { refresh(); explain(); });
         refresh();
     }
     let submitted = '';
     form.addEventListener('submit', event => {
+        if (choose && select.selectedIndex < 0) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+            select.focus();
+            return;
+        }
         if (form.classList.contains('loading')) {
             event.preventDefault();
             event.stopImmediatePropagation();

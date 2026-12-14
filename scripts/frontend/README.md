@@ -5,8 +5,15 @@ article credentials, checkout, API, payments, database, containers or workflows 
 GitHub Actions asks the VM to process a commit SHA; it never sends PHP, shell commands or a tree.
 The VM fetches production using its own **read-only** GitHub deploy key. It accepts only a single
 request-only child of the current deployed lineage. The GitHub environment key cannot open a shell.
-The 8 allowed files include executable templates, so require trusted production writers and review
-changes to all eight, the request, and the workflow. A file allowlist cannot guarantee payment behavior.
+The 7 allowed files include executable templates, so require trusted production writers and review
+changes to all seven, the request, and the workflow. A file allowlist cannot guarantee payment behavior.
+
+The existing live data/services.php is **never a deployment target**. The 13 landing
+pages plus the homepage and 12 brand pages are verified. Carrier Lite, Samsung Knox
+and Motorola Info use the existing homepage menu, not new service records.
+The server preserves the existing service price block, offer and order form during
+the template merge. Public menu entries, prices, service form codes, and guest
+checkout links must match the pre-release snapshot or activation rolls back.
 
 ## First setup (operator, not an Actions job)
 
@@ -48,7 +55,7 @@ changes to all eight, the request, and the workflow. A file allowlist cannot gua
 3. From an audited production checkout **outside the served site**, run once on the VM,
    substituting the real app name, canonical host site path and absolute inbound public key path:
 
-       sudo bash scripts/frontend/install-vm.sh APP_CONTAINER /absolute/site /absolute/imeihub-frontend.pub
+       sudo bash scripts/frontend/install-vm.sh imeihub-app-1 /opt/imeihub /absolute/imeihub-frontend.pub
 
    The installer checks mounts and GETs, installs locked root-owned scripts, creates gha-frontend
    with one forced SSH command and one passwordless no-argument helper. It does not publish pages.
@@ -76,19 +83,19 @@ newline-terminated line per single-parent commit. A normal frontend or article c
   with actual live files, lints and saves a private candidate. No web writes. Copy the 64 hex
   characters after Plan from the [run](https://github.com/minerelx168-sketch/imeihub/actions/workflows/deploy-frontend.yml).
   If already current, skip deploy. To repeat plan after another commit, write check then plan.
-- Review the candidate under /var/lib/imeihub-frontend/review/DIGEST against the eight live paths.
+- Review the candidate under /var/lib/imeihub-frontend/review/DIGEST against the seven live paths.
   Check guest and logged-in flows on staging, availability, prices, forms, consent, GA4 and checkout
   without submitting a real order. On VM drift, only after review, the operator must create an empty
   file named approved in that exact review directory. Conflicts require reconciliation before retry.
 - **deploy DIGEST** — replace DIGEST with that exact plan hash. The VM checks HEAD, candidate and
-  current files again, backs up the eight destinations only, and replaces each file atomically
-  (not a transaction across all eight). It gracefully reloads Apache for OPcache, checks login,
-  top-up and home, and verifies all 27 public pages plus assets and sitemap. Changes to expected
+  current files again, backs up the seven destinations only, and replaces each file atomically
+  (not a transaction across all seven). It gracefully reloads Apache for OPcache, checks login,
+  top-up and home, and verifies all 26 public pages plus assets and sitemap. Changes to expected
   questions, codes or URLs require updating the verification manifest on the VM and in Git first.
 
-On failure during activation, the VM attempts to restore the eight originals in reverse order,
+On failure during activation, the VM attempts to restore the seven originals in reverse order,
 reload and repeat health checks. Independent verification failure on GitHub **after** activation
 does not roll back. Check the VM's last and pending markers and live URLs before retrying.
-If interrupted, stop publishing; restore only the recorded eight paths from releases/SHA using
+If interrupted, stop publishing; restore only the recorded seven paths from releases/SHA using
 before.json (null means originally absent), reload gracefully, verify the prior site and only then
 clear pending. Keep previous release backups private. Never deploy with a full-tree sync.

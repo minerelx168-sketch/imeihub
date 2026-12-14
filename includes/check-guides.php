@@ -20,10 +20,12 @@ function ih_escape(string $value): string
     return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
-function ih_url(string $slug): string
-{
-    return '/service.php?slug=' . rawurlencode($slug);
-}
+// Existing homepage options without a standalone landing page on imeihub.net.
+const IH_CHECKER_OPTIONS = [
+    'apple-carrier-lite' => ['APPLE_CARRIER_LITE', 'Apple Carrier (Lite)'],
+    'samsung-knox' => ['SAMSUNG_KNOX', 'Samsung Knox Guard / Samsung Lock'],
+    'motorola-info' => ['MOTOROLA_INFO', 'Motorola Info'],
+];
 
 // Match the reader's question, not every brand mentioned in a troubleshooting guide.
 function ih_intent(string $slug): string
@@ -32,13 +34,15 @@ function ih_intent(string $slug): string
     if (preg_match('~ios-compatibility|backup-status|screen-time|family-location|apple-account-locked|locked-replacement-part|track-lost-phone|stolen-device-protection|change-sim|imei1-imei2|trade-in-kit~', $slug)) {
         return 'free-imei-check';
     }
-    if (preg_match('~^(?:samsung|galaxy).*?(?:knox|warranty|carrier|refurbished|imei-number|box-match)~', $slug)) return 'samsung-info';
+    if (preg_match('~^(?:samsung|galaxy).*knox-guard~', $slug)) return 'samsung-knox';
+    if (str_contains($slug, 'knox-warranty-bit')) return 'free-imei-check';
+    if (preg_match('~^(?:samsung|galaxy).*?(?:warranty|carrier|refurbished|imei-number|box-match)~', $slug)) return 'samsung-info';
     $matches = [
         'apple-carrier-lite' => 'carrier-unlocked-before-activation|original-carrier|reseller-flex|purchase-country|find-carrier|carrier-lock-vs-activation',
         'apple-mdm' => 'mdm|remote-management',
-        'blacklist' => 'blacklist|stolen|lost-phone|imei-block|blocked-imei',
-        'apple-sim-lock' => '^(?:iphone|t-mobile|tmobile|gsma-.*iphone).*(?:carrier-lock|sim-lock|unlock|compatibility)',
         'apple-icloud' => 'lost-mode|clean-lost',
+        'blacklist' => 'blacklist|stolen|lost-phone|imei-block|blocked-imei',
+        'apple-sim-lock' => '^(?:iphone|gsma-.*iphone).*(?:carrier-lock|sim-lock|unlock)',
         'apple-icloud-status' => 'icloud|find-my|activation-lock|apple-id',
         'huawei-info' => 'huawei',
         'pixel-info' => 'google-pixel',
@@ -62,16 +66,28 @@ function ih_related_articles(string $slug): array
 
 function ih_link(string $slug, ?string $label = null): string
 {
-    $s = ih_catalog()[$slug];
-    $text = $label ?? html_entity_decode(strip_tags($s['name']), ENT_QUOTES, 'UTF-8');
-    return '<a class="ih-choice" data-service-code="' . ih_escape($s['code']) . '" href="' . ih_url($slug) . '">'
-        . ih_escape($text) . ' <span aria-hidden="true">→</span></a>';
+    if (isset(IH_CHECKER_OPTIONS[$slug])) {
+        [$code, $name] = IH_CHECKER_OPTIONS[$slug];
+        $url = '/?check=' . rawurlencode($code) . '#checker';
+    } else {
+        $s = ih_catalog()[$slug] ?? null;
+        if (!$s) return '';
+        $code = $s['code'];
+        $name = match ($code) {
+            'SAMSUNG_INFO' => 'Samsung Info',
+            'BLACKLIST_FULL' => 'WorldWide Blacklist (Full)',
+            default => html_entity_decode(strip_tags($s['name']), ENT_QUOTES, 'UTF-8'),
+        };
+        $url = '/service.php?slug=' . rawurlencode($slug);
+    }
+    return '<a class="ih-choice" data-service-code="' . ih_escape($code) . '" href="' . ih_escape($url) . '">'
+        . ih_escape($label ?? $name) . ' <span aria-hidden="true">→</span></a>';
 }
 
 function ih_head(): string
 {
     return '<link rel="stylesheet" href="/assets/css/check-guides.css?v=1">'
-        . '<script defer src="/assets/js/check-guides.js?v=1"></script>';
+        . '<script defer src="/assets/js/check-guides.js?v=2"></script>';
 }
 
 function ih_article_tool(string $target): void
@@ -88,7 +104,10 @@ function ih_article_tool(string $target): void
         </form>
         <div id="result" class="result" hidden aria-live="polite"></div>
         <?php if ($paid): ?>
-            <div class="ih-options"><?= ih_link($target) ?></div>
+            <div class="ih-options">
+                <?= ih_link($target) ?>
+                <?php if ($target === 'samsung-info') echo ih_link('samsung-knox'); ?>
+            </div>
             <small>Paid report. Review the price on the next page before ordering.</small>
         <?php else: ih_next_checks($target); ?>
         <?php endif; ?>

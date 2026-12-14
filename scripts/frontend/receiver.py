@@ -17,7 +17,7 @@ BASE = 'ff1361fbb281f513ee865a4a3dab9ea1736a954b'
 REQUEST = '.github/frontend-request'
 FILES = ('assets/css/check-guides.css', 'assets/js/check-guides.js',
          'data/check-questions.php', 'includes/check-guides.php',
-         'data/services.php', 'brand.php', 'service.php', 'index.php')
+         'brand.php', 'service.php', 'index.php')
 
 
 def require(ok, reason):
@@ -85,12 +85,35 @@ def digest(files):
     return {k: hashlib.sha256(v).hexdigest() if v is not None else None for k, v in files.items()}
 
 
+def presentation(rev, name):
+    """Remove the reference PR's pricing and form changes before three-way merge."""
+    data = blob(rev, name)
+    if name != 'service.php' or rev == BASE:
+        return data
+    original = blob(BASE, name)
+    def region(src, start, end):
+        require(src.count(start) == 1 and src.count(end) == 1, 'Review service template anchors')
+        left = src.index(start)
+        return src[left:src.index(end, left)]
+    # Both sides present identical upstream commerce sections to git merge-file.
+    # This leaves the VM's own pricing, offer, form and guest checkout intact.
+    for start, end in [(b'// Canonical fallback prices', b'// Extract returned fields'),
+                       (b"'@type'         => 'Offer'", b"'@type'         => 'WebPage'")]:
+        data = data.replace(region(data, start, end), region(original, start, end))
+    end = b'    <section class="service-body">'
+    incoming = region(data, b'            <?php if ($available): ?>', end)
+    existing = region(original, b'            <form id="imei-form"', end)
+    data = data.replace(incoming, existing)
+    require(b'$available' not in data, 'Unexpected availability dependency')
+    return data
+
+
 def candidate(old, sha, live, dest):
     output = {}
     drift = False
     for name in FILES:
-        target = blob(sha, name)
-        base = None if old == BASE and name in FILES[:4] else blob(old, name)
+        target = presentation(sha, name)
+        base = None if old == BASE and name in FILES[:4] else presentation(old, name)
         current = live[name]
         if current not in (target, base):
             require(current is not None and base is not None, 'File collision: '+name)
@@ -148,13 +171,17 @@ def activate(root, sha, live, new):
     (path / 'before.json').write_text(json.dumps(digest(live)))
     pending = STATE / 'pending'
     hook('preflight')
+    verifier = ['/usr/bin/python3', '-I', BIN / 'verify.py']
+    snapshot_path = path / 'catalog.json'
+    sp.run([*verifier, '--capture', snapshot_path], check=True, timeout=120)
     require(snapshot(root) == live, 'Live files changed during preparation')
+    require(head(sha).startswith('deploy '), 'Stale request')
     pending.write_text(sha)
     try:
         replace(root, new)
         hook('reload')
         hook('health')
-        sp.run(['/usr/bin/python3', '-I', BIN / 'verify.py'], check=True, timeout=360)
+        sp.run([*verifier, '--compare', snapshot_path], check=True, timeout=360)
         require(snapshot(root) == new, 'Unexpected live drift')
         pending.replace(STATE / 'last')
     except BaseException:
@@ -210,7 +237,7 @@ if __name__ == '__main__':
             file = Path(filename)
             require(file.resolve() == Path.cwd() / file, 'Symlink in release')
             lint(file)
-        print('Validated eight frontend files')
+        print('Validated seven frontend files; service catalog excluded')
     else:
         require(len(sys.argv) == 1, 'No arguments accepted')
         sha = sys.stdin.buffer.readline(42)

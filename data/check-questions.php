@@ -75,10 +75,10 @@ return [
     ],
     'samsung-info' => [
         'How do I check a used Galaxy phone before paying?',
-        'Compare the reported model and market with the device and review any Knox Guard status returned. For a Wi-Fi-only tablet without an IMEI, use the device model and serial information instead.',
-        'Is Knox Guard the same as a Google account lock?',
-        'No. A Knox Guard result cannot establish whether a previous Google account will be required during setup.',
-        ['blacklist','free-imei-check'],
+        'Use Samsung Info to compare the model, market and available warranty details. For Knox Guard status, select the separate Samsung Knox Guard check on the homepage.',
+        'Does Samsung Info include the Knox Guard check?',
+        'The Samsung Info form requests device information. Choose the separate Knox Guard option to check Samsung Lock. Neither check removes a Google account lock.',
+        ['samsung-knox','blacklist','free-imei-check'],
     ],
     'pixel-info' => [
         'Which Google Pixel variant am I buying?',

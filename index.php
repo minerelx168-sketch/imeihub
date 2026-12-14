@@ -294,9 +294,9 @@ layout_head(
 
             <div id="result" class="result" hidden></div>
             <nav class="ih-options" aria-label="Popular checks">
-                <?= ih_link('apple-carrier-lite', 'Find iPhone carrier') ?>
-                <?= ih_link('apple-icloud-status', 'Check Find My') ?>
-                <?= ih_link('blacklist', 'Check blacklist') ?>
+                <?= ih_link('apple-carrier-lite') ?>
+                <?= ih_link('apple-icloud-status', 'Find My (ON / OFF)') ?>
+                <?= ih_link('blacklist') ?>
             </nav>
 
             <div class="hero-stats hero-stats--counters">
