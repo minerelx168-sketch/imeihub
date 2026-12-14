@@ -81,7 +81,7 @@ jobs:
           PY
           unset KEY
           fp=$(ssh-keygen -y -P '' -f "$d/key" | ssh-keygen -lf - | awk '{print $2}')
-          [[ "$fp" == "SHA256:+zp2t3brYm5LyFTeqRGalG4OZn5EAfkacZ94XYa0wa0" ]] || { echo 'Key mismatch with the installed frontend account'; exit 1; }
+          [[ "$fp" == "SHA256:7vvsTB86J9Yr+z4SDt1FbQRj0bDtsOC9CdkrslET99E" ]] || { echo 'Key mismatch with the installed frontend account'; exit 1; }
           [[ "$HOST_KEY" =~ ^ssh-ed25519\ [A-Za-z0-9+/=]+$ ]]
           printf '34.21.151.235 %s\n' "$HOST_KEY" > "$d/known_hosts"
           ssh -F /dev/null -nT -i "$d/key" -o IdentitiesOnly=yes -o BatchMode=yes \
