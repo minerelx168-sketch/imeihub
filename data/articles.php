@@ -8,6 +8,183 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'ex-uk-phones-kenya-imei-check-before-buying',
+        'title'   => 'Ex-UK Phones in Kenya: 9 IMEI Checks Before You Buy',
+        'meta_title' => 'Ex-UK Phones in Kenya: 9 Checks Before You Buy (2026)',
+        'excerpt' => 'Buying an ex-UK iPhone or Samsung in Nairobi? Run these 9 checks for network lock, iCloud, MDM and blacklist status before you pay.',
+        'date'    => '2026-12-14',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_DEC14_KE_EX_UK_PHONES'
+An **ex-UK phone** is a used handset that was first sold in the United Kingdom and later imported into Kenya for resale. The label tells you where the phone came from. It does not tell you its condition, whether it is network locked, or whether the previous owner still controls it. Before you pay for one, run nine checks: IMEI match, the free **1555** check, a TAC model lookup, network lock, Activation Lock or Google lock, MDM, blacklist status, parts and battery, and Kenyan network support.
+
+This guide is written for buyers in Nairobi, Mombasa, Kisumu, Eldoret and Nakuru, and for anyone ordering from an online shop or a social media seller. It reflects publicly available information as of **14 December 2026**. Rules and operator services change, so confirm anything that affects your money with the Communications Authority of Kenya (CA), the Kenya Revenue Authority (KRA) or your operator.
+
+## What "Ex-UK" Really Means in Kenya
+
+Used and refurbished phones are a large share of the Kenyan market. Shops along Moi Avenue, Luthuli Avenue and Kimathi Street, and hundreds of Instagram and TikTok sellers, advertise "ex-UK" iPhones, Samsung Galaxy and Google Pixel phones at well below the price of a new unit.
+
+Sellers use a few labels, and none of them is an official grade:
+
+| Label | What sellers usually mean | What it does not guarantee |
+|---|---|---|
+| **Ex-UK** | Used phone imported from the UK | Unlocked, original parts, clean history |
+| **Refurbished** | Used phone that was cleaned, tested and sometimes repaired | Who did the work, or which parts were replaced |
+| **Ex-Dubai / Ex-US** | Used phone imported from another market | Support for Kenyan bands, or a physical SIM slot |
+| **"Brand new, sealed"** | New, or a used phone put back in a box and re-wrapped | That the box and the phone belong together |
+
+Phones reach the trade from several sources: trade-in programmes, network upgrade returns, insurance replacements, company fleets, and private sales. Kenyan media have also reported that phones stolen abroad end up in local second-hand markets. That mix is why two "ex-UK iPhone 14" units at the same price can be very different purchases.
+
+## The Six Risks With an Ex-UK Phone
+
+- **Network lock.** The phone accepts only SIM cards from one UK network and rejects Safaricom, Airtel and Telkom SIMs.
+- **Activation Lock or Google lock.** The previous owner's Apple Account or Google account is still attached. After a reset the phone asks for their password.
+- **MDM lock.** The phone belonged to a company or school and is still enrolled in remote management. The organisation can lock or wipe it at any time.
+- **Blacklist record.** The phone was reported lost or stolen, or blocked for an unpaid contract, in the UK.
+- **Replaced parts.** A non-genuine screen, battery or camera was fitted during refurbishment.
+- **Wrong model.** The body is one model and the board, or the IMEI, belongs to another. In the worst case the phone is a clone.
+
+Each risk has a matching check. None of the checks takes more than a few minutes, and most are free.
+
+## 9 Checks to Run Before You Pay
+
+**Check 1: Read the IMEI from the phone itself.** Dial `*#06#` and write down the 15-digit IMEI. Compare it with the IMEI in Settings, on the SIM tray (many iPhones and some Android phones) and on the box. Every number must match. Trust the dialled number most, because a box or a sticker is easy to swap. A dual-SIM phone shows two IMEIs, and both belong to the same phone.
+
+**Check 2: SMS the IMEI to 1555.** This is the CA's verification service, and the CA says it is free. The reply shows the make and model recorded for that IMEI. You can also use the IMEI checker on the CA website. If the reply names a different brand or model, or says the IMEI is not valid, stop the deal.
+
+**Check 3: Run a TAC model lookup.** The first eight digits of an IMEI are the Type Allocation Code (TAC), which identifies the exact model. A [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) decodes it in seconds and shows the brand, model and specifications. Use it to catch a seller who advertises one model and hands over a cheaper one.
+
+**Check 4: Test the network lock with your own SIM.** Insert a Safaricom, Airtel or Telkom line that you know works. Make a call, send an SMS and turn on mobile data. A message such as "SIM Not Supported" or "SIM Not Valid" means the phone is locked. On an iPhone, open **Settings > General > About** and find **Carrier Lock** (shown as **Network Provider Lock** on some phones). It should read **No SIM restrictions**. If you are buying remotely, an [Apple SIM-Lock Status](https://imeihub.net/service.php?slug=apple-sim-lock) check answers the same question from the IMEI.
+
+**Check 5: Confirm Activation Lock or Google lock is off.** Ask the seller to erase the phone in front of you (**Erase All Content and Settings** on iPhone, factory reset on Android), then set it up yourself to the home screen. If it asks for someone else's Apple Account or Google account, do not buy it. For an iPhone you cannot hold yet, an [iCloud ON/OFF check](https://imeihub.net/service.php?slug=apple-icloud-status) shows whether Find My is still on.
+
+**Check 6: Look for MDM.** Many ex-UK phones are former company devices. During setup, a screen that says **Remote Management** means the phone is still enrolled. On an iPhone that is already set up, look in **Settings > General > VPN & Device Management** for a management profile. Some sellers bypass this screen, and the lock returns after the next reset or update. An [Apple MDM Lock Status](https://imeihub.net/service.php?slug=apple-mdm) check reads the enrolment record directly.
+
+**Check 7: Run a blacklist check.** The 1555 service confirms the IMEI and model. It does not report a theft or loss record from abroad. A [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) searches international lost, stolen and blocked records for that IMEI.
+
+**Check 8: Inspect parts and battery.** On an iPhone, **Settings > General > About** lists a **Parts and Service History** section when a part has been replaced, and marks parts it cannot verify as **Unknown Part**. **Settings > Battery > Battery Health** shows maximum capacity. On a Samsung, the **Samsung Members** app runs a diagnostics test of the screen, cameras, speakers and sensors. Test the cameras, Face ID or fingerprint, speakers, microphone and charging port yourself as well.
+
+**Check 9: Confirm Kenyan network support.** Check that the model supports the 4G and 5G bands your operator uses, and that it has the SIM setup you need. See the section on bands and eSIM below.
+
+## Network Lock: Why the Year of the Phone Matters
+
+UK networks have not been allowed to sell locked phones since **17 December 2021**, under rules set by Ofcom, the UK communications regulator. That gives you a useful rule of thumb:
+
+| Phone first sold in the UK | Lock status you should expect |
+|---|---|
+| After December 2021 | Sold unlocked by every UK network |
+| Before December 2021, on O2, Three, Sky or Virgin | Usually sold unlocked |
+| Before December 2021, on EE, Vodafone or Tesco Mobile | Often sold locked, and may still be locked |
+
+So an iPhone 14 or a Galaxy S23 that is truly ex-UK should not be network locked. If one of those rejects your Safaricom SIM, the phone is probably not from the UK at all. It may be from the United States or Japan, where locking is still common.
+
+Older models such as the iPhone 11, iPhone XR or Galaxy S10 are the ones to test carefully. A locked phone is sometimes sold with an unlock chip (often called an R-SIM or a turbo SIM) placed under your SIM card. It can stop working after a software update. Open the SIM tray and look for a thin extra chip before you pay.
+
+## Activation Lock, Google Lock and MDM
+
+These three locks cause the most expensive mistakes, because the phone works perfectly in the shop and fails later.
+
+**Activation Lock (iPhone and iPad).** When Find My is on, the phone is tied to the owner's Apple Account. Only that person's password, or Apple with the original proof of purchase, can remove it. No shop in Nairobi can remove it properly.
+
+**Google lock (Android).** Factory Reset Protection asks for the Google account that was last signed in on the phone. A phone that was reset from the recovery menu without first removing the account will ask for it.
+
+**Samsung Knox Guard.** Some Samsung phones sold on finance are controlled by Knox Guard, which lets the lender lock the phone remotely. A [Samsung Info Check](https://imeihub.net/service.php?slug=samsung-info) shows the model, region and warranty details for a Galaxy phone.
+
+**MDM.** A managed phone is owned by an organisation. Even if it is usable today, the organisation can lock it remotely. Treat a managed phone as not for sale unless the seller can show it has been released.
+
+## Is a UK-Blacklisted Phone a Problem in Kenya?
+
+A blacklist is applied by networks. When a phone is reported lost or stolen in the UK, UK networks block its IMEI and share the record with other operators through industry databases. Whether a network in another country enforces that record depends on that network. A UK-blocked phone may therefore show signal on a Kenyan SIM.
+
+That does not make it a safe purchase:
+
+- **It may be stolen property.** Buying or holding stolen goods can lead to a criminal case in Kenya. A clean receipt from a market stall does not change where the phone came from.
+- **It will not work if you travel.** The phone can be refused by networks in the UK and in other countries that enforce the record.
+- **Resale value drops.** Any careful buyer who checks the IMEI will see the record.
+- **Support is harder.** Manufacturers and insurers can refuse service on a device reported lost or stolen.
+
+A blacklist record is a reason to walk away, even when the phone works on the day.
+
+## Will an Ex-UK Phone Work on Safaricom, Airtel and Telkom?
+
+In most cases, yes. UK and European models support the 4G bands most used in Kenya, including **Band 3 (1800 MHz)**, **Band 20 (800 MHz)** and **Band 28 (700 MHz)**. Kenyan 5G mainly uses mid-band spectrum around **3.5 GHz (n78)**, which UK 5G models also support. Confirm the bands for your own operator and area, because coverage differs by network.
+
+The phones that cause trouble are usually not ex-UK:
+
+- **US models.** Since the iPhone 14, iPhones sold in the United States have no physical SIM tray. They work only with eSIM. Safaricom and Airtel offer eSIM, but check that your line and your plan support it before you buy.
+- **Japanese and Chinese models.** Some lack bands used in Kenya, and some have a camera shutter sound that cannot be turned off, or no Google services.
+- **Carrier-branded US Android phones.** They may be locked, and may miss some Kenyan 4G or 5G bands.
+
+On an iPhone, the model number in **Settings > General > About** tells you the original market. A UK unit usually ends in **B/A**, a US unit in **LL/A** and a Japanese unit in **J/A**. Some recent UK and European units show other codes, such as **QN/A** or **ZD/A**. The first letter tells you how Apple supplied it: **M** is a retail unit, **F** was refurbished by Apple, **N** is a replacement unit from a service claim and **P** was personalised with engraving.
+
+## What Each Check Proves
+
+| Check | Cost | What it proves | What it cannot prove |
+|---|---|---|---|
+| Dial `*#06#` and compare | Free | The IMEI on the phone, tray and box match | That the IMEI is genuine |
+| SMS to **1555** | Free | The IMEI is valid, and its make and model | Stolen, locked or managed status |
+| [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) | $0 | Exact model and specifications from the TAC | Lock or theft status |
+| Your own SIM in the phone | Free | The phone works on your network today | That an unlock chip is not doing the work |
+| [Apple SIM-Lock Status](https://imeihub.net/service.php?slug=apple-sim-lock) | Paid | Whether the iPhone is locked to a carrier | Hardware condition |
+| [iCloud ON/OFF](https://imeihub.net/service.php?slug=apple-icloud-status) | Paid | Whether Find My is on | Who the owner is |
+| [Apple MDM Lock Status](https://imeihub.net/service.php?slug=apple-mdm) | Paid | Whether the iPhone is enrolled in remote management | Network lock |
+| [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) | Paid | Lost, stolen or blocked records abroad | Records that have not been filed yet |
+
+Current prices are shown on each service page.
+
+## Does Customs Duty Apply to an Ex-UK Phone?
+
+Duty is the importer's responsibility. A phone that is sold in a Kenyan shop should already have been cleared through customs, and you do not pay KRA again when you buy it. Ask for a receipt that shows the shop name, the date, the model and the IMEI. A licensed business should also give you an eTIMS receipt.
+
+The position is different when you bring a phone into Kenya yourself or have one shipped to you. Imported phones attract import duty, excise duty, VAT and import levies, and KRA requires travellers to declare new devices on arrival. Rates changed during 2026, so check the current figures with KRA before you order from abroad.
+
+## Red Flags at the Counter
+
+- The seller will not let you put your own SIM in the phone.
+- The seller refuses to erase the phone in front of you, or says "it will update later".
+- The box IMEI does not match the dialled IMEI.
+- There is a thin chip in the SIM tray.
+- The price is far below what other shops ask for the same model and storage.
+- Payment must be sent before you see the phone, to a personal number that does not match the shop name.
+- The seller offers no written warranty. Many established shops give between one and twelve months on ex-UK phones.
+
+## Frequently Asked Questions
+
+**Are ex-UK phones original?**
+Many are genuine phones made by Apple, Samsung or Google and first sold in the UK. The label is not a guarantee. Some units have replaced parts, and some phones sold as ex-UK come from other countries. Check the IMEI by SMS to 1555 and with a TAC lookup to confirm the model.
+
+**Why are ex-UK phones cheaper than new ones?**
+They are used. The price reflects age, battery wear, cosmetic condition and the lack of a manufacturer warranty in Kenya. A price far below other ex-UK sellers usually means a lock, a replaced part or a blacklist record.
+
+**How do I know if an ex-UK iPhone is unlocked?**
+Open Settings, then General, then About, and find Carrier Lock or Network Provider Lock. It should read "No SIM restrictions". Then test with your own Safaricom, Airtel or Telkom SIM and check that there is no unlock chip in the SIM tray.
+
+**Does the 1555 check show if a phone is stolen?**
+No. The 1555 reply confirms that the IMEI is valid and shows the make and model. It does not show a theft report, a network lock, Activation Lock or MDM. Those need separate checks.
+
+**Can a locked ex-UK phone be unlocked in Kenya?**
+A network lock can be removed by the original UK network, which will normally ask for the IMEI and may refuse if the phone was reported lost or stolen. Activation Lock can be removed only by the owner of the Apple Account or by Apple with proof of purchase. Avoid shops that promise a bypass.
+
+**Do ex-UK phones support 5G in Kenya?**
+UK 5G models generally support the mid-band 5G spectrum used in Kenya. Coverage depends on your operator and your area, and you may need a 5G-enabled SIM and plan.
+
+**Is it safe to buy an ex-UK phone online?**
+It can be, if the seller sends the IMEI before you pay and accepts payment on delivery after you inspect the phone. Run the IMEI checks first. Do not send a deposit to a seller who refuses to share the IMEI.
+
+## Check the IMEI Before You Pay
+
+Ask the seller for the IMEI, then run these checks before any money changes hands:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check): confirm the exact model from the IMEI at no cost.
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist): look for lost, stolen or blocked records abroad.
+- [Apple SIM-Lock Status](https://imeihub.net/service.php?slug=apple-sim-lock): confirm an iPhone will accept a Kenyan SIM.
+- [iCloud ON/OFF check](https://imeihub.net/service.php?slug=apple-icloud-status): confirm Find My is off before you buy an iPhone.
+- [Apple MDM Lock Status](https://imeihub.net/service.php?slug=apple-mdm): rule out a former company phone that is still managed.
+- [Samsung Info Check](https://imeihub.net/service.php?slug=samsung-info): confirm the model, region and warranty details of a Galaxy phone.
+
+A seller with a clean phone has no reason to hide the IMEI. If they refuse to share it, buy from someone else.
+ARTICLE_DEC14_KE_EX_UK_PHONES,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
