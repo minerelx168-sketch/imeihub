@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/includes/check-guides.php';
 
 header('Content-Type: application/xml; charset=utf-8');
 
@@ -12,10 +13,10 @@ $articles = require __DIR__ . '/data/articles.php';
 $siteMod  = '2026-11-22';
 
 $urls = [
-    ['loc' => $base . '/',              'priority' => '1.0', 'changefreq' => 'daily',   'lastmod' => $siteMod],
-    ['loc' => $base . '/services.php',  'priority' => '0.9', 'changefreq' => 'weekly',  'lastmod' => $siteMod],
+    ['loc' => $base . '/',              'priority' => '1.0', 'changefreq' => 'daily',   'lastmod' => IH_GUIDE_DATE],
+    ['loc' => $base . '/services.php',  'priority' => '0.9', 'changefreq' => 'weekly',  'lastmod' => IH_GUIDE_DATE],
     ['loc' => $base . '/brands.php',    'priority' => '0.8', 'changefreq' => 'weekly',  'lastmod' => $siteMod],
-    ['loc' => $base . '/articles.php',    'priority' => '0.8', 'changefreq' => 'weekly',  'lastmod' => $siteMod],
+    ['loc' => $base . '/articles.php',    'priority' => '0.8', 'changefreq' => 'weekly',  'lastmod' => IH_GUIDE_DATE],
     ['loc' => $base . '/vs-ifreeicloud',  'priority' => '0.8', 'changefreq' => 'monthly', 'lastmod' => $siteMod],
     ['loc' => $base . '/vs-imei-info',    'priority' => '0.8', 'changefreq' => 'monthly', 'lastmod' => $siteMod],
     ['loc' => $base . '/api-docs',        'priority' => '0.8', 'changefreq' => 'monthly', 'lastmod' => $siteMod],
@@ -30,7 +31,7 @@ foreach ($services as $s) {
         'loc'        => $base . '/service.php?slug=' . urlencode($s['slug']),
         'priority'   => '0.8',
         'changefreq' => 'monthly',
-        'lastmod'    => $siteMod,
+        'lastmod'    => IH_GUIDE_DATE,
     ];
 }
 foreach ($brands as $b) {
@@ -38,7 +39,7 @@ foreach ($brands as $b) {
         'loc'        => $base . '/brand.php?slug=' . urlencode($b['slug']),
         'priority'   => '0.7',
         'changefreq' => 'monthly',
-        'lastmod'    => $siteMod,
+        'lastmod'    => IH_GUIDE_DATE,
     ];
 }
 // Use pretty URLs and actual publication dates for articles
@@ -47,7 +48,7 @@ foreach ($articles as $a) {
         'loc'        => $base . '/article/' . urlencode($a['slug']),
         'priority'   => '0.7',
         'changefreq' => 'monthly',
-        'lastmod'    => !empty($a['date']) ? (string) $a['date'] : $siteMod,
+        'lastmod'    => max((string) ($a['date'] ?? ''), IH_GUIDE_DATE),
     ];
 }
 

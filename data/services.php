@@ -86,6 +86,15 @@ return [
         'free'        => false,
     ],
     [
+        'slug'        => 'apple-carrier-lite',
+        'code'        => 'APPLE_CARRIER_LITE',
+        'name'        => 'Apple Carrier Lite',
+        'icon'        => 'phone',
+        'tagline'     => 'Check the iPhone SIM lock and next activation policy by IMEI.',
+        'description' => 'Read the policy name alongside the lock status. If the policy is generic, the original seller or carrier may still need to identify the network. This report does not change the lock.',
+        'free'        => false,
+    ],
+    [
         'slug'        => 'apple-sim-lock',
         'code'        => 'APPLE_SIM_LOCK',
         'name'        => 'Apple SIM-Lock Status',
@@ -114,12 +123,9 @@ return [
         'code'        => 'APPLE_FULL_GSX',
         'name'        => 'Apple Full GSX Report',
         'icon'        => 'report',
-        'tagline'     => 'The full GSX dataset Apple gives to service providers.',
+        'tagline'     => 'Review available Apple device history and activation records.',
         'description' =>
-            'The full GSX dataset Apple gives to authorised service providers. '
-            . 'Includes original retailer, case + repair history, replacement '
-            . 'flags, activation policy, ICCID and MAC address. Most '
-            . 'comprehensive Apple check we offer.',
+            'Available data may include sales details, service records, replacement flags and activation policy. Fields vary by device.',
         'free'        => false,
     ],
     [
@@ -143,8 +149,8 @@ return [
         'tagline'     => 'Galaxy model, warranty, carrier &amp; Knox Guard status.',
         'description' =>
             'Combined Samsung Galaxy report: exact model, warranty, original '
-            . 'carrier, country of purchase, and Knox Guard (the Samsung '
-            . 'equivalent of iCloud lock) ON/OFF status.',
+            . 'carrier, country of purchase, and Knox Guard '
+            . 'status when available.',
         'free'        => false,
     ],
     [

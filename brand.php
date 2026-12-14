@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/includes/check-guides.php';
 require __DIR__ . '/includes/layout.php';
 $brands = require __DIR__ . '/data/brands.php';
 
@@ -35,7 +36,7 @@ $country      = htmlspecialchars($brand['country'], ENT_QUOTES, 'UTF-8');
 $siteUrl      = 'https://imeihub.net';
 $pageUrl      = $siteUrl . '/brand.php?slug=' . urlencode($slug);
 $ogImage      = $siteUrl . '/assets/img/og-image.png';
-$dateMod      = '2026-11-22';
+$dateMod      = IH_GUIDE_DATE;
 
 $brandFaqs = [
     [
@@ -101,6 +102,7 @@ $jsonLdGraph = [
 layout_head(
     $brandTitle,
     $brandDesc,
+    ih_head() . '<link rel="canonical" href="' . ih_escape($pageUrl) . '">' .
     '<meta name="keywords" content="' . htmlspecialchars($brandKeywords, ENT_QUOTES, 'UTF-8') . '">' . "\n"
     . '<meta property="og:title" content="' . htmlspecialchars($brandTitle, ENT_QUOTES, 'UTF-8') . '">' . "\n"
     . '<meta property="og:description" content="' . htmlspecialchars($brandDesc, ENT_QUOTES, 'UTF-8') . '">' . "\n"
@@ -130,10 +132,13 @@ layout_head(
                 </div>
             </div>
             <p class="lede" style="margin-top:18px">
-                <?= $brandName ?> is a mobile manufacturer from <?= $country ?>.
-                Enter any 15-digit <?= $brandName ?> IMEI on the <a href="/">imeihub checker</a>
-                to decode the GSMA TAC model variant for free, or run paid blacklist and lock checks.
+                Compare the reported <?= $brandName ?> model with the device before buying. Use the IMEI shown in Settings.
             </p>
+            <?php ih_article_tool(match ($slug) {
+                'apple' => 'apple-carrier-lite', 'samsung' => 'samsung-info',
+                'huawei' => 'huawei-info', 'xiaomi' => 'xiaomi-status',
+                'google' => 'pixel-info', default => 'blacklist',
+            }); ?>
         </div>
     </section>
 
@@ -172,7 +177,7 @@ layout_head(
                 &middot; Support: <a href="mailto:support@imeihub.net">support@imeihub.net</a>
             </span>
             <span>
-                Last updated: <time datetime="<?= $dateMod ?>">November 22, 2026</time>
+                Last updated: <time datetime="<?= $dateMod ?>"><?= ih_escape($dateMod) ?></time>
             </span>
         </div>
     </section>

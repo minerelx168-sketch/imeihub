@@ -8,6 +8,66 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'iphone-carrier-unlocked-before-activation',
+        'meta_title' => 'iPhone Carrier Lock Check Before Setup | IMEIHub',
+        'title' => 'How can I check if an iPhone is carrier locked before activation?',
+        'excerpt' => 'Read the IMEI on the Hello screen and look up the SIM-lock status. If the iPhone is already set up, check Carrier Lock in Settings for free first.',
+        'date' => '2026-12-14',
+        'tag' => 'iPhone',
+        'body' => <<<'GUIDE_CARRIER'
+**Buying a phone that is still on the Hello screen?** The information button gives you the IMEI. It does not tell you whether your SIM will work. If you can already open Settings, go to General → About and look for “No SIM restrictions” before paying for a report.
+
+## Which number should I use?
+
+On the Hello screen, tap the information button and copy the 15 digits beside IMEI. If the box is sealed, use its label for a preliminary check. Compare the number with the phone as soon as the seller opens it. Stop if they differ. A report describes the number you entered, even if the seller attached the wrong label.
+
+## What should I check before handing over cash?
+
+| What you see | What it tells you | What to do next |
+|---|---|---|
+| Unlocked | No carrier restriction is reported | Ask your network to check compatibility and eSIM support |
+| Locked and a named policy | A network may restrict activation | Ask the named carrier to confirm eligibility |
+| Generic policy or missing result | The original carrier is uncertain | Request the receipt and test your own line before paying |
+
+If you only need a yes or no, choose [Apple SIM-Lock Status](https://imeihub.net/service.php?slug=apple-sim-lock). If you need to know which carrier to ask, [Apple Carrier Lite](https://imeihub.net/service.php?slug=apple-carrier-lite) can show the next activation policy alongside the SIM lock when the source returns both fields.
+
+## Does an unlocked result mean the phone is ready to use?
+
+No. Imagine the phone accepts your eSIM but asks for the previous owner’s Apple Account during setup. That is a separate restriction. Have the seller complete the handoff with you present. Check that the phone can activate, connect to your network and place a call. A carrier report cannot remove an account lock or guarantee a clean blacklist record.
+
+See Apple’s instructions for [finding the IMEI](https://support.apple.com/en-us/108037) and [checking carrier restrictions](https://support.apple.com/en-us/109316).
+GUIDE_CARRIER,
+    ],
+    [
+        'slug' => 'iphone-us-reseller-flex-policy-imei-check',
+        'meta_title' => 'US Reseller Flex Policy and iPhone SIM Lock | IMEIHub',
+        'title' => 'My iPhone IMEI report says US Reseller Flex Policy. Is it unlocked?',
+        'excerpt' => 'The policy name alone cannot confirm an unlocked iPhone. Compare the SIM-lock field with the activation policy and ask the seller for evidence before activating a sealed device.',
+        'date' => '2026-12-14',
+        'tag' => 'iPhone',
+        'body' => <<<'GUIDE_FLEX'
+**Treat a reseller policy as a reason to check further.** It does not identify the store, prove the phone was opened or tell you the exact date a carrier will release it. If the listing promises a factory-unlocked phone, ask the seller to document that promise before you break the seal.
+
+## What if the purchase date is weeks earlier than my receipt?
+
+An estimated date in a device record and the date you bought the phone answer different questions. For example, a November estimate on a December invoice does not prove a prior owner used it. Compare the IMEI on the invoice with the package and check the coverage information with Apple. Ask the seller to resolve any difference in writing while you can still return the phone.
+
+## How should I read Next Activation Policy?
+
+Use the [Apple Carrier Lite IMEI check](https://imeihub.net/service.php?slug=apple-carrier-lite) if you need both the lock field and the next policy. Read the two lines separately.
+
+- **Locked with a carrier name:** Contact that carrier before committing to the purchase. Do not assume a fixed waiting period.
+- **Unlocked with a reseller label:** Verify the actual phone and your intended network. The label alone does not describe every future activation.
+- **Unknown or missing:** Ask for a live demonstration or an enforceable return option. A blank value is inconclusive.
+
+## Should I activate it just to see what happens?
+
+First check the seller’s return terms. If opening or activating the phone changes your rights under those terms, agree on a test with the seller beforehand. For a device already set up, use [Apple’s carrier-lock instructions](https://support.apple.com/en-us/109316) and the intended network’s compatibility check.
+
+If the sole concern is the remaining coverage period, start with [Apple coverage](https://checkcoverage.apple.com/). A carrier lookup cannot correct a warranty date.
+GUIDE_FLEX,
+    ],
+    [
         'slug' => 'imei-checker-online-recover-android-imei-find-hub',
         'title' => 'IMEI Checker Online: How Do I Get My IMEI Without My Android Phone?',
         'meta_title' => 'IMEI Checker Online vs Find Hub: Get a Lost Android IMEI',

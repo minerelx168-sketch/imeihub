@@ -1,0 +1,29 @@
+.ih-guide,.ih-next{box-sizing:border-box;max-width:720px;margin:18px auto;padding:clamp(14px,3vw,24px);border:1px solid #d4dfec;border-radius:16px;background:#f6faff;color:#142d49;text-align:left;overflow-wrap:anywhere}
+.ih-guide h2,.ih-next strong{font-size:1.08rem;line-height:1.4;margin:0 0 6px;color:inherit}
+.ih-guide p,.ih-guide small,.ih-next small{color:#41546b;line-height:1.5;margin:6px 0 12px}
+.ih-options,.ih-form{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.ih-guide .ih-form{padding:0;box-shadow:none;background:none;border:0}
+.ih-form input#imei{min-width:0;width:100%;flex:1 1 195px;border:1px solid #9aafc8;border-radius:10px;padding:12px;color:#132d49;background:white;font-size:16px}
+.ih-options a.ih-choice,.ih-form button#submit-btn{min-height:46px;flex:1 1 auto;display:flex;gap:12px;align-items:center;justify-content:center;border-radius:10px;padding:10px 14px;border:1px solid #bfcede;background:white;color:#164c87;text-decoration:none;font-size:15px;font-weight:600;line-height:1.4}
+.ih-form button#submit-btn{background:#112f54;color:white;cursor:pointer}
+.ih-options a.ih-choice:hover,.ih-options a.ih-choice:focus-visible{background:#e6f1ff;border-color:#326eb1}
+.ih-next[hidden]{display:none}
+.ih-reading{max-width:800px;margin:24px auto}
+.ih-reading li{margin:9px 0}
+.ih-input-note{display:block;line-height:1.5;margin:8px auto;font-size:.9rem}
+@media(max-width:480px){.ih-options a.ih-choice,.ih-form button#submit-btn{flex-basis:100%}.ih-guide .ih-form{flex-direction:column}.ih-form input#imei{flex-basis:auto}}
+.article-page .article-body{padding-top:20px;overflow-wrap:anywhere}
+.article-page .ih-guide{margin-top:0}
+.article-page .ih-guide h2{margin-top:0;font-size:1.1rem}
+.article-page .article-date a{color:#c8d5ff}
+.article-page .article-body table{display:block;max-width:100%;overflow-x:auto}
+.article-page .article-body pre{overflow:auto}
+.article-page .page-hero{padding:32px 0}
+.article-page .page-hero h1{line-height:1.22}
+@media(max-width:480px){
+    .article-page .page-hero{padding:20px 0}
+    .article-page .page-hero h1{font-size:1.47rem}
+    .article-page .page-hero .lede{font-size:.96rem;line-height:1.45}
+    .article-page .article-date{font-size:.8rem}
+}
+.ih-options a.ih-choice[hidden]{display:none}
