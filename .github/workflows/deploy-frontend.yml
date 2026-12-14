@@ -67,13 +67,22 @@ jobs:
           start, end = "-----BEGIN OPENSSH PRIVATE KEY-----", "-----END OPENSSH PRIVATE KEY-----"
           if raw.startswith("ssh-ed25519 "):
               sys.exit("Frontend secret contains a public key. Set it from the original Mac private file.")
-          if not (raw.startswith(start) and raw.endswith(end)):
-              sys.exit("Expected the full OpenSSH private file in the frontend secret.")
-          body = "".join(raw[len(start):-len(end)].split())
-          try:
-              binary = base64.b64decode(body, validate=True)
-          except ValueError:
-              sys.exit("Invalid frontend secret encoding. Restore from the original private file.")
+          def decode(text):
+              try:
+                  return base64.b64decode("".join(text.split()), validate=True)
+              except ValueError:
+                  sys.exit("Invalid frontend secret encoding. Restore from the original private file.")
+          # Accept a complete armored file, its Base64 body, or a Base64-wrapped file.
+          if raw.startswith(start):
+              binary = raw.encode()
+          else:
+              binary = decode(raw)
+          if binary.startswith(start.encode()):
+              armored = binary.strip()
+              if not armored.endswith(end.encode()):
+                  sys.exit("Incomplete OpenSSH secret. Restore from the original private file.")
+              binary = decode(armored[len(start):-len(end)].decode("ascii", errors="replace"))
+          body = base64.b64encode(binary).decode("ascii")
           if not binary.startswith(b"openssh-key-v1\0"):
               sys.exit("Not an OpenSSH private key.")
           lines = [body[i:i+70] for i in range(0,len(body),70)]
