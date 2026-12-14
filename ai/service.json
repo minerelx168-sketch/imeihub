@@ -6,6 +6,22 @@
   "url": "https://imeihub.net/services.php",
   "documentation_url": "https://imeihub.net/api-docs",
   "widget_url": "https://imeihub.net/widget",
+  "landing_pages": {
+    "IMEI_BASIC": "https://imeihub.net/service.php?slug=free-imei-check",
+    "APPLE_BASIC": "https://imeihub.net/service.php?slug=apple-basic",
+    "APPLE_ICLOUD_CLEAN": "https://imeihub.net/service.php?slug=apple-icloud",
+    "APPLE_ICLOUD_STATUS": "https://imeihub.net/service.php?slug=apple-icloud-status",
+    "APPLE_WARRANTY": "https://imeihub.net/service.php?slug=apple-warranty",
+    "APPLE_CARRIER_LITE": "https://imeihub.net/service.php?slug=apple-carrier-lite",
+    "APPLE_SIM_LOCK": "https://imeihub.net/service.php?slug=apple-sim-lock",
+    "APPLE_MDM": "https://imeihub.net/service.php?slug=apple-mdm",
+    "APPLE_FULL_GSX": "https://imeihub.net/service.php?slug=apple-full-gsx",
+    "BLACKLIST_FULL": "https://imeihub.net/service.php?slug=blacklist",
+    "SAMSUNG_INFO": "https://imeihub.net/service.php?slug=samsung-info",
+    "HUAWEI_INFO": "https://imeihub.net/service.php?slug=huawei-info",
+    "XIAOMI_STATUS": "https://imeihub.net/service.php?slug=xiaomi-status",
+    "PIXEL_INFO": "https://imeihub.net/service.php?slug=pixel-info"
+  },
   "capabilities": [
     "Free 15-digit IMEI Luhn validation and GSMA TAC model lookup ($0.00)",
     "Apple Find My iPhone (FMI) & iCloud Activation Lock status ($0.01–$0.03)",
@@ -85,12 +101,11 @@
     {
       "category": "Apple Checks",
       "code": "APPLE_CARRIER_LITE",
-      "name": "Carrier Check (Lite / Pro / Pro Plus)",
-      "price_usd_min": 0.08,
-      "price_usd_max": 0.26,
+      "name": "Apple Carrier Lite",
+      "price_usd": 0.08,
       "free": false,
-      "returns": "Original carrier, lock policy, sold-by country, and coverage details",
-      "url": "https://imeihub.net/service.php?slug=apple-basic"
+      "returns": "SIM-lock status, next activation policy and purchase country when available",
+      "url": "https://imeihub.net/service.php?slug=apple-carrier-lite"
     },
     {
       "category": "Apple Checks",

@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/includes/check-guides.php';
 require __DIR__ . '/includes/layout.php';
 require __DIR__ . '/includes/markdown.php';
 
@@ -31,25 +32,34 @@ if (!$article) {
 // Build canonical URL
 $canonicalUrl = 'https://imeihub.net/article/' . urlencode($article['slug']);
 
+$target = ih_intent($article['slug']);
+$tool = ih_catalog()[$target];
+$toolUrl = 'https://imeihub.net' . ih_url($target);
+$modified = max($article['date'], IH_GUIDE_DATE);
+[$question, $answer, $followUp, $boundary] = ih_topics()[$target];
+
 // AI Content Negotiation: serve clean Markdown when AI agents request Accept: text/markdown
+header('Vary: Accept', false);
 $acceptHeader = (string) ($_SERVER['HTTP_ACCEPT'] ?? '');
 if (stripos($acceptHeader, 'text/markdown') !== false) {
     header('Content-Type: text/markdown; charset=utf-8');
-    header('Vary: Accept');
+
     echo "---\n";
     echo 'title: "' . str_replace('"', '\"', (string) $article['title']) . "\"\n";
     echo 'description: "' . str_replace('"', '\"', (string) $article['excerpt']) . "\"\n";
     echo 'date: ' . $article['date'] . "\n";
+    echo 'modified: ' . $modified . "\n";
     echo 'canonical: ' . $canonicalUrl . "\n";
     echo "publisher: imeihub (https://imeihub.net)\n";
     echo "---\n\n";
     echo '# ' . $article['title'] . "\n\n";
-    echo trim((string) $article['body']) . "\n";
+    echo 'Related check: [' . html_entity_decode(strip_tags($tool['name']), ENT_QUOTES, 'UTF-8') . '](' . $toolUrl . ")\n\n";
+    echo trim((string) $article['body']) . "\n\n## " . $question . "\n" . $answer . "\n\n## " . $followUp . "\n" . $boundary . "\n";
     return;
 }
 
 if (!headers_sent()) {
-    header('Vary: Accept');
+
 }
 
 // Build extra head tags: canonical + Open Graph + Twitter + JSON-LD
@@ -61,14 +71,8 @@ $dateEsc  = htmlspecialchars($article['date'], ENT_QUOTES, 'UTF-8');
 
 // Standard article FAQs rendered in both visible HTML and FAQPage JSON-LD
 $articleFaqs = [
-    [
-        'q' => 'How do I validate a 15-digit handset identifier on imeihub?',
-        'a' => 'Dial *#06# on the device to read its 15-digit identifier, then paste it into imeihub.net for an instant complimentary ISO/IEC 7812-1 Luhn validation and GSMA TAC model lookup with no sign-in required.',
-    ],
-    [
-        'q' => 'What do paid Apple iCloud, Carrier, Warranty, and Blacklist reports cost?',
-        'a' => 'As of November 2026, pay-per-lookup reports start at $0.01 USD for iCloud ON/OFF, $0.03 for Clean/Lost, $0.04 for AppleCare Warranty, $0.05 for SIM-Lock or Simple Blacklist, and $0.35 for MDM—backed by an automatic wallet refund on upstream errors.',
-    ],
+    ['q' => $question, 'a' => $answer],
+    ['q' => $followUp, 'a' => $boundary],
 ];
 
 $extraHead = <<<HTML
@@ -81,6 +85,7 @@ $extraHead = <<<HTML
 <meta property="og:image" content="{$ogImage}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="article:modified_time" content="{$modified}">
 <meta property="article:published_time" content="{$dateEsc}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{$titleEsc}">
@@ -107,7 +112,8 @@ $jsonLd = json_encode([
                 'headline'         => $article['title'],
                 'description'      => $article['excerpt'],
                 'datePublished'    => $article['date'],
-                'dateModified'     => $article['date'],
+                'dateModified'     => $modified,
+                'mentions'         => ['@type' => 'Service', '@id' => $toolUrl . '#service', 'url' => $toolUrl, 'name' => html_entity_decode(strip_tags($tool['name']), ENT_QUOTES, 'UTF-8')],
                 'inLanguage'       => 'en',
                 'image'            => [
                     '@type'  => 'ImageObject',
@@ -139,9 +145,9 @@ $jsonLd = json_encode([
             ],
         ]
     ),
-], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+], JSON_HEX_TAG | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 
-$extraHead .= "\n<script type=\"application/ld+json\">{$jsonLd}</script>";
+$extraHead .= ih_head() . "\n<script type=\"application/ld+json\">{$jsonLd}</script>";
 
 layout_head(
     $article['meta_title'] ?? ($article['title'] . ' · imeihub'),
@@ -162,17 +168,19 @@ layout_head(
                 <p class="article-date">
                     By <a href="/about.php" rel="author">imeihub Editorial Team</a>
                     &middot; Published <time datetime="<?= $dateEsc ?>"><?= $dateEsc ?></time>
+                    <?php if ($modified !== $article['date']): ?> · Updated <time datetime="<?= ih_escape($modified) ?>"><?= ih_escape($modified) ?></time><?php endif; ?>
                 </p>
             </div>
         </header>
 
         <section class="article-body">
             <div class="container container--prose">
+                <?php ih_article_tool($target); ?>
                 <?= md_render((string) $article['body']) ?>
 
                 <hr>
                 <p class="article-cta">
-                    Ready to try it? <a href="/">Run a free IMEI check &rarr;</a>
+                    <?= ih_link($target) ?>
                     &middot; <a href="/widget">Embed free widget</a>
                 </p>
             </div>
