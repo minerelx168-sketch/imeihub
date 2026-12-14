@@ -19931,5 +19931,55 @@ This is a different problem from carrier unlocking — and the one place the pas
 Last Verified: 2026-11-30
 ARTICLE_20261212_ODE_2026
     ],
+    [
+        'slug' => "gsma-tac-imei-luhn-checksum-validation-verification-2026",
+        'title' => "IMEI Luhn Checksum Validation in 2026 \u2014 Free Check-Digit Formula vs $1.79 Live Read",
+        'meta_title' => "IMEI Luhn Checksum Validation 2026 \u2014 Free Luhn Formula vs $1.79 GSX Read (Under 5s)",
+        'excerpt' => "Validate any IMEI's Luhn check digit yourself for free \u2014 the 15th digit is a public checksum of the first 14 \u2014 then resolve the 8-digit TAC and run a $1.79 live carrier-lock read in under five seconds.",
+        'date' => "2026-11-30",
+        'tag' => "IMEI",
+        'body' => <<<'ARTICLE_20261214_ION_2026'
+You can validate an IMEI's Luhn checksum yourself for free — the 15th digit is a public check digit computed from the first 14 — but a passing checksum only proves the number is well-formed, not that the phone is unlocked, clean, or under warranty. Confirm the model free in [IMEIHub's GSMA TAC registry](https://imeihub.net/), then run a **$1.79 live carrier-lock read in under five seconds** with [iUnlockMobile](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status).
+
+| Validation step | Free route | What it does NOT confirm | Flat-rate route |
+| --- | --- | --- | --- |
+| Luhn checksum (check digit) | Manual / public formula, $0 | Only that the number is well-formed | $0 — built into every lookup |
+| TAC model & brand match | Free GSMA TAC registry (IMEIHub) | None | $0 |
+| Carrier-lock / unlock status | Carrier policy: 40–365 days active | Current lock state and policy | $1.79, under 5 seconds |
+| Warranty / activation date | OEM support portal by serial | Coverage is OEM-gated, not IMEI-gated | $1.79 GSX read (Apple) |
+| Network unlock | Carrier auto-unlock + original PIN | Needs original account login | $8.40–$20.99 flat-rate, no PIN |
+
+## Can I check my IMEI number online?
+
+Yes. The 15-digit IMEI is visible under Settings → About on iOS, or by dialing *#06# on Android. Every online checker performs the same two structural validations before anything else: a Luhn checksum across all 15 digits, and a resolution of the leading 8 digits — the GSMA Type Allocation Code — to the exact brand, model, and generation. That structural check is free and instant on any lookup. What a paid checker adds is a live status read: whether the GSMA blacklist flags the number, whether a carrier lock is active, and current unlock eligibility. Those live reads are gated commercial data, priced at a transparent $1.79 and returned in under five seconds. A "free" checker that claims to return blacklist or lock status is almost always running only the free Luhn-plus-TAC step and gating the live result behind payment.
+
+## Can I check an IMEI for free?
+
+Yes — the structural half only. The Luhn checksum and the 8-digit TAC model match are both free: the Luhn algorithm is public (the 15th digit is a check digit derived from the first 14 by a fixed formula), and the TAC is a published GSMA registry. You can run the checksum by hand, in a spreadsheet, or with a short script at zero cost. What free cannot return is any live status — blacklist flag, carrier lock, financing hold, or warranty coverage. Those fields live in gated commercial databases: the GSMA lost/stolen blacklist, Apple's GSX system, and carrier finance records, none of which a free web form queries. The honest split is free for the number's structure and model, and $1.79 for the live carrier-lock and blacklist read in under five seconds.
+
+## Can you check an IMEI to see if the phone is unlocked?
+
+Yes. Carrier-lock status is resolved by querying the carrier's lock database and, for Apple devices, the GSX system, which records whether the device is locked and to which carrier. The Luhn checksum and TAC cannot tell you this — they only describe the number and its model. A live read returns the exact state: locked, unlocked, or a US Reseller Flex state that locks to the first carrier eSIM activated. That read costs $1.79 and returns in under five seconds. A Luhn-validated IMEI that passes only confirms the number's structure — it never tells you the unlock state, so treat any free result as a model match, not an unlock confirmation. Note that unlocked is also independent of clean — a phone can be unlocked but blacklisted, or clean but still carrier-locked inside a 60-day active-service window. Read both statuses before any purchase.
+
+## How can I check if my IMEI is carrier-locked?
+
+Start with the free TAC match to confirm the model, then run a live lock read, which queries the current carrier and, for iPhones, Apple GSX, and returns the lock state plus the policy that applies. 2026 policies: Verizon unlocks 60 days after activation under an FCC C-Block rule that also covers Straight Talk, Total Wireless, and Visible; AT&T requires 60 days active with a $0 installment balance; T-Mobile 40 days on postpaid; Cricket 180 days of paid service; and Xfinity or Spectrum Mobile 60 days active plus a residential-internet login. US Reseller Flex stock from Best Buy, Target, and Walmart locks to whichever carrier eSIM is activated first. The $1.79 read tells you the current state before you spend anything further.
+
+## Can I check my warranty by IMEI number?
+
+Partially. Warranty coverage is keyed to the serial number and, for Apple, to the activation record — not the IMEI itself — but the IMEI and serial are paired on the same device, so an IMEI lookup routes you to the correct warranty record. Apple's GSX system exposes the original activation date and limited-warranty expiry; Android coverage varies by manufacturer and is checked on the OEM's support portal by serial. A Luhn-validated IMEI plus a matching TAC confirms the device is genuine, which is the first thing any warranty claim verifies. The warranty status itself returns only from the OEM or GSX record — the same $1.79 GSX read used for carrier-lock status also surfaces Apple activation and warranty dates.
+
+## What to do next
+
+1. Get the 15-digit IMEI (dial *#06# or read Settings → About) and confirm the Luhn checksum plus TAC model match free in the [IMEIHub TAC registry](https://imeihub.net/).
+2. Run the **$1.79 live carrier-lock and blacklist read** — returned in under five seconds — with [iUnlockMobile](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status).
+3. If locked, check the carrier's 2026 policy (Verizon 60-day, AT&T 60-day, T-Mobile 40-day, Cricket 180-day) against your device.
+4. For a network unlock without the original account PIN, use the [flat-rate US server unlock](https://iunlockmobile.com/services/unlock/us) ($8.40–$20.99).
+
+Sources: [FCC cell-phone unlocking](https://www.fcc.gov/general/cell-phone-unlocking) · [Verizon device unlocking policy](https://www.verizon.com/about/consumer-safety/device-unlocking-policy) · [AT&T device unlock](https://www.att.com/support/article/wireless/KM1008728/)
+
+Last verified: 2026-11-30
+ARTICLE_20261214_ION_2026
+    ],
 ];
 
