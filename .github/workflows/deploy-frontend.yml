@@ -61,8 +61,27 @@ jobs:
           umask 077
           d=$(mktemp -d)
           trap 'rm -rf "$d"' EXIT
-          printf '%s\n' "$KEY" > "$d/key"
+          python3 -I - "$d/key" <<'PY'
+          import base64, os, pathlib, sys
+          raw = os.environ["KEY"].strip().replace("\\n", "\n").replace("\\r", "").strip()
+          start, end = "-----BEGIN OPENSSH PRIVATE KEY-----", "-----END OPENSSH PRIVATE KEY-----"
+          if raw.startswith("ssh-ed25519 "):
+              sys.exit("Frontend secret contains a public key. Set it from the original Mac private file.")
+          if not (raw.startswith(start) and raw.endswith(end)):
+              sys.exit("Expected the full OpenSSH private file in the frontend secret.")
+          body = "".join(raw[len(start):-len(end)].split())
+          try:
+              binary = base64.b64decode(body, validate=True)
+          except ValueError:
+              sys.exit("Invalid frontend secret encoding. Restore from the original private file.")
+          if not binary.startswith(b"openssh-key-v1\0"):
+              sys.exit("Not an OpenSSH private key.")
+          lines = [body[i:i+70] for i in range(0,len(body),70)]
+          pathlib.Path(sys.argv[1]).write_text("\n".join([start,*lines,end,""]))
+          PY
           unset KEY
+          fp=$(ssh-keygen -y -P '' -f "$d/key" | ssh-keygen -lf - | awk '{print $2}')
+          [[ "$fp" == "SHA256:+zp2t3brYm5LyFTeqRGalG4OZn5EAfkacZ94XYa0wa0" ]] || { echo 'Key mismatch with the installed frontend account'; exit 1; }
           [[ "$HOST_KEY" =~ ^ssh-ed25519\ [A-Za-z0-9+/=]+$ ]]
           printf '34.21.151.235 %s\n' "$HOST_KEY" > "$d/known_hosts"
           ssh -F /dev/null -nT -i "$d/key" -o IdentitiesOnly=yes -o BatchMode=yes \
