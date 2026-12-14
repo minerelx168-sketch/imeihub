@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+exec /usr/bin/env -i PATH=/usr/sbin:/usr/bin:/sbin:/bin HOME=/var/lib/imeihub-frontend \
+    LANG=C.UTF-8 GIT_TERMINAL_PROMPT=0 /usr/bin/python3 -I /opt/imeihub-frontend/receiver.py

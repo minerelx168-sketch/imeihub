@@ -1,0 +1,34 @@
+#!/bin/bash
+# This adapter requires a durable whole-directory bind to the running Apache app.
+set -euo pipefail
+state=/var/lib/imeihub-frontend
+root=$(cat "$state/webroot")
+container=$(cat "$state/container")
+[[ "$container" =~ ^[a-zA-Z0-9][a-zA-Z0-9_.-]*$ ]]
+id=$(docker inspect --type container -f '{{.Id}}' "$container")
+[[ $(docker inspect -f '{{.State.Running}}' "$id") == true ]]
+[[ $(docker inspect -f '{{index .Config.Labels "com.docker.compose.service"}}' "$id") == app ]]
+docker inspect -f '{{json .Mounts}}' "$id" | python3 -I -c '
+import json,sys
+mounts = json.load(sys.stdin)
+site = "/var/www/html"
+if not any(m["Type"]=="bind" and m["Destination"]==site and m["Source"]==sys.argv[1] for m in mounts):
+    sys.exit("No durable web root bind. Do not deploy into an image layer.")
+if any(m["Destination"].startswith(site+"/") and m["Destination"] not in (site+"/data/articles.php",) for m in mounts):
+    sys.exit("Nested mount: review actual app layout before deployment.")
+' "$root"
+health() {
+    curl --fail --silent --show-error --max-time 12 --output /dev/null \
+        --write-out '%{http_code}' --header 'Cache-Control: no-cache' "https://imeihub.net$1"
+}
+case "$1" in
+    preflight|health)
+        [[ $(health /) == 200 ]]
+        [[ $(health /login.php) == 200 ]]
+        [[ $(health /topup.php) =~ ^(200|302|303)$ ]]
+        ;;
+    reload)
+        docker exec "$id" apache2ctl -k graceful
+        ;;
+    *) exit 2 ;;
+esac

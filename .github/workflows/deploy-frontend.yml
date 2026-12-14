@@ -1,0 +1,82 @@
+name: Deploy website pages
+run-name: Frontend request on ${{ github.ref_name }} by ${{ github.actor }}
+
+on:
+  push:
+    branches: [production]
+    paths:
+      - '.github/frontend-request'
+      - '.github/workflows/deploy-frontend.yml'
+      - 'scripts/frontend/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: imeihub-frontend-production
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.repository == 'minerelx168-sketch/imeihub' && github.ref == 'refs/heads/production' && !github.event.forced
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      action: ${{ steps.gate.outputs.action }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Check request and syntax without deployment credentials
+        id: gate
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          python3 -m py_compile scripts/frontend/*.py
+          python3 scripts/frontend/receiver.py --check
+          action=check
+          if [[ "$(git rev-parse HEAD^)" == "$BEFORE" && "$(git diff --no-renames --name-only "$BEFORE" HEAD)" == .github/frontend-request ]]; then
+            action=$(cut -d' ' -f1 .github/frontend-request)
+          fi
+          echo "action=$action" >> "$GITHUB_OUTPUT"
+          echo "Frontend mode: $action"
+
+  website:
+    needs: validate
+    if: needs.validate.outputs.action == 'plan' || needs.validate.outputs.action == 'deploy'
+    runs-on: ubuntu-24.04
+    environment: imeihub-frontend
+    timeout-minutes: 15
+    steps:
+      - name: Ask VM to process only the current production request
+        env:
+          KEY: ${{ secrets.IMEIHUB_FRONTEND_KEY }}
+          HOST_KEY: ${{ vars.IMEIHUB_FRONTEND_HOST_KEY }}
+        run: |
+          set -euo pipefail
+          : "${KEY:?Missing dedicated frontend key}" "${HOST_KEY:?Missing verified host public key}"
+          umask 077
+          d=$(mktemp -d)
+          trap 'rm -rf "$d"' EXIT
+          printf '%s\n' "$KEY" > "$d/key"
+          unset KEY
+          [[ "$HOST_KEY" =~ ^ssh-ed25519\ [A-Za-z0-9+/=]+$ ]]
+          printf '34.21.151.235 %s\n' "$HOST_KEY" > "$d/known_hosts"
+          ssh -F /dev/null -nT -i "$d/key" -o IdentitiesOnly=yes -o BatchMode=yes \
+            -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$d/known_hosts" \
+            -o ConnectTimeout=15 -o ServerAliveInterval=20 -o ServerAliveCountMax=4 \
+            gha-frontend@34.21.151.235 "$GITHUB_SHA"
+      - name: Independently verify public pages
+        if: needs.validate.outputs.action == 'deploy'
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts/frontend
+      - name: Check live FAQ, tools, shortcuts, sitemap and canonicals
+        if: needs.validate.outputs.action == 'deploy'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y python3-lxml
+          /usr/bin/python3 scripts/frontend/verify.py

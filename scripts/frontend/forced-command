@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+# Root-owned sshd ForceCommand; do not evaluate the client's command.
+printf '%s\n' "${SSH_ORIGINAL_COMMAND:-}" | sudo -n /opt/imeihub-frontend/receive
