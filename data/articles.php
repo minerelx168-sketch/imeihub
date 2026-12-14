@@ -8,6 +8,154 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'imei-checker-online-recover-android-imei-find-hub',
+        'title' => 'IMEI Checker Online: How Do I Get My IMEI Without My Android Phone?',
+        'meta_title' => 'IMEI Checker Online vs Find Hub: Get a Lost Android IMEI',
+        'excerpt' => 'Open Find Hub, select the missing Android phone and look in Settings for its IMEI. Learn what to do if two similar phones appear or the device is missing.',
+        'date' => '2026-12-14',
+        'tag' => 'IMEI',
+        'body' => <<<'ARTICLE_20261214_1'
+To get your missing Android phone’s IMEI, open Google Find Hub, select the phone and check its settings. An IMEI checker online needs the number as input. It can help you check the model afterward, but it can’t retrieve the number from your email address or phone number.
+
+**Key Takeaways**
+
+- **Browser:** Go to [Find Hub](https://android.com/find) and select the settings icon beside the missing device.
+- **Android app:** Choose the device first, then tap Settings. Copy all 15 digits labeled IMEI.
+- **Two similar phones:** Match the full number against the original box or your carrier’s records before requesting a block.
+- **Report limits:** A free model match and a [paid blacklist report](https://imeihub.net/services.php) both start with an identifier you already have.
+
+## Where is the IMEI in Google Find Hub?
+
+The IMEI is in the settings for the individual device. On the web, look beside the phone’s name. In the Android app, tap the phone first. You can follow either route from another device without opening Settings on the missing phone itself.
+
+- **1. Choose your screen.** On a computer, open Find Hub in a browser. On a borrowed Android phone, open the Find Hub app and choose **Sign in as guest**.
+- **2. Choose the account.** Sign in with the Google Account used on the missing phone. If you see only the borrowed phone, check which account is active.
+- **3. Open the device details.** Select the missing handset and use its settings icon. Look for the IMEI label, even if the map is the first thing you see.
+- **4. Save the label with the digits.** Copy the number into a private note with the device name. Keep IMEI and IMEI2 separate if both are shown. Sign out when you finish on a borrowed device.
+
+[Google’s Find Hub instructions](https://support.google.com/android/answer/6160491?hl=en) describe both routes. If the phone is missing from the list, check that it’s visible in [Google Play’s device list](https://play.google.com/library/devices). Google says the **Show In Menus** checkbox affects [whether Find Hub displays a device](https://support.google.com/android/answer/3265955?hl=en).
+
+## How do I tell two phones of the same model apart?
+
+Compare the entire IMEI with a record tied to one handset. Two phones can share the first eight digits, called the Type Allocation Code or TAC. A model lookup can flag a different model, but it cannot distinguish two identical phones.
+
+Suppose your old Pixel is in a drawer and your newer Pixel of the same model is missing. Read the old phone’s IMEIs in **Settings > About phone**. If one matches the Find Hub entry you selected, you’ve identified the phone in the drawer. Check the other entry separately before reporting it.
+
+| Source | What it can establish | Where to stop |
+| --- | --- | --- |
+| Find Hub device settings | IMEI shown for a selected device | The account may list more than one similar phone |
+| Original box or carrier record | Full number for comparison | Confirm the box or record belongs to this unit |
+| Free imeihub lookup | Format, checksum and TAC brand or model match | A match does not establish ownership |
+| Paid GSMA Blacklist report | Reported status for the submitted IMEI | It neither retrieves a missing IMEI nor files a loss report |
+
+## What if I find only one number for a dual SIM phone?
+
+Give your carrier the number you can verify, including its label, and ask which identifier is associated with the missing line. If your phone has two IMEIs, one displayed number does not tell you the other. Never calculate the second by adding one.
+
+[Google’s Pixel identifier guide](https://support.google.com/pixelphone/answer/10402530?hl=en) lists the phone box and SIM tray as possible sources. An EID identifies the embedded SIM hardware. Keep it out of a field asking for a 15-digit IMEI.
+
+If you recover a Galaxy device, [Samsung’s instructions](https://www.samsung.com/us/support/answer/ANS10002504/) point to **Settings > About phone** or **Settings > About tablet**. On supported phones, dial `*#06#` or inspect the small print near the bottom of the back case if present.
+
+## Frequently Asked Questions
+
+You can recover an identifier even when you no longer have the original packaging. The useful distinction is whether you can open the right device record. Check the account first, then confirm that the selected device actually uses a cellular network.
+
+### Can I get my IMEI from my phone number alone?
+
+A public IMEI checker cannot turn a phone number into a handset’s IMEI. If Find Hub is unavailable, ask your carrier whether it can confirm the equipment identifier on your account for the date the phone went missing.
+
+### Can I use a friend’s Android phone to look up my IMEI?
+
+Yes. Open Find Hub on the borrowed phone, choose Sign in as guest and sign in yourself. Select your device and tap Settings to read the IMEI. Sign out when you finish so your friend’s phone does not retain access.
+
+### Why does my tablet appear in Find Hub without an IMEI?
+
+Find Hub also lists devices that don’t use a cellular network. Google specifically names the Pixel Tablet as a device without an IMEI. If your tablet is a Wi-Fi model, use its serial number for support instead of trying to create an IMEI.
+
+### Will checking the IMEI block my lost phone?
+
+No. Looking up a model or ordering a status report does not send a blocking request to your network. Contact your carrier to report the loss and ask separately about suspending the line and blocking the device.
+
+## What should I give the carrier?
+
+Provide the full IMEI you matched to the missing handset and flag any uncertainty about a second number. If you’re choosing between different models, use [imeihub’s free IMEI lookup](https://imeihub.net/) to narrow the list. For identical models, rely on a full number match before requesting a block.
+ARTICLE_20261214_1
+    ],
+    [
+        'slug' => 'iphone-imei-check-canada-sim-tray-16-vs-17',
+        'title' => 'iPhone IMEI Check: Can I Move My Canadian iPhone 16 SIM to an iPhone 17?',
+        'meta_title' => 'iPhone IMEI Check: Canada SIM Trays on iPhone 16 vs 17',
+        'excerpt' => 'Canadian iPhone 16 A3286 has a nano-SIM tray. Canadian iPhone 17 A3519 uses eSIM only. Check the A-number before moving your line or buying a SIM card.',
+        'date' => '2026-12-14',
+        'tag' => 'iPhone',
+        'body' => <<<'ARTICLE_20261214_2'
+You can’t move a physical nano-SIM from a Canadian iPhone 16 into a Canadian iPhone 17. The standard iPhone 17 sold in Canada has no tray. An iPhone IMEI check can help identify the model, but check Apple’s A-number to confirm which version you have.
+
+**Key Takeaways**
+
+- **Canadian models:** The standard iPhone 16 A3286 takes a nano-SIM. The standard iPhone 17 A3519 requires an eSIM.
+- **Settings > General > About:** Tap the value beside Model Number to reveal the A-number. Read the separate 15-digit IMEI for a lookup.
+- **Changing networks:** Check Carrier Lock separately. Even an unlocked iPhone may have no physical SIM slot.
+- **Keeping your number:** Ask your carrier about transferring your line to eSIM before retiring the old phone.
+
+## Which iPhone 16 and 17 models have a SIM tray?
+
+The Canadian iPhone 16 has a tray on the left edge, while the Canadian iPhone 17 does not. An imported iPhone 17 may have one. Compare the A-number on the actual phone with Apple’s listing for that generation before deciding whether to buy a physical SIM.
+
+| Standard model | A-number | Example sales market | Physical nano-SIM tray |
+| --- | --- | --- | --- |
+| iPhone 16 | A3286 | Canada | Yes, left side |
+| iPhone 16 | A3081 | United States | No |
+| iPhone 17 | A3519 | Canada | No |
+| iPhone 17 | A3520 | [United Kingdom](https://www.apple.com/uk/iphone-17/specs/) | Yes, left side |
+
+These examples use [Apple’s iPhone model directory](https://support.apple.com/en-us/108044) and [SIM format guide](https://support.apple.com/en-us/118569). The A-number can cover several countries. It identifies a hardware version without proving the original store or country of purchase.
+
+A seller in Toronto could offer an imported A3520. A Canadian return address alone won’t tell you whether your travel SIM fits. Ask for the A-number, which the seller can share without sending a screenshot of every identifier in About.
+
+## How do I check the A-number without confusing it with the IMEI?
+
+Open Settings, then General and About. The value beside Model Number initially shows the part number. Tap it once to reveal a letter A followed by four digits. Scroll down for the IMEI if you also need to check the handset’s model online.
+
+- **1. Read the exact name.** Check whether Model Name says iPhone 17, iPhone 17 Pro or another version. The table covers only the standard phones.
+- **2. Reveal the hardware number.** Tap the part number and compare the resulting A-number with [Apple’s model number instructions](https://support.apple.com/en-us/106343).
+- **3. Inspect an unpowered phone.** Under good light, look inside the SIM slot after removing the tray, or inside the USB-C connector on a trayless model. Look toward the display side for the A-number.
+- **4. Keep the IMEI separate.** Use About or dial `*#06#` where supported. [Apple’s identifier guide](https://support.apple.com/en-us/108037) says iPhone 14 and later models have no IMEI or MEID engraving.
+
+## How do I keep my number if the new phone has no tray?
+
+Ask your carrier whether your existing line can move from a physical SIM to an eSIM. If the carrier supports eSIM Quick Transfer, follow the transfer prompts during iPhone setup. Otherwise, ask the carrier which activation method it offers for your plan.
+
+Keep both phones available. Follow [Apple’s eSIM setup instructions](https://support.apple.com/en-us/118669), then make a call and test mobile data on the new phone before trading in the old one. If your travel provider sells only physical SIM cards, choose a compatible eSIM plan for a trayless iPhone.
+
+If you plan to switch carriers, check **Settings > General > About > Carrier Lock**. Apple explains that [No SIM restrictions means unlocked](https://support.apple.com/en-us/109316). Only the carrier can unlock a carrier-locked iPhone.
+
+## Frequently Asked Questions
+
+A tray, a second IMEI and an unlocked carrier status describe different features. For a physical card, start with the hardware version. For a new line, check the carrier’s eSIM options. For a network restriction, look at Carrier Lock in About.
+
+### Does IMEI2 mean my iPhone has a second SIM slot?
+
+No. IMEI2 is a second cellular equipment identifier. It does not count physical slots. A trayless iPhone can use [two eSIMs](https://support.apple.com/en-us/109317) on supported models, so check the A-number against Apple’s hardware listing before ordering a second physical card.
+
+### Can I use a Canadian iPhone 17 with a physical SIM abroad?
+
+A Canadian iPhone 17 A3519 has no slot for a physical SIM, even when you travel. Check whether your destination provider offers an eSIM for visitors and whether your iPhone is unlocked before paying for the plan.
+
+### Why does my iPhone show a long code instead of A3519?
+
+Apple displays a part number first in the Model Number row. Tap that value in Settings > General > About to see the A-number. If another code appears, look it up in Apple’s directory instead of assuming the phone is Canadian.
+
+### Can a paid IMEI report tell me whether the tray works?
+
+A [paid Carrier Lock report](https://imeihub.net/services.php) addresses a network restriction, while a GSMA Blacklist report checks reported device status. Neither tests a physical SIM reader. If the model has a tray but won’t recognize a card, ask the carrier to check the SIM.
+
+## Which check should I run before switching phones?
+
+Use [imeihub’s free model lookup](https://imeihub.net/) to check the model associated with the TAC, the first eight digits of the 15-digit IMEI. Then match the A-number to Apple’s tray description. If your new phone is A3519, arrange the eSIM transfer before handing over your old phone.
+ARTICLE_20261214_2
+    ],
+    [
         'slug' => 'iphone-serial-number-check-trade-in-kit-quote-id',
         'title' => 'iPhone Serial Number Check: Which Apple Trade In Kit Is Mine?',
         'meta_title' => 'iPhone Serial Number Check: Match Your Apple Trade In Kit',
