@@ -53,7 +53,8 @@ jobs:
       - name: Ask VM to process only the current production request
         env:
           KEY: ${{ secrets.IMEIHUB_FRONTEND_KEY }}
-          HOST_KEY: ${{ vars.IMEIHUB_FRONTEND_HOST_KEY }}
+          # Verified against imeihub-prod at receiver installation. Public host identity, not the login key.
+          HOST_KEY: ${{ vars.IMEIHUB_FRONTEND_HOST_KEY || 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKbLnQ4PhBbe11JJWgvj27KPXVm/sOd41AOsMdHZUdKp' }}
         run: |
           set -euo pipefail
           : "${KEY:?Missing dedicated frontend key}" "${HOST_KEY:?Missing verified host public key}"
