@@ -34,88 +34,110 @@ foreach (['APPLE_ICLOUD_STATUS', 'APPLE_BASIC', 'IMEI_BASIC'] as $candidate) {
     if (isset($services[$candidate])) { $defaultCode = $candidate; break; }
 }
 
-layout_head('Check IMEI · imeihub', 'Run any IMEI lookup from a single grouped service picker.');
+layout_head(
+    'Check IMEI · imeihub',
+    'Run any IMEI lookup from a single grouped service picker.',
+    '<link rel="stylesheet" href="/assets/css/check.css?v=' . filemtime(__DIR__ . '/assets/css/check.css') . '">'
+);
 ?>
 <section class="check-shell">
-    <div class="container container--narrow">
-        <header class="check-head">
-            <p class="hero-eyebrow" style="color:var(--text-muted);border-color:var(--border);background:var(--surface-alt)">IMEI Check</p>
-            <h1>Run a check</h1>
-            <p class="check-sub">
-                Pick a service, paste a 15-digit IMEI (or serial), and we'll
-                run the lookup against our wholesale network.
-            </p>
-            <p class="check-balance">
-                Balance: <strong><?= credits_format_usd($balance) ?></strong>
-                &middot; <a href="/topup.php">Top up</a>
-            </p>
-        </header>
-
-        <form id="check-form" class="check-form" autocomplete="off" novalidate>
-            <fieldset>
-                <legend>IMEI or serial</legend>
-                <input
-                    id="imei"
-                    name="imei"
-                    type="text"
-                    inputmode="numeric"
-                    pattern="\d*"
-                    maxlength="17"
-                    placeholder="Enter IMEI / Serial"
-                    autocomplete="off"
-                    required>
-                <p class="hint" style="color:var(--text-muted);text-align:left;margin:8px 4px 0;">
-                    Dial <code>*#06#</code> on the phone to display the IMEI.
-                </p>
-            </fieldset>
-
-            <fieldset>
-                <legend>Service</legend>
-                <select name="code" id="service-select" required>
-                    <?php foreach ($categories as $group):
-                        $groupServices = array_filter(
-                            $group['codes'],
-                            fn($c) => isset($services[$c])
-                        );
-                        if (!$groupServices) continue;
-                    ?>
-                        <optgroup label="<?= htmlspecialchars($group['name'], ENT_QUOTES, 'UTF-8') ?>">
-                            <?php foreach ($groupServices as $code):
-                                $svc  = $services[$code];
-                                $cost = (float) $svc['cost'];
-                                $label = $svc['name'];
-                                $priceLabel = $cost === 0.0
-                                    ? 'FREE'
-                                    : '$' . number_format($cost, 2);
-                            ?>
-                                <option value="<?= htmlspecialchars($code, ENT_QUOTES, 'UTF-8') ?>"
-                                        data-cost="<?= htmlspecialchars((string) $cost, ENT_QUOTES, 'UTF-8') ?>"
-                                        <?= $code === $defaultCode ? 'selected' : '' ?>>
-                                    <?= htmlspecialchars($label, ENT_QUOTES, 'UTF-8') ?> &mdash; <?= $priceLabel ?>
-                                </option>
-                            <?php endforeach; ?>
-                        </optgroup>
-                    <?php endforeach; ?>
-                </select>
-            </fieldset>
-
-            <div id="selected-summary" class="check-summary">
-                <div>
-                    <span class="check-summary-label">Selected</span>
-                    <span class="check-summary-name" id="sel-name">&nbsp;</span>
-                </div>
-                <div class="check-summary-cost">
-                    <span class="check-summary-label">Price</span>
-                    <strong id="sel-cost">&nbsp;</strong>
-                </div>
+    <div class="container check-wrap">
+        <div class="check-panel">
+            <header class="check-head">
+                <svg class="check-art" viewBox="0 0 170 134" aria-hidden="true" fill="none" stroke-linecap="round">
+                    <g stroke="#bfdbfe" stroke-opacity=".23">
+                        <circle cx="85" cy="68" r="61"/><circle cx="85" cy="68" r="78"/>
+                    </g>
+                    <g transform="rotate(12 85 68)" stroke-width="2">
+                        <rect x="56" y="16" width="59" height="105" rx="11" fill="#242368" stroke="#e0e7ff"/>
+                        <rect x="61" y="21" width="49" height="95" rx="7" fill="#514cca"/>
+                        <path d="M79 27h13M77 110h17" stroke="#c7d2fe" stroke-width="3"/>
+                        <rect x="45" y="46" width="81" height="43" rx="7" fill="#191d56" stroke="#88e9ff"/>
+                        <path d="M56 56v23m5-23v23m10-23v23m6-23v23m11-23v23m9-23v23m5-23v23m13-23v23" stroke="white"/>
+                        <path d="M66 57v21m16-21v21m11-21v21m15-21v21" stroke="#c7d2fe" stroke-width="4"/>
+                        <path d="M39 67h93" stroke="#5ef5ff" stroke-width="3"/>
+                    </g>
+                    <path d="M32 29h10m-5-5v10m90 72h12m-6-6v12" stroke="#99f6ff" stroke-width="2"/>
+                </svg>
+                <h1>IMEI check</h1>
+                <p class="check-sub">Enter your IMEI, choose a service and review the price.</p>
+            </header>
+            <div class="check-wallet">
+                <span>Balance <strong><?= credits_format_usd($balance) ?></strong></span>
+                <a href="/topup.php">Top up <?= icon('arrow-right', 16) ?></a>
             </div>
 
-            <button type="submit" id="check-submit" class="btn-primary-block">
-                <span class="btn-label">Run check</span>
-                <span class="btn-spinner" aria-hidden="true"></span>
-            </button>
-            <p id="check-error" class="field-error" hidden></p>
-        </form>
+            <form id="check-form" class="check-form" autocomplete="off" novalidate>
+                <div class="check-field">
+                    <label for="imei">IMEI number</label>
+                    <div class="check-input">
+                        <?= icon('phone', 22) ?>
+                        <input
+                            id="imei"
+                            name="imei"
+                            type="text"
+                            inputmode="numeric"
+                            pattern="\d*"
+                            maxlength="17"
+                            placeholder="Enter 15 digits"
+                            aria-describedby="imei-hint check-error"
+                            autocomplete="off"
+                            required>
+                        <span id="digit-count" aria-hidden="true">0 / 15</span>
+                    </div>
+                    <p id="imei-hint">Dial <code>*#06#</code> to find your IMEI.</p>
+                    <p id="check-error" class="field-error" role="alert" hidden></p>
+                </div>
+
+                <div class="check-field">
+                    <label for="service-select">Service</label>
+                    <select name="code" id="service-select" required>
+                        <?php foreach ($categories as $group):
+                            $groupServices = array_filter(
+                                $group['codes'],
+                                fn($c) => isset($services[$c])
+                            );
+                            if (!$groupServices) continue;
+                        ?>
+                            <optgroup label="<?= htmlspecialchars($group['name'], ENT_QUOTES, 'UTF-8') ?>">
+                                <?php foreach ($groupServices as $code):
+                                    $svc  = $services[$code];
+                                    $cost = (float) $svc['cost'];
+                                    $label = $svc['name'];
+                                    $priceLabel = $cost === 0.0
+                                        ? 'FREE'
+                                        : '$' . number_format($cost, 2);
+                                ?>
+                                    <option value="<?= htmlspecialchars($code, ENT_QUOTES, 'UTF-8') ?>"
+                                            data-name="<?= htmlspecialchars($label, ENT_QUOTES, 'UTF-8') ?>"
+                                            data-cost="<?= htmlspecialchars((string) $cost, ENT_QUOTES, 'UTF-8') ?>"
+                                            <?= $code === $defaultCode ? 'selected' : '' ?>>
+                                        <?= htmlspecialchars($label, ENT_QUOTES, 'UTF-8') ?> &mdash; <?= $priceLabel ?>
+                                    </option>
+                                <?php endforeach; ?>
+                            </optgroup>
+                        <?php endforeach; ?>
+                    </select>
+                </div>
+
+                <div id="selected-summary" class="check-summary" aria-live="polite" aria-atomic="true">
+                    <div>
+                        <span class="check-summary-label">Selected service</span>
+                        <span class="check-summary-name" id="sel-name">&nbsp;</span>
+                    </div>
+                    <div class="check-summary-cost">
+                        <span class="check-summary-label">Price (USD)</span>
+                        <strong id="sel-cost">&nbsp;</strong>
+                    </div>
+                </div>
+
+                <button type="submit" id="check-submit" class="btn-primary-block">
+                    <span class="btn-label">Run check</span>
+                    <?= icon('arrow-right', 20) ?>
+                    <span class="btn-spinner" aria-hidden="true"></span>
+                </button>
+            </form>
+        </div>
 
         <div id="result" class="result" hidden></div>
     </div>
@@ -131,6 +153,7 @@ layout_head('Check IMEI · imeihub', 'Run any IMEI lookup from a single grouped 
     var resultEl = document.getElementById('result');
     var selName = document.getElementById('sel-name');
     var selCost = document.getElementById('sel-cost');
+    var counter = document.getElementById('digit-count');
     var requestStartedAt = 0;
     var lastReport = null;
     var progressTimer = null;
@@ -138,12 +161,15 @@ layout_head('Check IMEI · imeihub', 'Run any IMEI lookup from a single grouped 
 
     function updateSummary() {
         var opt = sel.options[sel.selectedIndex];
-        if (!opt) return;
-        var raw = opt.text || '';
-        // option text is "Name — $X.XX — ⚡ Instant"; show just the name part.
-        var name = raw.split(' — ')[0];
-        selName.textContent = name;
+        if (!opt) {
+            selName.textContent = 'No services available';
+            selCost.textContent = '—';
+            submit.disabled = true;
+            return;
+        }
+        selName.textContent = opt.dataset.name;
         var cost = parseFloat(opt.getAttribute('data-cost') || '0');
+        selCost.classList.toggle('is-free', cost === 0);
         selCost.textContent = cost === 0 ? 'FREE' : '$' + cost.toFixed(2);
     }
     sel.addEventListener('change', updateSummary);
@@ -152,6 +178,11 @@ layout_head('Check IMEI · imeihub', 'Run any IMEI lookup from a single grouped 
     imei.addEventListener('input', function () {
         var cleaned = imei.value.replace(/\D+/g, '').slice(0, 17);
         if (cleaned !== imei.value) imei.value = cleaned;
+        err.hidden = true;
+        imei.removeAttribute('aria-invalid');
+        counter.textContent = cleaned.length + ' / 15';
+        counter.classList.toggle('is-valid', luhnOk(cleaned));
+        counter.classList.toggle('is-over', cleaned.length > 15);
     });
 
     function luhnOk(s) {
@@ -512,6 +543,8 @@ layout_head('Check IMEI · imeihub', 'Run any IMEI lookup from a single grouped 
         if (!luhnOk(imeiVal)) {
             err.textContent = 'Invalid IMEI. Please enter 15 digits (check for typos).';
             err.hidden = false;
+            imei.setAttribute('aria-invalid', 'true');
+            imei.focus();
             return;
         }
 
@@ -522,7 +555,7 @@ layout_head('Check IMEI · imeihub', 'Run any IMEI lookup from a single grouped 
         // Show the staged in-progress card so the user can see we're working
         // rather than staring at a frozen spinner.
         var selOpt = sel.options[sel.selectedIndex];
-        var selServiceName = (selOpt && selOpt.text || '').split(' — ')[0] || 'IMEI lookup';
+        var selServiceName = (selOpt && selOpt.dataset.name) || 'IMEI lookup';
         var selCostNum = parseFloat(selOpt && selOpt.getAttribute('data-cost') || '0');
         renderInProgress(selServiceName, selCostNum > 0);
         resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
