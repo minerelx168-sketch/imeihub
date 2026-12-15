@@ -20146,5 +20146,53 @@ Sources: [FCC cell-phone unlocking](https://www.fcc.gov/general/cell-phone-unloc
 Last verified: 2026-11-30
 ARTICLE_20261214_ION_2026
     ],
+    [
+        'slug' => "gsma-tac-devicecheck-canada-imei-verification-2026",
+        'title' => "Can I Check My IMEI Online in Canada in 2026? DeviceCheck, TAC, and a $1.79 Live Read",
+        'meta_title' => "Check IMEI Online Canada 2026 \u2014 DeviceCheck, TAC Decode, $1.79 Live Read",
+        'excerpt' => "Free IMEI checks in Canada cover the CWTA Device Check blacklist and an 8-digit TAC decode \u2014 but only a $1.79 live read returns lock, unlock, and warranty status in under five seconds.",
+        'date' => "2026-11-30",
+        'tag' => "IMEI",
+        'body' => <<<'ARTICLE_20261215_ION_2026'
+You can check an IMEI online in Canada for free — the CWTA Device Check blacklist lookup and an 8-digit TAC decode both cost $0 — but a free check never confirms lock, unlock, or warranty status. That live data costs **$1.79, returned in under five seconds**, via [iUnlockMobile](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status); decode the TAC and brand free with an [IMEI lookup with TAC + brand decode](https://imeihub.net/).
+
+| Situation | Free / official start | What it does NOT establish | Relevant next step |
+| --- | --- | --- | --- |
+| Canada lost/stolen blacklist | CWTA Device Check by IMEI — $0 | Lock, unlock, or warranty status | $1.79 live GSX read |
+| Model & brand decode | Free 8-digit GSMA TAC registry — $0 | Blacklist or carrier-lock state | Cross-check Device Check |
+| Carrier unlock in Canada | CRTC Wireless Code — $0 (phones sold unlocked since 2017) | Whether a used import is still locked elsewhere | $1.79 live carrier-lock read |
+| US carrier unlock | 40–365 days active + original PIN — $0 | Immediate unlock without the PIN | $8.40–$20.99 flat-rate server unlock |
+| Warranty / activation date | OEM support by serial — $0 | Coverage from IMEI alone | $1.79 GSX read (Apple) |
+
+## Can I check my IMEI number online in Canada?
+
+Yes. Find the 15-digit IMEI by dialing *#06# or under Settings → About on iOS and Android. Every online checker starts with the same two structural validations: a Luhn checksum across all 15 digits, and a decode of the leading 8 digits — the GSMA Type Allocation Code — into the exact brand, model, and generation. In Canada there is a third, national layer: the CWTA Device Check service matches the IMEI against the Canadian lost/stolen device blacklist at no cost. All three are free and instant. What a free check cannot return is a live read of carrier-lock state, unlock eligibility, or warranty coverage, because those records live in carrier and OEM databases, not in the public IMEI structure. A transparent paid read costs $1.79 and returns in under five seconds, which is the only way to resolve that gap without contacting a carrier directly.
+
+## Can I check an IMEI for free — and what does a free check actually show?
+
+A free IMEI check shows three things, and only three: that the number is well-formed (the Luhn check digit validates it), which device it identifies (the 8-digit TAC resolves to brand and model), and — in Canada — whether it is flagged on the national Device Check blacklist. That is genuinely useful before buying a used phone: a blacklist hit is a hard stop, and a TAC mismatch usually means a refurbished board or an altered number. But a free checker does not show whether the phone is carrier-locked, whether it is eligible for unlock, or whether it is under warranty; those are gated records. Any site advertising a free "blacklist + lock + warranty" result is running only the structural checks and filling the rest with guesses. A live lock and warranty read is commercial data priced at $1.79 and delivered in under five seconds — the honest line between free and paid.
+
+## Can I check if my phone is unlocked or carrier-locked by IMEI?
+
+Yes, but not from the IMEI number alone. The IMEI identifies the hardware; lock state lives in carrier and GSX databases that must be queried live. Canada simplifies this: under the [CRTC Wireless Code](https://crtc.gc.ca/eng/phone/mobile/code.htm), every new device sold since December 1, 2017 must be sold unlocked, and carriers must unlock any existing device free of charge. So a phone bought new from a Canadian carrier in 2026 is unlocked by law. The risk is a used or imported device that was locked elsewhere — a US-market iPhone on Reseller Flex, for example, locks to the first US carrier eSIM it activates. A $1.79 live carrier-lock read resolves the actual current state in under five seconds, which is faster and more certain than guessing from a free TAC decode.
+
+## Can I unlock my IMEI for free?
+
+In Canada, carrier unlocking is free by regulation — the CRTC Wireless Code requires carriers to unlock devices at no charge, and new phones are sold unlocked. So the legitimate path is free, and you should never pay a Canadian carrier to unlock. In the United States the free route is the carrier policy: 40 to 365 days of active service with the account in good standing and a $0 installment balance, unlocked with the original account PIN. The paid alternative is for people who cannot wait or no longer hold the original account — a flat-rate server-side unlock at $8.40–$20.99 with no PIN required. One correction worth making: an IMEI itself is never "unlocked." The carrier lock attached to the device is what gets removed, and a blacklisted IMEI can only be cleared by the reporting authority, never by an unlock service.
+
+## Can I check my warranty by IMEI number?
+
+Partially. The IMEI identifies the device and, through the TAC, its model and generation, but warranty coverage is held against the serial number and purchase date in the OEM's database, not in the IMEI itself. For Apple devices, a GSX read returns the activation date, warranty expiry, and repair coverage in one lookup — priced at $1.79 and returned in under five seconds. For Samsung, Google, and most Android brands, the same data comes from the manufacturer's own serial-based support portal, which is free but requires the serial and proof of purchase. An IMEI-only check can confirm the model is what the seller claims, which is a useful fraud screen, but it cannot confirm remaining warranty — that always needs a serial lookup or a GSX read.
+
+## What to do next
+
+1. Dial *#06# to capture the 15-digit IMEI, then run a free TAC decode and a CWTA Device Check blacklist lookup.
+2. If the device passed blacklist, confirm the current lock state with a $1.79 live carrier-lock read (under five seconds).
+3. For a device that is still carrier-locked, unlock it free through your carrier in Canada, or use the flat-rate $8.40–$20.99 US server unlock.
+4. Verify warranty separately by serial, or with a $1.79 GSX read for Apple devices.
+
+*Last Verified: 2026-11-30*
+ARTICLE_20261215_ION_2026
+    ],
 ];
 
