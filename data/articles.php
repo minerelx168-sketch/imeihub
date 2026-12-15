@@ -8,6 +8,175 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'lost-stolen-phone-myanmar-block-imei-ceir',
+        'title'   => 'Lost or Stolen Phone in Myanmar: Block SIM, Wallet & IMEI',
+        'meta_title' => 'Lost or Stolen Phone in Myanmar? Block SIM, KBZPay & IMEI (2026)',
+        'excerpt' => 'Phone lost or stolen in Yangon or Mandalay? Block your SIM, lock KBZPay or WavePay, report the IMEI for CEIR blacklisting and stop resale.',
+        'date'    => '2026-12-15',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_DEC15_MM_STOLEN_PHONE'
+If your phone is lost or stolen in Myanmar, deal with your money first, then your SIM, then the handset. In the first hour: call your operator (MPT, ATOM, Ooredoo or Mytel) to suspend the SIM, lock your **KBZPay, WavePay, AYA Pay or CB Pay** wallet through its hotline, and change your Apple, Google, Viber, Facebook and Telegram passwords from another device. Then file a police report that includes the phone's **IMEI**, and ask your operator or the CEIR call centre (**1577** or **1755**) to have that IMEI **blacklisted**. Since Myanmar launched its **Central Equipment Identity Register (CEIR)** in March 2026, a blacklisted IMEI can be blocked on every local network, not just one.
+
+This guide is for residents, students and foreign workers in Yangon, Mandalay, Naypyitaw and other cities. It reflects publicly available information as of **15 December 2026**. CEIR procedures are still new and have changed during 2026, so confirm the current steps with your operator or on [ceir.gov.mm](https://ceir.gov.mm) before you rely on them.
+
+## Quick Answer: The First-Hour Checklist
+
+| Order | Action | Why it comes first | Where |
+|---|---|---|---|
+| 1 | Lock mobile money wallets | Thieves go after balances and linked bank accounts within minutes | KBZPay, WavePay, AYA Pay, CB Pay customer service |
+| 2 | Suspend the SIM | Stops SMS one-time passwords (OTPs) reaching the thief | Your operator's call centre or shop |
+| 3 | Lock or locate the phone remotely | Stops resets and protects photos and chats | Find My (Apple) or Find My Device (Google) |
+| 4 | Change account passwords | Signs the thief out of Viber, Facebook, Telegram and email | Any trusted device |
+| 5 | Police report with IMEI | Needed for the IMEI blacklist request and any insurance claim | Township police station |
+| 6 | Request IMEI blacklisting | Makes the handset useless on Myanmar networks | Operator, or CEIR call centre 1577 / 1755 |
+| 7 | Get a replacement SIM with your number | Restores your banking and wallet OTPs | Operator shop, with your NRC or passport |
+
+## Why Myanmar's CEIR Changes What a Stolen Phone Is Worth
+
+Before 2026, blocking a SIM only stopped your number. The thief could put in a new SIM and keep using the phone, or sell it in a second-hand market within a day.
+
+CEIR links every handset to its **IMEI**, the 15-digit identity that each SIM slot of a phone sends to the network. The register keeps a **whitelist** of IMEIs allowed on Myanmar networks and a **blacklist** of IMEIs that must be refused. According to local news coverage of the launch, an IMEI reported as lost or stolen can be blacklisted so that the handset cannot be used with MPT, ATOM, Ooredoo or Mytel SIMs.
+
+That has two practical effects:
+
+- **A blocked phone loses most of its resale value inside Myanmar**, which removes much of the reason to steal it.
+- **Buyers can check a used phone before paying**, so a stolen handset is harder to sell to an honest buyer.
+
+A CEIR block does **not** turn the phone off. It still works on Wi-Fi, and it can still be sold abroad or broken for parts. That is why the remote lock and password steps below still matter.
+
+## Step 1: Find Your IMEI Without the Phone
+
+You need the IMEI for the police report and the blacklist request. A dual-SIM phone has **two IMEIs**, and an eSIM can have its own. Report all of them, because a block on IMEI 1 does nothing to IMEI 2.
+
+| Where to look | Apple iPhone | Android (Samsung, Xiaomi, Oppo, Vivo, etc.) |
+|---|---|---|
+| Original box label | Yes, IMEI and serial | Yes, usually both IMEIs |
+| Purchase receipt or warranty card | Often printed by Myanmar shops | Often printed |
+| Online account | appleid.apple.com, Devices section | Google account, Security, Your devices (shows the model; some Android brands also show the IMEI) |
+| Brand account | Not applicable | Samsung Find My Mobile, Xiaomi Cloud |
+| Your CEIR records | Screenshot of an earlier ceir.gov.mm check, if you saved one | Same |
+| Operator | Your operator may be able to see the IMEI last used with your SIM | Same |
+
+If you only find one IMEI, start with that one and keep looking for the second. From now on, keep a photo of the box label and a screenshot of `*#06#` in your email or cloud storage for every phone you own.
+
+## Step 2: Lock Mobile Money and Banking First
+
+In Myanmar, the phone is often the wallet. KBZPay, WavePay, AYA Pay and CB Pay accounts are tied to your phone number, and many bank apps send OTPs by SMS.
+
+- **Call the wallet's customer service number from another phone** and ask them to freeze the account. Use the number printed in the app's help section or on the provider's official Facebook page. Do not use a number posted in a comment.
+- **Have your NRC or passport number ready.** The provider will verify your identity before it freezes or restores the account.
+- **Ask for a list of transactions since the time of loss.** If money moved, add those transaction IDs to your police report.
+- **Tell your bank** if its app was on the phone, even if the app had its own PIN.
+- **Do not reply** to callers or Viber messages that claim to be from the wallet provider and ask for your PIN or OTP. Thieves use the stolen phone's contact list to target the owner and their family.
+
+## Step 3: Suspend the SIM and Get It Replaced
+
+Call your operator or visit a branded shop and ask them to **suspend the SIM** on your number. This stops new OTPs reaching the stolen phone.
+
+When you go for a replacement SIM, bring:
+
+- your **NRC** (or passport, for foreign nationals) matching the SIM registration,
+- the police report, if you already have one,
+- the IMEI of the lost phone, so the operator can note it.
+
+A replacement SIM keeps your number, so your wallet and bank OTPs return to you. Do this the same day. The longer the number is suspended, the longer you are cut off from your own accounts.
+
+## Step 4: Lock the Phone Remotely
+
+From a laptop or a friend's phone:
+
+- **iPhone:** sign in at icloud.com/find, select the device and choose **Mark As Lost**. This locks the screen, keeps Apple Pay off, and keeps **Activation Lock** on, so the thief cannot reactivate the phone after a reset. Do **not** remove the device from your account; that turns Activation Lock off.
+- **Android:** sign in at google.com/android/find and choose **Secure device**. Samsung owners can also use Samsung Find (formerly Find My Mobile). Google's **Factory Reset Protection** then asks for your Google account after a reset.
+- **Only erase the phone** if it holds data you cannot risk, such as work files or saved passwords. On an iPhone, erasing a phone that is marked as lost still keeps Activation Lock on.
+
+Then change your passwords for Apple Account or Google, email, Facebook, Viber and Telegram, and sign out of other sessions in each app's settings.
+
+## Step 5: File a Police Report
+
+Go to the **police station for the township where the loss happened** and ask to report a lost or stolen mobile phone. Bring:
+
+- your NRC or passport,
+- the phone's make, model and colour,
+- **every IMEI** and the serial number,
+- the date, time and place of the loss,
+- proof of ownership, such as the box or a receipt.
+
+Ask for a copy or a reference number of the report. Operators and insurers may ask for it, and it is your proof if the phone is later found with someone else.
+
+## Step 6: Ask for the IMEI to Be Blacklisted
+
+Myanmar has not yet published, as far as we could find, a public online form for lost-phone blocking like India's ceir.gov.in. In practice, start here:
+
+- **Your operator.** Ask the shop or call centre to submit a lost or stolen request for the IMEI. Give them the police report reference.
+- **The CEIR call centre on 1577 or 1755.** These are the numbers given in official CEIR public notices for questions about the register. Ask what the current blacklist procedure is and what documents they need.
+- **ceir.gov.mm.** Type the address yourself. Use **Check Status** later to see whether the IMEI's status has changed.
+
+Keep a note of who you spoke to, the date, and any reference number.
+
+**If the phone is found:** the IMEI stays blocked until it is removed from the blacklist. Ask the same operator or the call centre to unblock it, with your ID and the police report.
+
+## What a Stolen Phone Looks Like on Each Check
+
+| Check | What it shows for a stolen phone | Limits |
+|---|---|---|
+| CEIR status on ceir.gov.mm | Blacklisted or blocked, once a report has been processed | Only covers Myanmar networks |
+| [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) | Lost or stolen reports shared through the GSMA database by operators in other countries | Not every country shares reports; a Myanmar block may not appear |
+| [iCloud ON/OFF](https://imeihub.net/service.php?slug=apple-icloud-status) | Find My still on, so the phone is tied to someone's Apple Account | Does not say who the owner is |
+| [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) | Whether the IMEI is valid and matches the brand and model in your hand | Does not show theft status on its own |
+
+Our checks do not blacklist or unblock a phone and do not change a CEIR status. They help you, or the next buyer, confirm what is already recorded.
+
+## Buying a Used Phone in Yangon or Mandalay? Avoid Buying Someone Else's Stolen Phone
+
+Second-hand phone shops and Facebook Marketplace sellers handle a lot of genuine trade-ins. They also handle stolen phones. Before you pay:
+
+- **Dial `*#06#`** and compare the IMEI with Settings and the SIM tray. Every number must match.
+- **Check every IMEI on ceir.gov.mm** in front of the seller, on your own phone's browser.
+- **Run a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check)** to confirm the model, then a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) if the phone came from Thailand, Singapore, Japan or elsewhere abroad.
+- **For an iPhone,** confirm Find My is off with an [iCloud ON/OFF check](https://imeihub.net/service.php?slug=apple-icloud-status), and ask the seller to sign out in Settings while you watch.
+- **Walk away** from a phone that is locked to an account, has a mismatched IMEI, or is offered well below market price with no box or receipt.
+- **Get a written receipt** with the seller's name, phone number and both IMEIs.
+
+A phone that is blacklisted after you buy it can lose service even if you paid in good faith, and you may have to hand it over if police trace it.
+
+## Common Mistakes After a Phone Is Stolen
+
+- **Blocking the SIM but not the wallet.** The wallet is where the money is.
+- **Removing the phone from Find My or your Google account** to "clean up". That makes the phone easy to reset and resell.
+- **Reporting only IMEI 1** on a dual-SIM phone.
+- **Paying an agent to "block" or "unblock" an IMEI.** There is no published paid fast-track; use your operator, 1577 / 1755 and ceir.gov.mm.
+- **Entering your NRC or passport on a look-alike "ceir" site** you found through an advert or a link. The official site ends in `.gov.mm`.
+- **Waiting a week** before filing the police report. The sooner the IMEI is reported, the less time there is to sell the phone.
+
+## Frequently Asked Questions
+
+**Q: Can CEIR track the location of my stolen phone?**
+A: CEIR is a register of IMEIs, not a tracking service. Location tracking comes from Find My (Apple) or Find My Device (Google). Police can make their own requests to operators; members of the public cannot.
+
+**Q: Will blocking the IMEI stop the thief using Wi-Fi?**
+A: No. A CEIR block stops calls, SMS and mobile data on Myanmar networks. Wi-Fi keeps working. Remote lock and Activation Lock or Factory Reset Protection are what stop the thief using the phone itself.
+
+**Q: My phone was stolen abroad, in Thailand for example. Does CEIR help?**
+A: Report it to the police and operator in the country where it was stolen, so the IMEI can be shared through the GSMA lost and stolen database. If you also bring that report to your Myanmar operator, ask whether they can add the IMEI to the local blacklist.
+
+**Q: I bought a used phone and it suddenly stopped working on mobile data. Is it stolen?**
+A: Possibly, but not always. In Myanmar, an IMEI can also stop working because its CEIR tax status is unpaid after the 30-day temporary period. Check the IMEI on ceir.gov.mm: a tax notice and a blacklist record are different problems with different fixes. See our [ceir.gov.mm IMEI check and registration guide](https://imeihub.net/article/ceir-gov-mm-imei-check-register-myanmar-guide).
+
+**Q: Do I need to register my replacement phone with CEIR?**
+A: A new phone bought from an authorised shop in Myanmar should already be on the whitelist. A phone brought from abroad after 31 March 2026 has a 30-day temporary period before tax is due. Check its IMEI on ceir.gov.mm in the shop before you pay.
+
+---
+
+## Protect Your Next Phone
+
+Save every IMEI of your new phone in your email today, turn on Find My or Find My Device, and set a SIM PIN. If you are buying used, two minutes of checks before you pay are cheaper than a blocked phone:
+
+- [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check): confirm the IMEI is valid and matches the model in your hand
+- [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist): see whether the phone was reported lost or stolen abroad
+- [iCloud ON/OFF](https://imeihub.net/service.php?slug=apple-icloud-status): make sure no one else's Apple Account still controls the iPhone
+ARTICLE_DEC15_MM_STOLEN_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
