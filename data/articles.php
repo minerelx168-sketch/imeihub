@@ -8,6 +8,140 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 't-mobile-imei-check-calls-forwarded-another-number',
+        'title' => 'T-Mobile IMEI Check Passed. Why Do Calls Go to Another Number?',
+        'meta_title' => 'T-Mobile IMEI Check vs. Call Forwarding on iPhone',
+        'excerpt' => 'If calls reach another number, check when they divert. Learn how to inspect the right iPhone line and what to ask T-Mobile about conditional forwarding.',
+        'date' => '2026-12-16',
+        'tag' => 'Carrier',
+        'body' => <<<'ARTICLE_20261216_1'
+A T-Mobile IMEI check cannot show where incoming calls go. If another number rings immediately, check whether all calls are being forwarded. If your iPhone rings first, ask T-Mobile about forwarding on no reply. The timing helps identify which setting to investigate on the affected line.
+
+**Key Takeaways**
+
+- Open **Settings > Apps > Phone > Call Forwarding** on a supported iPhone. Choose the affected line on Dual SIM.
+- Record whether the other phone rings immediately, after a delay or only when your iPhone is unreachable.
+- A free model lookup takes a 15-digit IMEI. Neither that lookup nor a paid blacklist report displays a forwarding destination.
+
+## What does the caller hear before the other phone rings?
+
+Compare what happens while your iPhone is available with what happens when you let a call ring out. Ask someone you trust to call the same number twice. Watch your own screen during both calls because the caller’s ringback tone alone can be misleading.
+
+| What you observe | Setting to ask about | Useful detail to record |
+| --- | --- | --- |
+| Only the destination rings, even with good service | Unconditional forwarding | Whether every caller gets the same result |
+| Your iPhone rings before another phone answers | Forwarding on no reply | How long the first phone rang |
+| Calls divert only when the phone is off or out of coverage | Forwarding when unreachable | Whether calls return after reconnecting |
+| Calls divert only while the line is busy | Forwarding when busy | Whether another call was in progress |
+
+[T-Mobile’s call forwarding reference](https://www.t-mobile.com/support/plans-features/self-service-short-codes) lists separate controls for these conditions. A call reaching your usual voicemail after several rings is different from an unfamiliar person answering. Tell support which happened before requesting a change.
+
+## How do I check the right line on a Dual SIM iPhone?
+
+Select the number the caller dialed, even if your iPhone normally uses the other line for data. Inspect the forwarding setting for that number while you have cellular coverage. If the displayed setting does not explain the timing, ask T-Mobile to review conditional forwarding.
+
+- **1. Confirm the destination.** Have the caller read back the number they dialed. An old contact card can send every test to the wrong phone.
+- **2. Inspect the line.** Follow [Apple’s forwarding instructions](https://support.apple.com/guide/iphone/set-up-call-forwarding-iph7405291c4/ios) under Settings > Apps > Phone. Open Call Forwarding and choose the relevant line if prompted.
+- **3. Review the setting.** If forwarding is enabled, check the destination before changing anything. Leave an intentional business arrangement in place until you confirm how it should work.
+- **4. Retest.** Answer one call promptly. Let the next call go unanswered. Record the time and outcome of each test for T-Mobile.
+
+### What should I tell support if the switch is off?
+
+Give a concrete example such as “At 10 a.m. I answered my work line normally. At 10:05 I let it ring, and a colleague’s phone picked up instead of voicemail.” Ask which destination is set for unanswered calls and whether it matches your voicemail setup.
+
+## Frequently Asked Questions
+
+The number someone called is the most useful starting point for a forwarding problem. Keep the device identifier handy if support also needs to check the handset. A phone can pass a compatibility check while a rule on the line still redirects incoming calls.
+
+### Can my iPhone make outgoing calls while incoming calls are forwarded?
+
+Yes. An outgoing call shows that you could place a call on the selected line. To test incoming routing, have someone else call that exact number while you watch the iPhone and note which device rings first.
+
+### Why do calls go elsewhere only when my phone is off?
+
+T-Mobile supports forwarding when a line is unreachable. A powered-off phone can meet that condition. If calls reach an unexpected destination, reconnect the phone, repeat the test and ask the carrier to confirm the unreachable destination.
+
+### Do I need IMEI or IMEI2 to check forwarding?
+
+Start with the phone number receiving the calls. If support asks for equipment details, open [Settings > General > About](https://support.apple.com/en-us/108037) and confirm which 15-digit identifier belongs to that line. You can also dial `*#06#` to display identifiers. Neither IMEI nor IMEI2 contains the forwarding number.
+
+### Will a paid blacklist report tell me who answered my calls?
+
+No. A [blacklist report](https://imeihub.net/service.php?slug=blacklist) checks for a reported equipment restriction. It cannot identify the person who answered, list alternate destinations or change how calls are routed. Ask T-Mobile to review the affected number’s forwarding rules.
+
+## Which check should I run first?
+
+Start with a test call and the line’s forwarding settings. If T-Mobile also needs you to confirm which handset you are using, compare the model with the [free IMEI lookup](https://imeihub.net/). Keep the call times for the carrier so it can investigate the routing separately.
+ARTICLE_20261216_1,
+    ],
+    [
+        'slug' => 'samsung-tab-a-imei-auto-hotspot-wifi',
+        'title' => 'No Samsung Tab A IMEI? How Auto Hotspot Gets You Online Away From Home',
+        'meta_title' => 'Samsung Tab A IMEI and Auto Hotspot on Wi-Fi Tablets',
+        'excerpt' => 'A Wi-Fi Galaxy Tab A can use a nearby phone’s data. Check the connected network and test Auto Hotspot before assuming the tablet has its own mobile plan.',
+        'date' => '2026-12-16',
+        'tag' => 'Samsung',
+        'body' => <<<'ARTICLE_20261216_2'
+You do not need a Samsung Tab A IMEI to use a phone’s hotspot. A Wi-Fi tablet can get online through a nearby Galaxy phone using Auto Hotspot on supported devices. Check the connected Wi-Fi network to see which device is providing internet access before you buy a tablet plan.
+
+**Key Takeaways**
+
+- Open **Settings > Connections > Wi-Fi** on the tablet and read the connected network name.
+- Open **Settings > About tablet** for the model number. A Wi-Fi-only tablet has no cellular IMEI.
+- Use a cellular tablet’s own 15-digit IMEI for a free model check. A paid device report cannot tell which hotspot you used.
+
+## How can I tell whether my tablet is using my phone’s data?
+
+Match the tablet’s connected network to the hotspot name on your phone. Then disconnect the tablet from that network and try loading a new page. Watch for another saved network taking over before you conclude that the tablet can connect on its own.
+
+Imagine your tablet streams music in the car every morning but stops when your partner takes their phone into a shop. Check the network name while the music still plays. An already buffered song may continue playing after the connection ends.
+
+| What you see on the tablet | What it establishes | What to check next |
+| --- | --- | --- |
+| Connected to your phone’s hotspot name | The tablet has a Wi-Fi link to the phone | Whether the phone has mobile data available |
+| Connected to a café network | The tablet has joined another Wi-Fi network | Whether a sign-in page is required |
+| A page loads with Wi-Fi off | There may be another connection | Check for a cellular plan or another tethered connection |
+| An IMEI in About tablet | The tablet has a cellular identifier | Whether a carrier has activated service |
+
+## How do I set up Auto Hotspot on a Galaxy phone and tablet?
+
+Start on the Galaxy phone that will share its connection. Sign both devices into the same Samsung account for personal use, enable Auto Hotspot on the phone and select it from the tablet’s Wi-Fi list. Availability depends on the devices and the carrier plan.
+
+- **1. Test the phone.** Switch off the phone’s Wi-Fi briefly and load a new page over mobile data. Confirm that the plan permits hotspot use.
+- **2. Find the sharing controls.** On the phone, go to Settings > Connections > Mobile Hotspot and Tethering > Mobile Hotspot. Note the network name.
+- **3. Turn on Auto Hotspot** if available. Samsung also describes a family group option in its [connected devices guide](https://www.samsung.com/us/mobile/connected-experience/).
+- **4. Join from the tablet.** Open Wi-Fi, tap the phone’s network and load a fresh page. If Auto Hotspot is missing, try an ordinary password-protected hotspot using [Samsung’s hotspot instructions](https://www.samsung.com/us/support/answer/ANS10002918/).
+
+### Which device should I check if the network appears but nothing loads?
+
+Try the same page on the phone using mobile data. If that fails too, start with the phone’s connection. If the phone works, check its tethering allowance and try another device on the same hotspot to narrow down the problem.
+
+## Frequently Asked Questions
+
+A tablet can use several different internet connections over the course of a trip. The network name shows the current Wi-Fi connection, the model number identifies the tablet variant, and the carrier account tells you which line has an allowance for sharing data.
+
+### Should I enter my phone’s IMEI when a form asks for the tablet’s IMEI?
+
+No. The phone’s IMEI identifies the phone even when it supplies all the tablet’s internet access. For a Wi-Fi tablet, look for an option that accepts its model or serial number. Ask the form provider if it requires cellular hardware.
+
+### Can I leave my Galaxy phone at home and still use Auto Hotspot?
+
+Your tablet needs to be within Wi-Fi range of the phone sharing its connection. Signing into the same Samsung account helps the devices connect when nearby. It cannot carry the phone’s hotspot signal from your home to another location.
+
+### Will a Samsung Info report show how much hotspot data I have left?
+
+No. The paid [Samsung Info report](https://imeihub.net/service.php?slug=samsung-info) concerns device details. To check remaining hotspot data, use the carrier account for the line sharing its connection. A report on the tablet cannot measure that line’s remaining allowance.
+
+### Can a cellular Galaxy Tab use a phone hotspot without a tablet plan?
+
+Yes. A cellular Galaxy Tab can join a phone’s Wi-Fi hotspot even when the tablet has no active mobile plan. To check whether the tablet also has independent service, disconnect Wi-Fi and test mobile data away from other connections.
+
+## What should I verify before buying a tablet plan?
+
+Check the exact model using [Samsung’s identifier guide](https://www.samsung.com/us/support/answer/ANS10002504/). If About tablet lists a 15-digit IMEI, compare the model with the [free IMEI checker](https://imeihub.net/) before asking a carrier about service. For a Wi-Fi-only tablet, test the phone’s hotspot wherever you plan to use it.
+ARTICLE_20261216_2,
+    ],
+    [
         'slug' => 'iphone-imei-check-cellular-update-failed',
         'title' => 'iPhone IMEI Check: Is My Phone Blacklisted After “Cellular Update Failed”?',
         'meta_title' => 'iPhone IMEI Check: Cellular Update Failed vs. a Block',
