@@ -8,6 +8,201 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'stolen-phone-nigeria-block-sim-bank-imei',
+        'title'   => 'Phone Stolen in Nigeria? Block SIM, Bank & IMEI (2026)',
+        'meta_title' => 'Phone Stolen in Nigeria? Block Your SIM, Bank USSD & IMEI (2026 Guide)',
+        'excerpt' => 'Phone stolen in Lagos or Abuja? Freeze your bank USSD, retrieve your SIM with your NIN, and get the IMEI blocked on every Nigerian network.',
+        'date'    => '2026-12-16',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_DEC16_NG_STOLEN_PHONE'
+If your phone is stolen in Nigeria, protect your money first, then your line, then the handset. In the first hour: use your bank's **emergency USSD code** (for example `*901*911#` for Access or `*966*911#` for Zenith) from another phone to freeze your account, ask your operator (**MTN, Airtel, Glo or T2mobile, formerly 9mobile**) to bar the SIM, and change your email, WhatsApp and banking app passwords from a trusted device. Then get a **police extract** that lists the phone's **IMEI**, and use it to ask your operator and the **Nigerian Communications Commission (NCC)** to block the IMEI. Under the NCC's device management framework, which took effect on **7 October 2026**, a stolen phone that has been reported, with ownership confirmed, can be refused on **every Nigerian mobile network**, not only the one your SIM was on.
+
+This guide is for people in Lagos, Abuja, Port Harcourt, Kano, Ibadan and the rest of the country. It reflects publicly available information as of **16 December 2026**. The NCC's stolen-device process is new, and the NCC has not published a detailed step-by-step reporting procedure, so confirm the current steps with your operator or the NCC consumer line before you rely on them.
+
+## Quick Answer: The First-Hour Checklist
+
+| Order | Action | Why it comes first | Where |
+|---|---|---|---|
+| 1 | Freeze bank accounts and fintech wallets | Thieves move money within minutes using USSD and SMS one-time passwords (OTPs) | Your bank's `*911#`-style code, app or call centre |
+| 2 | Bar the SIM | Stops OTPs and password-reset texts reaching the thief | Operator customer care, from another phone |
+| 3 | Lock or erase the phone remotely | Stops a factory reset and protects photos and chats | Find My (Apple) or Find My Device (Google) |
+| 4 | Change account passwords | Signs the thief out of WhatsApp, email and social media | Any trusted device |
+| 5 | Police extract that includes the IMEI | Needed for the IMEI block request and any insurance claim | The police station nearest to where it happened |
+| 6 | Request the IMEI block | Makes the handset useless on Nigerian networks | Your operator, then the NCC if needed |
+| 7 | Retrieve your number on a new SIM | Restores your bank and wallet OTPs | Operator store, with your NIN |
+
+## Why Nigeria's New Device Rules Change What a Stolen Phone Is Worth
+
+Before October 2026, barring your SIM only stopped your number. The thief could put in another SIM and keep using the handset, or sell it at Computer Village in Ikeja or a roadside stall within the day.
+
+The NCC's device management system works on the **IMEI** (International Mobile Equipment Identity), the 15-digit number each SIM slot of a phone sends to the network. Operators check each IMEI against the system. Phones that are counterfeit, use cloned IMEIs, or have been reported stolen can be refused. Nigerian tech press reported that phones already connected before 7 October 2026 were verified automatically, and that the NCC began sending alerts from the sender name **NCC-Checker** on 10 October 2026.
+
+For a theft victim, this has three effects:
+
+- **A blocked phone loses most of its value inside Nigeria.** That removes much of the reason to steal it.
+- **Buyers can check a phone before they pay**, using the NCC's `*315#` service and an independent blacklist check, so a stolen handset is harder to sell to an honest buyer.
+- **The block follows the handset, not the SIM.** Putting in a new MTN or Airtel SIM does not get around it.
+
+What the block does **not** do: it does not locate the phone, and the NCC has said its Device Checker is not a tracking tool and does not guarantee recovery. A blocked phone still works on Wi-Fi and can still be broken for parts or taken across a border. That is why the remote lock and password steps below still matter.
+
+## Step 1: Freeze Your Money
+
+In Nigeria, the most expensive part of a stolen phone is rarely the phone. It is the bank account, the fintech wallet and the USSD banking on your SIM.
+
+Most Nigerian banks run an **emergency USSD code**. You dial it from **any phone**, enter the phone number or account number linked to your account, and follow the prompts to block transactions. The codes below are the ones listed most consistently across Nigerian banking guides:
+
+| Bank | Emergency block code (dial from any phone) |
+|---|---|
+| Access Bank | `*901*911#` |
+| Zenith Bank | `*966*911#` |
+| First Bank | `*894*911#` |
+| Fidelity Bank | `*770*911#` |
+
+**Important:** banks change their codes, and published lists disagree for several banks, including UBA, GTBank, Union, Sterling and Wema. Confirm your bank's code on its official website or app, and if you are not sure, call the customer care number printed on your debit card. Some banks ask for a PIN or extra verification before they confirm a block.
+
+For **fintech apps** (OPay, Moniepoint, PalmPay, Kuda and others), log in from another device and freeze the account or cards in the app, or contact in-app support or the provider's official customer care line. Do not search for a "customer care number" on social media; fake support accounts target exactly this moment.
+
+After the freeze:
+
+- Ask the bank to **block your debit cards** too, if the cards were in your phone case or bag.
+- Ask the bank to **stop transactions on the old SIM**, and to update your phone number only after you have recovered your line on a new SIM.
+- Check your statement for transfers made after the theft, and report them to the bank in writing straight away.
+
+## Step 2: Bar Your SIM
+
+Call your operator's customer care line from another phone and ask them to **bar (suspend) the line** because the phone was stolen. You will be asked identity questions, which may include your NIN, recent recharges or frequently called numbers. Ask for a **reference number** and write it down.
+
+Barring the SIM stops the thief from receiving your OTPs and from resetting your WhatsApp, email or bank logins with SMS codes. It does **not** block the handset. That comes later.
+
+## Step 3: Lock or Erase the Phone Remotely
+
+| Platform | Where | What to do |
+|---|---|---|
+| iPhone | icloud.com/find on another device | Mark as lost, show a contact number on the lock screen, and erase it if you will not get it back |
+| Android | google.com/android/find | Secure the device, sign out of your Google account, and erase it if needed |
+| Samsung | Samsung Find (smartthingsfind.samsung.com) | Lock the screen and block Samsung Pay |
+| Xiaomi, Tecno, Infinix, itel | Brand account sites, where available | Lock or erase; then rely on Google's tool if the brand has none |
+
+On an iPhone, **do not remove the phone from your Apple Account** after erasing it. Keeping it listed keeps **Activation Lock** on, so the thief cannot set the phone up as new. On Android, **Factory Reset Protection** similarly asks for your Google account after a reset.
+
+## Step 4: Change Your Passwords
+
+From a trusted device, change passwords and log out of all sessions for:
+
+- **WhatsApp:** reinstall it on a new phone with your recovered number to sign the old phone out. If you cannot do that yet, email WhatsApp support from the app's "Contact us" page and ask them to deactivate the account.
+- **Email** (Gmail, Outlook, Yahoo), because email resets everything else.
+- **Facebook, Instagram, X, TikTok and Telegram.**
+- **Banking and fintech apps**, once your accounts are frozen.
+
+Warn your contacts that anyone messaging from your number may be a scammer asking for money.
+
+## Step 5: Find Your IMEI Without the Phone
+
+You need the IMEI for the police extract and the block request. A dual-SIM phone has **two IMEIs**, and an eSIM can have its own. Report all of them, because blocking IMEI 1 does nothing to IMEI 2.
+
+| Where to look | Apple iPhone | Android (Samsung, Tecno, Infinix, itel, Xiaomi, etc.) |
+|---|---|---|
+| Original box label | Yes, IMEI and serial | Yes, usually both IMEIs |
+| Purchase receipt or warranty card | Often printed by Nigerian dealers | Often printed |
+| Online account | account.apple.com, Devices section | Google account, Security, Your devices (shows the model; some brands also show the IMEI) |
+| Brand account | Not applicable | Samsung Find, brand cloud accounts |
+| A saved screenshot | `*#06#` screenshot, if you saved one | Same |
+| Your operator | May be able to see the IMEI last used with your SIM | Same |
+
+From now on, keep a photo of the box label and a screenshot of `*#06#` in your email or cloud storage for every phone you own.
+
+## Step 6: Get a Police Extract
+
+Go to the police station nearest to where the theft happened and ask for a **police extract** (the written report of the theft). Bring:
+
+- A valid ID (NIN slip or card, driver's licence, voter's card or international passport).
+- The phone's make, model, colour and **every IMEI**.
+- Your purchase receipt or box, if you have them.
+- Time, place and a short description of what happened.
+
+Check that the IMEIs on the extract are correct, digit by digit. A single wrong digit can block someone else's phone or leave yours active. Police officers should not charge for a report; if you are asked for money, you can raise it with the station's officer in charge or with the Police Complaint Response Unit.
+
+## Step 7: Ask for the IMEI Block
+
+With your police extract, proof of ownership and IMEI numbers, ask your operator to report the handset as stolen and block the IMEI. If the operator cannot help, contact the **NCC consumer affairs** team through its toll-free line (**622**) or the channels listed on ncc.gov.ng, and quote your operator reference number.
+
+| What you provide | Why it matters |
+|---|---|
+| Police extract | Proves a theft was reported |
+| Proof of ownership (receipt, box with matching IMEI, warranty card) | Lets the NCC confirm you are the owner before blocking |
+| Every IMEI of the phone | Blocking only one slot leaves the other usable |
+| Your NIN and the phone number used in it | Links the request to your identity and line |
+
+The NCC has said that a stolen device can be blocked across all Nigerian networks once the theft is reported and **ownership is verified**. Processing times have not been published, so keep your reference numbers and follow up.
+
+**If you recover the phone later**, take the police extract and proof of ownership back to your operator and ask for the block to be lifted. Do not try to change the IMEI yourself or pay someone to "clean" it; altering an IMEI is illegal and can leave the phone permanently refused.
+
+## Step 8: Get Your Number Back on a New SIM
+
+Visit an **official store or authorised dealer** of your operator and ask for a **SIM replacement (SIM swap)**. Operators generally require your **NIN** (or Virtual NIN) for verification, plus the identity questions mentioned above, and may charge a small fee. Requirements vary by operator and change from time to time, so confirm them first.
+
+Once your number works again:
+
+- Reinstall WhatsApp and your banking apps on the new phone.
+- Ask your bank to **unfreeze** your account and re-register USSD banking on the new SIM.
+- Turn on two-step verification in WhatsApp and set a SIM PIN so a future thief cannot use your SIM in another phone.
+
+## Avoid the Scams That Follow a Theft
+
+Victims are targeted again within days. Watch for:
+
+- **Fake "NCC registration" or "IMEI unblock" websites.** The NCC issued a consumer alert in November 2026 about fake device registration sites. The official check is `*315#` or the NCC's own website; no agent needs your bank PIN.
+- **"Phone tracker" sellers** who promise to locate your phone by IMEI for a fee. Operators and the police can work with IMEI data; private individuals offering this are almost always scams.
+- **Calls claiming your phone was found**, asking for a "release fee" or your Apple or Google password. Never share account passwords or verification codes.
+
+## Buying a Replacement: Don't Buy Someone Else's Stolen Phone
+
+If you are replacing the phone with a used one from Computer Village, Banex Plaza or an online seller, check it before you pay:
+
+1. Dial `*#06#` on the phone and make sure the IMEI on screen matches the box and the SIM tray (iPhone) or the label.
+2. Dial `*315#` (or use the NCC Device Checker online) to check the phone's status in Nigeria.
+3. Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether the IMEI has been reported lost or stolen in other countries, which matters for "London-used" and other imported phones.
+4. Run a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the brand and model match what the seller says.
+5. On an iPhone, confirm Find My is off and the phone shows the setup screen, not a lock screen, after a reset.
+
+| Check | What it tells you | Cost |
+|---|---|---|
+| `*#06#` on the phone | The IMEI the phone reports, to compare with box and tray | Free |
+| NCC `*315#` | Status in the Nigerian device system | Free |
+| [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) | Brand and model identity | Free |
+| [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) | Lost or stolen reports in the global blacklist database | Paid |
+
+## Frequently Asked Questions
+
+**Q: Can the NCC track my stolen phone?**
+A: No. The NCC's Device Checker is not a tracking tool. It can block a reported phone from Nigerian networks, but it does not show where the phone is. Use Find My or Find My Device for location.
+
+**Q: Does barring my SIM block the phone?**
+A: No. Barring the SIM only stops your number. The thief can insert another SIM unless the **IMEI** is blocked as well.
+
+**Q: My dual-SIM phone has two IMEIs. Which one do I report?**
+A: Both. Each SIM slot has its own IMEI, and each one must be blocked.
+
+**Q: I do not have the box or receipt. Can I still report the theft?**
+A: Yes, you can still get a police extract and bar your SIM. To block the IMEI, the NCC verifies ownership, so gather whatever you can: your Apple or Google account device list, bank or transfer records from the purchase, or an old `*#06#` screenshot. Ask your operator whether it can see the IMEI last used with your SIM.
+
+**Q: Will a blocked phone still work in Ghana or Benin?**
+A: Possibly. The NCC block applies to Nigerian networks. A blacklist report can reach other countries through the GSMA database only where operators share and check it, so it is not guaranteed.
+
+**Q: Can someone unblock my phone by changing its IMEI?**
+A: Changing an IMEI is illegal in Nigeria, and the NCC's system is designed to detect cloned and invalid IMEIs. Keep your Apple or Google lock on as a second layer of protection.
+
+## Bottom Line
+
+Act in this order: **money, SIM, phone, passwords, police, IMEI block, new SIM.** The NCC's 2026 device rules mean a reported stolen phone can now be refused on MTN, Airtel, Glo and T2mobile alike, but only if you report every IMEI with a police extract and proof of ownership.
+
+Two minutes now can save you later:
+
+- Save a screenshot of `*#06#` and a photo of your phone's box label in your email today.
+- Before you buy any used phone, run a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) and a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) so you never pay for someone else's stolen handset.
+ARTICLE_DEC16_NG_STOLEN_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
