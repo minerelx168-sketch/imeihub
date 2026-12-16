@@ -28,7 +28,7 @@ jobs:
       - name: Publish and verify new article URLs through protected service
         uses: appleboy/ssh-action@v1.2.0
         with:
-          host: 34.21.151.235
+          host: 34.126.168.157
           username: gha-article-deploy
           key: ${{ secrets.IMEIHUB_DEPLOY_KEY }}
           fingerprint: SHA256:cW2OgKsVMq4g39d8+25lGmWZY8FmbU48GH7cyWMFcbU
