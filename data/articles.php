@@ -8,6 +8,202 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'stolen-phone-ghana-block-sim-momo-imei',
+        'title'   => 'Phone Stolen in Ghana? Block SIM, MoMo & IMEI (2026)',
+        'meta_title' => 'Phone Stolen in Ghana? Block Your SIM, MoMo Wallet & IMEI (2026 Guide)',
+        'excerpt' => 'Phone stolen in Accra or Kumasi? Lock your MoMo wallet, bar the SIM, recover your number with your Ghana Card and get the IMEI blocked.',
+        'date'    => '2026-12-17',
+        'tag'     => 'Guide',
+        'body'    => <<<'ARTICLE_DEC17_GH_STOLEN_PHONE'
+If your phone is stolen in Ghana, protect your money first, then your line, then the handset. In the first hour, call your network's customer care from another phone (**100** from a line on the same network, or the operator's official number) to **bar the SIM and suspend your mobile money wallet** (MTN MoMo, Telecel Cash or AT Money). Then change your email, WhatsApp and banking app passwords from a trusted device. After that, get a **police report that lists the phone's IMEI**. Use it to ask your operator to block the handset, and, once the National Communications Authority's (**NCA**) new **Central Equipment Identity Register (CEIR)** is fully running, to have it refused on **every Ghanaian network**.
+
+This guide is for people in Accra, Kumasi, Tamale, Takoradi, Cape Coast and the rest of Ghana. It reflects publicly available information as of **17 December 2026**. Ghana's stolen-device blocking is being rolled out alongside the new SIM registration exercise. The NCA has not yet published a step-by-step public procedure for reporting a stolen IMEI, so confirm the current steps with your operator or the NCA before you rely on them.
+
+## Quick Answer: The First-Hour Checklist
+
+| Order | Action | Why it comes first | Where |
+|---|---|---|---|
+| 1 | Suspend your MoMo / Telecel Cash / AT Money wallet | Thieves try to empty wallets within minutes, often using SIM-based PIN resets | Operator customer care, from another phone |
+| 2 | Bar the SIM | Stops one-time passwords (OTPs) and reset texts from reaching the thief | Same call, or your operator's self-service channel |
+| 3 | Freeze bank apps and cards | Bank OTPs often go to the same number | Your bank's official customer care number (on your card) |
+| 4 | Lock or erase the phone remotely | Stops a factory reset and protects photos and chats | Find My (Apple) or Find My Device (Google) |
+| 5 | Change account passwords | Signs the thief out of WhatsApp, email and social media | Any trusted device |
+| 6 | Police report that includes the IMEI | Needed for the handset block, wallet disputes and insurance | The police station nearest to where it happened |
+| 7 | Request the IMEI block | Makes the handset harder to use or sell in Ghana | Your operator, and the NCA once CEIR reporting opens |
+| 8 | Recover your number on a new SIM | Restores your MoMo and bank OTPs | Operator service centre, with your **Ghana Card** |
+
+## Why Ghana's New Device Register Matters to Theft Victims
+
+Until now, barring your SIM in Ghana only stopped your **number**. The thief could insert another MTN, Telecel or AT SIM and keep using the handset, or sell it at Circle, Kantamanto or a roadside stall the same day.
+
+The **CEIR** is a national database that identifies phones by their **IMEI** (International Mobile Equipment Identity), the 15-digit number each SIM slot sends to the network. Ghanaian press reported in 2026 that the NCA and the Ministry of Communication, Digital Technology and Innovations are building it into the new national SIM and device registration platform. The legal framework, the **National Identity Register (Amendment) Regulations, 2026 (L.I. 2523)**, was reported to have come into force on **9 June 2026**. NCA Director-General **Edmund Fianko** has said the system will join the device registers of all mobile network operators into one national database, so that a phone blocked on one network cannot simply be used on another.
+
+For a theft victim, a working CEIR has three effects:
+
+- **A blocked phone loses most of its resale value in Ghana**, which removes much of the reason to steal it.
+- **Buyers can check a phone before they pay**, so a stolen handset is harder to sell to an honest buyer.
+- **The block follows the handset, not the SIM.** Inserting a new SIM does not get around it.
+
+What a block does **not** do: it does not locate the phone. A blocked phone still works on Wi-Fi, can still be stripped for parts, and can be carried across the border to Togo, Côte d'Ivoire or Burkina Faso, where Ghana's register does not apply. That is why the remote lock and password steps below still matter.
+
+**Status check:** at the time of writing, we have not found an official NCA notice confirming that public stolen-IMEI reporting through the CEIR is fully live. Until it is, your operator and the police are your main channels, and you should keep your police report and reference numbers so your IMEI can be added as soon as reporting opens.
+
+## Step 1: Lock Your Mobile Money First
+
+In Ghana, the most expensive part of a stolen phone is usually the **mobile money wallet**, not the phone.
+
+1. **Call customer care from another phone**, using a line on the same network where possible (**100** is the customer care short code on the main networks; confirm the current number on your operator's official website or app).
+2. Say clearly: *"My phone was stolen. Please bar my SIM and suspend my mobile money wallet."*
+3. **Write down the date, time, the agent's name and the reference number.** If money disappears later, this record is your evidence that you reported it.
+4. If you have already lost money, report it as fraud immediately. MTN's mobile money unit (MobileMoney Ltd) has publicly urged customers to report MoMo fraud on **419**. For other networks, use the official fraud channel listed on the operator's website.
+
+| Network | Mobile money service | What to ask for |
+|---|---|---|
+| MTN Ghana | MTN MoMo | SIM bar + wallet suspension + PIN reset on the new SIM |
+| Telecel Ghana (formerly Vodafone Ghana) | Telecel Cash | SIM bar + wallet suspension + PIN reset on the new SIM |
+| AT Ghana (formerly AirtelTigo) | AT Money | SIM bar + wallet suspension + PIN reset on the new SIM |
+
+**Important:** an operator is responsible for blocking your wallet after you report the loss, but you may remain responsible for transactions that happened **before** the block. Speed matters. Victims have also reported being asked for a court order before funds are traced or reversed, so keep every reference number and your police report.
+
+**Do not** search Facebook or TikTok for a "MoMo customer care number". Fake support accounts target people at exactly this moment. Never share your PIN or an OTP with anyone who calls you, even if they say they are from your network or the police.
+
+## Step 2: Freeze Bank Apps and Cards
+
+If your bank app, Ghana.gov payments or card OTPs go to the stolen number:
+
+- Call the customer care number printed on your debit card, or use the bank's official website, and ask for the card and mobile banking to be blocked.
+- If you can log in on another device, freeze the card in the app and sign out of other sessions.
+- Ask the bank to move OTPs to email or another number until your SIM is replaced.
+
+## Step 3: Lock or Erase the Phone Remotely
+
+| Phone | Where to go | What to do |
+|---|---|---|
+| iPhone | icloud.com/find or the Find My app on another Apple device | Turn on **Lost Mode**, add a contact number, and erase only when you have given up on recovery |
+| Android (Samsung, Tecno, Infinix, itel and others) | google.com/android/find | **Secure device**, add a message, and erase if needed |
+| Samsung | Samsung Find (smartthingsfind.samsung.com) | Lock the screen and block Samsung Pay / Wallet |
+
+Do **not** remove the phone from your Apple or Google account. The **Activation Lock** or **Factory Reset Protection** tied to your account is what stops a thief from setting the phone up as new, even after a reset.
+
+## Step 4: Change Your Passwords and Sign Out Other Sessions
+
+From a trusted device:
+
+- **Google / Apple ID:** change the password and remove the stolen phone from trusted devices only after the remote lock is in place.
+- **WhatsApp:** reinstall on your new SIM as soon as possible, which logs the old phone out. Until then, email support@whatsapp.com with the subject "Lost/Stolen: Deactivate my account" and your number in international format (+233...).
+- **Email, Facebook, Instagram, TikTok, X:** change passwords and use "log out of all sessions".
+- Warn family and friends that **any message asking for urgent MoMo transfers from your number is fake**. The "urgent favour" scam is common in Ghana after a phone theft.
+
+## Step 5: Get a Police Report With Your IMEI
+
+Go to the police station nearest to where the phone was stolen and file a report. In an emergency, call **191** or **112**.
+
+Make sure the report includes:
+
+- Your full name and **Ghana Card number**
+- Brand, model and colour of the phone
+- **Every IMEI** (dual-SIM phones have two, sometimes labelled IMEI and IMEI2)
+- Your phone number(s) and network(s)
+- Date, time and place of the theft
+
+If the theft involved fraud on your accounts or social media, you can also report it to the **Cyber Security Authority (CSA)**, whose incident reporting point accepts calls and texts on **292**, and to the Ghana Police Service **Cybercrime Unit**.
+
+## Step 6: Find Your IMEI Without the Phone
+
+You need the IMEI for the police report and the block request. If you never saved it:
+
+| Source | Where to find the IMEI |
+|---|---|
+| Phone box | Sticker on the side or back of the box |
+| Purchase receipt or invoice | Shops in Accra and Kumasi often print the IMEI on the receipt |
+| Apple | appleid.apple.com → Devices → select the phone |
+| Google / Android | google.com/android/find → click the info icon next to the device name |
+| Samsung | Samsung account → Devices |
+| Your operator | Ask whether it can see the IMEI last used with your SIM (often only shared with police) |
+| Old screenshot | A saved screenshot of `*#06#` |
+
+Once you have it, you can confirm the IMEI is valid and matches the right model with a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check).
+
+## Step 7: Request the IMEI Block
+
+1. **Take your police report to your operator's service centre** (MTN, Telecel or AT) with your **Ghana Card** and proof of ownership: a receipt, the box, or a screenshot of your Apple or Google account device list.
+2. **Ask the operator to block every IMEI** on the police report and to give you a written reference number.
+3. **Ask whether the block is shared across networks through the NCA's CEIR.** If the operator says reporting through the CEIR is not yet open, ask it to record your report so the IMEI can be added when it is, and keep the reference.
+4. **Follow up with the NCA** through its official consumer complaints channels on nca.org.gh if your operator cannot process the request.
+
+**Dual-SIM phones:** report **both** IMEIs. A phone with only IMEI 1 blocked may still connect using the second slot.
+
+**If you find the phone later:** take the police report and your ID back to the operator to have the block lifted. Keep the reference numbers, because ownership is checked before an IMEI is unblocked.
+
+## Step 8: Get Your Number Back on a New SIM
+
+Your number is the key to your MoMo wallet and bank OTPs, so recover it quickly:
+
+- Visit an **MTN, Telecel or AT service centre** with your **Ghana Card**. SIM replacement is linked to the Ghana Card registered on the number.
+- Some operators now offer **self-service SIM replacement and MoMo PIN reset**; MTN Ghana has encouraged customers to use its self-service channels to avoid office queues. Use only the official app or website.
+- Once the new SIM is active, **reset your mobile money PIN** and check your wallet's recent transactions.
+- If your SIM was registered under someone else's Ghana Card, the replacement must be requested by that person. Under the new registration rules, it is a good time to move the number into your own name.
+
+## How the Process Compares to Neighbouring Countries
+
+| Country | Who blocks a stolen IMEI | Cross-network block | Status (Dec 2026) |
+|---|---|---|---|
+| **Ghana** | Operator + NCA (CEIR) | Planned across all networks | CEIR being rolled out with new SIM registration |
+| Nigeria | Operator + NCC | Yes, across all networks | Device framework in effect since 7 Oct 2026 |
+| Togo | Operator + regulator (ARCEP) | Varies | Check with your operator |
+| Kenya | Operator + Communications Authority | Yes, via the device register | In operation |
+
+## Buying a Used Phone in Ghana? Check It First
+
+The same register that protects you also protects the next buyer. Before you pay for a used phone at Circle, Kantamanto, Adum or online:
+
+1. Dial `*#06#` on the phone and compare the IMEI with the box, the SIM tray and the settings menu.
+2. Run a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the brand and model match what the seller says.
+3. Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see whether the IMEI has been reported lost or stolen in other countries. This matters for "UK-used" and other imported phones.
+4. For iPhones, confirm the seller has signed out of iCloud with an [iCloud status check](https://imeihub.net/service.php?slug=apple-icloud-status). For Samsung, use a [Samsung info check](https://imeihub.net/service.php?slug=samsung-info).
+5. Ask for a receipt with the seller's name, the IMEI and their Ghana Card number.
+
+| Check | What it tells you | Cost |
+|---|---|---|
+| `*#06#` on the phone | The IMEI the phone reports, to compare with box and tray | Free |
+| [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) | Brand and model identity | Free |
+| [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) | Lost or stolen reports in the global blacklist database | Paid |
+| [iCloud Status Check](https://imeihub.net/service.php?slug=apple-icloud-status) | Whether Find My / Activation Lock is still on | Paid |
+
+## Frequently Asked Questions
+
+**Q: Can the NCA or my network track my stolen phone?**
+A: Do not expect it. The CEIR is designed to block devices, not to locate them for the public. Use Find My or Find My Device for location, and leave recovery to the police.
+
+**Q: Does barring my SIM block the phone?**
+A: No. Barring the SIM only stops your number and wallet. The thief can insert another SIM unless the **IMEI** is blocked as well.
+
+**Q: My dual-SIM phone has two IMEIs. Which one do I report?**
+A: Both. Each SIM slot has its own IMEI, and each one must be blocked.
+
+**Q: Will I get back money stolen from my MoMo wallet?**
+A: It depends on how fast you reported and where the money went. Report it at once, keep the reference numbers and your police report, and follow up in writing. If the operator does not resolve it, you can escalate to the NCA's consumer complaints channel and, for mobile money, to the **Bank of Ghana**, which regulates electronic money issuers.
+
+**Q: I do not have the box or receipt. Can I still report the theft?**
+A: Yes. You can still bar the SIM, suspend the wallet and get a police report. For the IMEI block, gather whatever proof you can: your Apple or Google account device list, a MoMo or bank record of the purchase, or an old `*#06#` screenshot.
+
+**Q: Will a blocked phone still work in Togo or Côte d'Ivoire?**
+A: Possibly. Ghana's register applies to Ghanaian networks. A report can reach other countries through the GSMA blacklist only where operators share and check it, so cross-border blocking is not guaranteed.
+
+**Q: Can someone unblock my phone by changing its IMEI?**
+A: Changing an IMEI is illegal in Ghana, and registers like the CEIR are designed to detect cloned and invalid IMEIs. Keep your Apple or Google lock on as a second layer of protection.
+
+## Bottom Line
+
+Act in this order: **wallet, SIM, bank, phone, passwords, police, IMEI block, new SIM.** Ghana's new CEIR means a reported stolen phone should soon be refused on MTN, Telecel and AT alike, but only if you report every IMEI with a police report and proof of ownership.
+
+Two minutes now can save you later:
+
+- Save a screenshot of `*#06#` and a photo of your phone's box label in your email today.
+- Before you buy any used phone, run a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) and a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) so you never pay for someone else's stolen handset.
+ARTICLE_DEC17_GH_STOLEN_PHONE,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
