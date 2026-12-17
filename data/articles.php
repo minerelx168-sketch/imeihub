@@ -8,6 +8,136 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'iphone-serial-number-check-apple-watch-pairing',
+        'title' => 'Can an iPhone Serial Number Check Tell Me Which Apple Watch Will Pair?',
+        'meta_title' => 'iPhone Serial Number Check vs. Apple Watch Pairing',
+        'excerpt' => 'Compare iPhone, iOS, Apple Watch and watchOS before buying. See why a Series 10 listing can mislead an iPhone XS owner and what to ask the seller.',
+        'date' => '2026-12-17',
+        'tag' => 'Apple',
+        'body' => <<<'ARTICLE_20261217_1'
+An iPhone serial number check cannot tell you whether a used Apple Watch will pair. You need four details: the iPhone model, its iOS version, the watch model and its installed watchOS version. A watch that worked with your phone model at launch may now require newer software.
+
+**Key Takeaways**
+
+- On each device, open **Settings > General > About**. Record the model and software version, not the entire screen.
+- Check the requirements for the software on the watch before relying on the minimums in a product listing.
+- A 15-digit iPhone IMEI can help identify the phone. It cannot reveal the watch’s software or release the seller’s Activation Lock.
+
+## Why might two Series 10 watches give an iPhone XS owner different answers?
+
+Apple lists the iPhone XS running iOS 18 as the starting point for Apple Watch Series 10 with watchOS 11. A Series 10 already running watchOS 27 is a different proposition: the iPhone XS falls outside the phone requirements for that software.
+
+Compare [Apple’s compatibility table](https://support.apple.com/en-us/118490) with its [watchOS update requirements](https://support.apple.com/en-us/108926). The first tells you where a generation started. The second helps you spot a software mismatch that the case engraving cannot show.
+
+| What the seller confirms | Your phone | What to do |
+| --- | --- | --- |
+| Series 10, watchOS 11 | iPhone XS, iOS 18 | Meets the listed minimums. Try setup before paying. |
+| Series 10, watchOS 27 | iPhone XS, iOS 18 | Rule out this pairing. A serial lookup cannot change the software requirement. |
+| Series 10, version unknown | iPhone XS, iOS 18 | Ask for the software version while the watch is still set up. |
+| SE 3, watchOS 26 | iPhone XS, iOS 18 | The SE 3 already requires a newer iPhone at setup. |
+
+## What should I ask the seller to show before the watch is erased?
+
+Ask for the model name and software version from the watch’s About screen while the seller can still open Settings. Then have the seller unpair it and remove Activation Lock. Make sure you can begin setup with your own iPhone before completing the sale.
+
+- **1. Check your iPhone.** Open Settings > General > About and note Model Name and iOS Version. [Apple’s identifier guide](https://support.apple.com/en-us/108037) shows where the separate serial number and IMEI appear.
+- **2. Check the watch.** Ask the seller to open [General > About on Apple Watch](https://support.apple.com/guide/watch/get-information-about-apple-watch-apdac6807516/26/watchos/26). A cropped photo showing just the model and software version is enough for the comparison.
+- **3. Resolve an unclear listing.** On the seller’s paired iPhone, open Watch > My Watch > General > About. Tap Model Number to reveal the A-number and match it to [Apple’s watch identification list](https://support.apple.com/en-us/108056).
+- **4. Test the handoff.** Follow [Apple’s used watch checklist](https://support.apple.com/en-gb/102542). If setup requests an update, check its requirements before continuing. If it asks for the previous owner’s Apple Account, the seller still has work to do.
+
+A useful message to send: “I have an iPhone XS on iOS 18. Could you tell me the watch model and software version before you unpair it? Please leave the serial number out.”
+
+## Frequently Asked Questions
+
+An iPhone and a watch can meet the published hardware requirements and still stop at different points in setup. An update prompt calls for a software check. A request for someone else’s Apple Account calls for action by the previous owner.
+
+### Can I use the serial number on the watch box instead?
+
+A serial number on a box cannot show which watchOS version the owner installed after purchase. Ask to see the version on the watch itself. If it has already been erased, arrange a pairing test with your iPhone.
+
+### Does resetting an Apple Watch remove Activation Lock?
+
+Erasing the watch itself can leave Activation Lock in place. The previous owner should unpair it properly or remove it from their account using Apple’s instructions. A clean iPhone IMEI result says nothing about that separate watch.
+
+### Why is my iPhone asking me to update during pairing?
+
+Apple’s [setup guide](https://support.apple.com/en-us/109015) explains that setup can require a software update. Note which device the prompt names, then check whether your phone can install the required iOS release before assuming the watch itself needs a hardware repair.
+
+### Will a paid Apple IMEI report give me a pairing verdict?
+
+No. [Apple Check Basic](https://imeihub.net/service.php?slug=apple-basic) is a paid option for comparing reported phone details such as model, storage and color. It does not inspect a nearby watch, read its software version or perform a pairing test with your iPhone.
+
+## Which check should I run first?
+
+If you know your iPhone model, go straight to the watch’s software version. If the phone listing is unclear, use the [free IMEI model check](https://imeihub.net/service.php?slug=free-imei-check) to narrow it down, then compare both About screens and finish with a pairing test on your own phone.
+ARTICLE_20261217_1,
+    ],
+    [
+        'slug' => 'imei-checker-online-pixel-tap-to-pay',
+        'title' => 'Can an IMEI Checker Online Tell Why a Pixel Won’t Tap to Pay?',
+        'meta_title' => 'Pixel Tap to Pay: What an IMEI Checker Online Can Tell',
+        'excerpt' => 'A Pixel model match cannot test NFC. Follow the reader response, Google Wallet setup and card status to find the next step when tap to pay fails.',
+        'date' => '2026-12-17',
+        'tag' => 'Android',
+        'body' => <<<'ARTICLE_20261217_2'
+An IMEI checker online can identify your Pixel model, but it cannot test the NFC antenna or tell you why a card was declined. Start with what happened at the reader. No response, a retry message and a check mark on the phone each point to different next steps.
+
+**Key Takeaways**
+
+- Open **Settings > Connected devices > Connection preferences > NFC** to check whether NFC is on.
+- In Google Wallet, tap your profile picture and open **Payment setup** to see what still needs attention.
+- Use the 15-digit IMEI under **Settings > About phone** only for a model lookup. Neither a free model check nor a paid device report verifies a card.
+
+## What did the payment reader do when you tapped your Pixel?
+
+If nothing happened, check NFC and phone placement first. If the reader asked you to try again, look for interference. If your Pixel showed a check mark but the cashier reported a failure, confirm the sale status with the merchant before trying another payment.
+
+| What you noticed | First thing to check | What the observation cannot prove |
+| --- | --- | --- |
+| No response at all | NFC switch, unlocked screen and phone position | That the bank declined the card |
+| Reader says to try again | Thick case, movement or distance from reader | That the Pixel needs repair |
+| Phone shows a check mark but sale fails | Merchant terminal and card acceptance | That the merchant received payment |
+| One card works and another fails | Setup and support for the second card | That every card from that bank is eligible |
+
+**Example:** You pay successfully with one card at a grocery store. At the same reader, a second card in Wallet shows “Finish setup.” The first transaction is useful evidence that the phone can communicate with that terminal. Complete verification for the second card before investigating the phone’s hardware.
+
+Google’s [tap to pay troubleshooting guide](https://support.google.com/wallet/answer/12200245?hl=en) covers reader errors and the case where the check mark and cashier disagree. If the merchant cannot complete the sale with that card, ask the issuer whether the card has a restriction.
+
+## How do I check the NFC switch, payment app and card separately?
+
+Turn on NFC, confirm which app handles contactless payments and check the card inside that app. These settings answer different questions. Turning on the radio does not choose a wallet, and choosing Google Wallet does not finish a bank’s verification process for a new card.
+
+- **1. Find the switch.** Open Settings > Connected devices > Connection preferences > NFC. Turn on Use NFC. If the option is absent, check the exact model against [Google’s Pixel payment instructions](https://support.google.com/pixelphone/answer/3470787?hl=en).
+- **2. Check the default app.** Under NFC, open Contactless payments > Payment default. Choose Google Wallet if that is the app you intend to use.
+- **3. Review the card.** In Wallet, open your profile picture > Payment setup. Check for a required screen lock, incomplete verification or an unsupported payment method.
+- **4. Remove physical interference.** Take the phone out of a wallet case containing other contactless cards. At your next intended purchase, unlock the phone and hold it steady near the contactless symbol.
+
+## Frequently Asked Questions
+
+The Pixel’s cellular identity and its payment setup are separate. An IMEI helps identify the handset for a mobile network. For tap to pay, the useful evidence comes from the NFC settings, the selected wallet, the card issuer and the merchant’s reader.
+
+### Does it matter whether I check IMEI 1 or IMEI 2 for Google Wallet?
+
+Neither IMEI selects the payment card or controls NFC. [Google’s Pixel identifier guide](https://support.google.com/pixelphone/answer/10402530?hl=en) explains why a carrier may request IMEI 1, IMEI 2 or an EID for SIM setup. Those identifiers do not belong in a payment verification prompt.
+
+### Can I use tap to pay if the NFC setting is missing?
+
+Google says contactless payment requires NFC. Search Settings for NFC and confirm the phone model if the menu looks different. If the device lacks NFC hardware, installing another wallet app or buying an IMEI report cannot add it.
+
+### Why does my Pixel react to a card inside its own case?
+
+An NFC chip in a physical payment card can sit close enough to the phone for repeated readings. Remove the cards or the entire case and see whether the unexpected reactions stop before changing your default payment app.
+
+### Does a clean blacklist report mean my bank will accept this phone?
+
+No. A blacklist report concerns the device’s reported network status. It does not approve a card for mobile payments, check whether your issuer supports that card in your country or confirm that the merchant accepts it.
+
+## When is a Pixel IMEI lookup worth doing?
+
+Use a [free model lookup](https://imeihub.net/service.php?slug=free-imei-check) if you are unsure which Pixel you have. The paid [Google Pixel Info report](https://imeihub.net/service.php?slug=pixel-info) can help compare device details with a seller’s listing. If the model already matches, follow the reader symptoms instead of buying another report.
+ARTICLE_20261217_2,
+    ],
+    [
         'slug' => 't-mobile-imei-check-calls-forwarded-another-number',
         'title' => 'T-Mobile IMEI Check Passed. Why Do Calls Go to Another Number?',
         'meta_title' => 'T-Mobile IMEI Check vs. Call Forwarding on iPhone',
