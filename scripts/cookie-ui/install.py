@@ -13,16 +13,19 @@ BANNER = r"""  const banner = document.createElement('aside');
   banner.innerHTML = `
     <style>
       #ih-cookies {
-        --gutter: clamp(14px, 3vw, 48px);
+        --gap: clamp(12px, 2vw, 24px);
+        --gutter: clamp(14px, 2vw, 28px);
+        --base: calc(var(--gap) + env(safe-area-inset-bottom, 0px));
         --chat: 0px;
-        position: fixed; z-index: 9999; bottom: 0; left: 0; right: 0;
-        width: 100%; max-width: none; margin: 0; max-height: 90vh;
-        max-height: calc(100dvh - env(safe-area-inset-top, 0px) - 12px);
+        position: fixed; z-index: 9999; bottom: var(--base);
+        left: calc(var(--gap) + env(safe-area-inset-left, 0px));
+        right: calc(var(--gap) + env(safe-area-inset-right, 0px));
+        width: auto; max-width: none; margin: 0; max-height: 86vh;
+        max-height: calc(100dvh - var(--base) - env(safe-area-inset-top, 0px) - 12px);
         overflow-y: auto; overscroll-behavior: contain;
-        padding: 8px calc(var(--gutter) + env(safe-area-inset-right, 0px))
-          calc(14px + env(safe-area-inset-bottom, 0px))
-          calc(var(--gutter) + env(safe-area-inset-left, 0px));
-        background: #fff; border-top: 1px solid #dce1ef; box-shadow: 0 -6px 26px #11183d12;
+        padding: 8px var(--gutter) 14px;
+        background: #fff; border: 1px solid #dce1ef; border-radius: 18px;
+        box-shadow: 0 12px 44px #11183d24, 0 2px 6px #11183d0a;
         font: 400 .875rem/1.5 var(--font, system-ui, sans-serif);
         color: #475569; overflow-wrap: anywhere; text-align: left;
       }
@@ -49,14 +52,14 @@ BANNER = r"""  const banner = document.createElement('aside');
         #ih-cookies .ih-cookie-accept:enabled:hover { background: #3730a3; color: #fff }
       }
       body:has(#ih-cookies) #illustrative-activity { display: none }
-      body:has(#tidio-chat-iframe) #ih-cookies { --chat: 84px }
+      body:has(#tidio-chat-iframe) #ih-cookies { --chat: 72px }
       #ih-cookies .ih-cookie-actions, #ih-cookies [role=status] { margin-right: var(--chat) }
       @media (min-width: 52em) {
         #ih-cookies {
           display: grid; align-items: center; gap: 4px 16px;
           grid-template-columns: 42px minmax(0, 1fr) 16rem 44px;
-          padding-top: 18px; padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
-          padding-right: calc(var(--gutter) + var(--chat) + env(safe-area-inset-right, 0px));
+          padding-top: 18px; padding-bottom: 18px;
+          padding-right: calc(var(--gutter) + var(--chat));
         }
         #ih-cookies .ih-cookie-head { display: contents }
         #ih-cookies svg { grid-area: 1 / 1 / 3 / 2; width: 42px; height: 42px; padding: 8px }
@@ -67,7 +70,7 @@ BANNER = r"""  const banner = document.createElement('aside');
         #ih-cookies [role=status] { grid-column: 2 / -1; margin: 0 }
       }
       @media (max-height: 460px) {
-        #ih-cookies { padding-top: 6px; padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px)) }
+        #ih-cookies { padding-top: 6px; padding-bottom: 12px }
         #ih-cookies p { margin: 2px 0 10px }
       }
     </style>
