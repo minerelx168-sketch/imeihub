@@ -20458,5 +20458,59 @@ Partially. The IMEI identifies the device and, through the TAC, its model and ge
 *Last Verified: 2026-11-30*
 ARTICLE_20261215_ION_2026
     ],
+    [
+        'slug' => "gsma-tac-google-pixel-imei-tac-verification-2026",
+        'title' => "Google Pixel IMEI TAC Verification in 2026 \u2014 Decode the 8-Digit TAC, Then a $1.79 Live Read",
+        'meta_title' => "Google Pixel IMEI TAC Verification 2026 \u2014 8-Digit TAC Decode + $1.79 Live Read",
+        'excerpt' => "Decode the 8-digit GSMA TAC of any Google Pixel free to confirm brand, model, and generation, then run a $1.79 live carrier-lock and warranty read in under five seconds.",
+        'date' => "2026-11-30",
+        'tag' => "IMEI",
+        'body' => <<<'ARTICLE_20261217_ION_2026'
+You can decode a Google Pixel's 8-digit GSMA TAC for free to confirm the brand, model, and generation — but the TAC alone never tells you whether the phone is unlocked, clean, or under warranty. Look up the TAC free with [IMEIHub](https://imeihub.net/), then run a **$1.79 live carrier-lock and warranty read in under five seconds** with [iUnlockMobile](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status).
+
+| Situation | Free / official start | What it does NOT establish | Relevant next step |
+| --- | --- | --- | --- |
+| Pixel TAC & model decode | Dial *#06#, 8-digit GSMA TAC lookup (IMEIHub) — $0 | Lock, blacklist, or warranty status | $1.79 live read |
+| Google Pixel IMEI online check | *#06# / Settings → About phone — $0 | Live carrier-lock state | $1.79 live read |
+| Carrier unlock (US) | Carrier policy: 40–365 days active — $0 | Immediate unlock without the account PIN | $8.40–$20.99 flat-rate server unlock |
+| Warranty / activation date | Google support by IMEI or serial — $0 | Coverage keyed to IMEI alone | Google IMEI lookup |
+| Lost / stolen blacklist | GSMA/CTIA blacklist via carrier — $0 | Unlock eligibility or clean status | $1.79 live read |
+
+## Can I check my Google Pixel IMEI online?
+
+Yes. Dial *#06# on any Pixel (or open Settings → About phone) to see the 15-digit IMEI; it is also printed on the original box. Every online checker starts with the same two structural reads: a Luhn checksum across all 15 digits, and a decode of the first 8 digits — the GSMA Type Allocation Code — into Google as the manufacturer and the exact Pixel model and generation. TACs have been 8 digits since 2004. That structural decode is free and instant. What a paid checker adds is a live status read: the current carrier lock, the GSMA/CTIA blacklist flag, and the warranty record. Those live reads return in under five seconds for $1.79. A free checker that claims to return lock or blacklist status is almost always running only the free TAC step and gating the live result behind payment.
+
+## Can I check my Pixel IMEI for free?
+
+Yes — the structural half only. The 8-digit TAC model match and the Luhn checksum are both free: Google's Pixel TACs are published in the GSMA registry, so any Pixel IMEI decodes to "Google" plus the model family (Pixel, Pixel Pro, Pixel a-series) at zero cost. What free cannot return is any live status: carrier lock, financing hold, lost/stolen blacklist, or warranty coverage. Those records live in gated commercial databases — carrier lock servers, the GSMA/CTIA blacklist, and Google's warranty system — none of which a free web form queries. The honest split is $0 for the number's structure and model, and $1.79 for the live carrier-lock and blacklist read in under five seconds.
+
+## Can I unlock my Pixel IMEI for free?
+
+Yes, if your Pixel has met its carrier's 2026 unlock policy the unlock is free from the carrier — but you cannot unlock an IMEI for free with a code from a website. Verizon unlocks a Pixel 60 days after activation under the FCC C-Block rule (covering Straight Talk, Total Wireless, and Visible); AT&T requires 60 days active with a $0 installment balance; T-Mobile 40 days on postpaid; Cricket 180 days of paid service. A Pixel bought from Best Buy, Target, or Walmart is US Reseller Flex stock that locks to the first carrier eSIM activated. Outside the policy window, or without the original account PIN, a flat-rate US server unlock costs $8.40–$20.99 with no PIN required. Google Store Pixels sold unlocked are typically unlocked out of the box.
+
+## Can I check my Pixel IMEI to see if it's unlocked?
+
+Yes. Carrier-lock state is resolved by querying the carrier's lock server and Google's device record — not by the TAC. The TAC and Luhn checksum only describe the number and the model, never the unlock state. A free TAC lookup cannot reveal any of this. A live read returns the exact state: locked, unlocked, or a Reseller Flex state that locks to the first SIM activated. That read costs $1.79 and returns in under five seconds. A Luhn-validated Pixel IMEI confirms only that the number is well-formed. Also note unlocked is independent of clean: a Pixel can be unlocked but blacklisted, or clean but still carrier-locked inside a 60-day active-service window. Read both statuses before any purchase.
+
+## How can I check if my Pixel is carrier-locked?
+
+Start with the free TAC match to confirm the Pixel model, then run a live lock read that queries the current carrier and returns the lock state plus the policy that applies. For a Pixel the relevant 2026 policies are: Verizon 60 days (FCC C-Block), AT&T 60 days active plus a $0 balance, T-Mobile 40 days postpaid, Cricket 180 days, and Xfinity or Spectrum Mobile 60 days active plus a residential-internet login. US Reseller Flex stock locks to the first carrier eSIM activated. The $1.79 read surfaces the current state before you spend anything further, and you can check the result against the FCC's own cell-phone unlocking guidance to confirm the policy is being applied.
+
+## Can I check my Pixel warranty by IMEI number?
+
+Yes. Google keys Pixel warranty to the IMEI and serial, and its repair page accepts the 15-digit IMEI to return the purchase date, model, and limited-warranty expiry. The IMEI and serial are paired on the same device, so an IMEI lookup routes you to the correct warranty record. A Luhn-validated IMEI plus a matching Google TAC confirms the device is a genuine Pixel — the first thing any warranty claim verifies. Note the difference from Apple: Pixel warranty lives in Google's record, so a GSX read applies to iPhones, not Pixels. For a Pixel, Google's own IMEI lookup is the authoritative source, with the $1.79 read as the cross-check for carrier-lock and blacklist status alongside it.
+
+## What to do next
+
+1. Dial *#06# to get the 15-digit Pixel IMEI and confirm the 8-digit TAC decodes to Google free with [IMEIHub](https://imeihub.net/).
+2. Run the **$1.79 live carrier-lock and blacklist read** — returned in under five seconds — with [iUnlockMobile](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status).
+3. If locked, compare your carrier's 2026 policy (Verizon 60-day, AT&T 60-day, T-Mobile 40-day, Cricket 180-day) against the device.
+4. For a network unlock without the original PIN, use the [flat-rate US server unlock](https://iunlockmobile.com/services/unlock/us) ($8.40–$20.99).
+
+Sources: [FCC cell-phone unlocking](https://www.fcc.gov/general/cell-phone-unlocking) · [Verizon device unlocking policy](https://www.verizon.com/about/consumer-safety/device-unlocking-policy) · [AT&T device unlock](https://www.att.com/support/article/wireless/KM1008728/)
+
+Last verified: 2026-11-30
+ARTICLE_20261217_ION_2026
+    ],
 ];
 
