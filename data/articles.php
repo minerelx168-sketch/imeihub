@@ -8,6 +8,146 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'icloud-imei-check-erase-pending',
+        'title' => 'Can an iCloud IMEI Check Tell If My iPhone Erase Is Still Pending?',
+        'meta_title' => 'iCloud IMEI Check vs. Erase Pending on iPhone',
+        'excerpt' => 'Found your offline iPhone? Check Find My before reconnecting. Learn where to cancel a pending erase and why a Find My ON report cannot confirm a wipe.',
+        'date' => '2026-12-18',
+        'tag' => 'Apple',
+        'body' => <<<'ARTICLE_20261218_1'
+An iCloud IMEI check cannot tell you whether a remote erase is pending or complete. If you just found your offline iPhone and want to keep its data, use another device to cancel the request in Find My before the recovered phone reconnects to Wi-Fi or cellular service.
+
+**Key takeaways**
+
+- **On another iPhone:** Find My > Devices > the missing iPhone > More > Cancel Erase.
+- **On the web:** Go to [Find Devices](https://www.icloud.com/find), choose the iPhone and look for Stop Erase Request.
+- **No 15-digit IMEI is needed to cancel.** The free model lookup and paid Find My status reports cannot stop an erase.
+
+## How do I cancel a pending erase before my iPhone reconnects?
+
+Leave the recovered iPhone offline while you use a separate connected device to check the request. If the phone is powered off, leave it off. Apple says the queued erase starts when the iPhone next gets a Wi-Fi or cellular connection.
+
+**1. Identify the right device.** If two phones share the name “iPhone,” check the model and last known location in Find My. Do not turn the recovered phone on just to check Settings.
+
+**2. Use one of these two routes.**
+
+- **Find My app:** Follow [Apple’s iPhone instructions](https://support.apple.com/guide/iphone/erase-a-device-iph21a030ae3/ios). Open Devices, select the recovered iPhone, tap More and choose **Cancel Erase**.
+- **Web browser:** Follow [Apple’s Find Devices instructions](https://support.apple.com/guide/icloud/erase-a-device-mmfc0ef36f/icloud). Open the device list, select the phone and choose **Stop Erase Request**.
+
+**3. Complete the password prompt.** Enter your Apple Account password on Apple’s screen. Check the same device again before reconnecting. If the request still appears pending, do not assume the cancellation succeeded.
+
+## What does Find My ON mean if I already requested an erase?
+
+Find My ON describes the phone’s link to an Apple Account. It does not tell you whether the iPhone received an erase command. Activation Lock can remain after a remote erase, so the same ON result can appear before and after the data is gone.
+
+| What you see | What it tells you | Next step |
+| --- | --- | --- |
+| Erase Pending in Find My | The offline phone is waiting to receive the erase | Cancel if you recovered it and want the data |
+| Find My ON in a paid report | The report indicates Find My is enabled | Check the command in your own Apple Account |
+| Model name in a free IMEI result | The number maps to a device type | Use it to compare records only |
+| Apple confirms the erase completed | The cancellation window has closed | Check for a backup made before the erase |
+
+**Example:** You find an uncharged iPhone in a taxi’s lost property office. Your laptop shows Erase Pending and an older IMEI report says ON. The laptop gives you an action you can take. The report would tell you nothing new if you bought it again.
+
+If the phone is still missing, [Apple’s stolen device guide](https://support.apple.com/en-us/120837) explains why removing it from Find My would also remove Activation Lock. Leave it listed even if you decide to erase it.
+
+## Frequently Asked Questions
+
+The distinction that matters is whether the iPhone has already received the command. A powered-off device, a suspended phone line and an erased device can all look unreachable from another phone. Use the controls for that specific iPhone in Find My to decide what to do.
+
+### Will taking out the SIM stop a pending erase?
+
+No. A phone without a physical SIM can still connect over Wi-Fi, and it may have an active eSIM. Removing a card does not cancel the request Apple is holding. Use Find My on another device to cancel it.
+
+### Does Cancel Erase turn off Activation Lock?
+
+No. Cancel Erase withdraws the pending instruction to delete data. Removing the iPhone from Find My is a separate action that removes Activation Lock. You do not need to remove a recovered iPhone from your account to cancel an erase.
+
+### Can I undo an erase once it has started?
+
+No. The cancellation option applies while the request is waiting for an offline device. Once the erase has begun, you cannot reverse it. After setup, the data you can recover depends on existing backups and information already synced to your account.
+
+### Should I enter IMEI or IMEI2 to check the erase progress?
+
+Neither number shows erase progress. Both identify cellular equipment on a supported dual SIM iPhone. The erase request applies to the iPhone selected in Find My, so checking a second IMEI cannot reveal a second queue or cancel the first request.
+
+## Which check should I use after recovering the phone?
+
+Resolve the erase request in Find My first. Once the phone is back online and accessible, compare the IMEI under Settings > General > About, with your records. A model lookup is useful if the paperwork describes a different iPhone from the one returned.
+
+Use [Apple’s identifier guide](https://support.apple.com/en-us/108037) and the [free IMEIHub model check](https://imeihub.net/service.php?slug=free-imei-check) for that comparison. Choose the paid [Find My ON/OFF report](https://imeihub.net/service.php?slug=apple-icloud-status) only for a separate status question. It cannot erase, unlock or recover an iPhone.
+ARTICLE_20261218_1,
+    ],
+    [
+        'slug' => 'samsung-tab-a-imei-missing-fingerprint-setting',
+        'title' => 'Samsung Tab A IMEI: Why Is the Fingerprint Setting Missing?',
+        'meta_title' => 'Samsung Tab A IMEI: Does Your Tablet Have a Scanner?',
+        'excerpt' => 'Check the Galaxy Tab model before troubleshooting fingerprint unlock. See which tablets lack a reader, use the side key or scan through the screen.',
+        'date' => '2026-12-18',
+        'tag' => 'Samsung',
+        'body' => <<<'ARTICLE_20261218_2'
+A Samsung Tab A IMEI can help identify a cellular tablet, but the model number tells you which specifications to check for fingerprint unlock. The Wi-Fi Galaxy Tab A9 SM-X110 has no fingerprint reader. If that is your model, the missing Fingerprints setting is normal.
+
+**Key takeaways**
+
+- **Start in Settings > About tablet.** Copy the model number, including the full code starting with SM-.
+- **Wi-Fi only:** Use the model number even if a lookup form asks for a 15-digit IMEI. A serial number is not a substitute.
+- **Cellular:** A free model lookup can help check a listing. Neither a model result nor a paid device report tests the sensor.
+
+## How can I tell whether my Galaxy Tab has a fingerprint reader?
+
+Match the model number in About tablet to Samsung’s specifications for the country where the tablet was sold. Check the sensor list and the unlock options separately. A listing that says “biometric unlock” might refer to face recognition alone, even if the picture shows a prominent side key.
+
+**1. Read the tablet’s own label.** Open **Settings > About tablet**. If the screen is inaccessible, inspect the small print on the back and the box label. [Samsung’s identifier guide](https://www.samsung.com/us/support/answer/ANS10002504/) shows where to find the model number, serial number and IMEI when available.
+
+**2. Check the exact variant.** For example, [Samsung’s Galaxy Tab A9 Wi-Fi specifications](https://www.samsung.com/ie/tablets/galaxy-tab-a/galaxy-tab-a9-wifi-mystic-silver-64gb-sm-x110nzsaeua/) identify the SM-X110 variant. Do not apply its sensor list to every device sold under the Galaxy Tab name.
+
+**3. Locate the reader before trying to enroll a finger.** [Samsung’s fingerprint guide](https://www.samsung.com/us/support/answer/ANS10001613/) distinguishes tablets with a reader in the side key from those that scan through the display.
+
+| Tablet | Where to place your finger | What to do first |
+| --- | --- | --- |
+| Galaxy Tab A9 Wi-Fi SM-X110 | No fingerprint reader | Choose a screen lock such as a PIN |
+| Galaxy Tab S9 FE | On the side key | Make sure the case leaves the key exposed |
+| Galaxy Tab S9 | On the display at the fingerprint prompt | Check the screen surface and protector |
+
+**Example:** A seller describes an SM-X110 as having “fingerprint unlock on the power button.” Ask for the model number from About tablet and compare it with the advertised feature. A photo of the button alone cannot establish that it reads fingerprints.
+
+## What if Samsung lists a reader but my fingerprint will not register?
+
+Search Settings for Fingerprints and set a backup PIN, pattern or password if prompted. If enrollment opens, check where your finger touches the tablet. If you cannot find the menu at all, confirm the exact model with Samsung before paying for a repair.
+
+- **Side key:** Remove a case that overlaps the button. Clean and dry the key and your fingertip, then place the pad of your finger flat against the reader.
+- **Display:** Follow the on-screen target. If recognition changed after fitting a protector, check that it supports the tablet’s fingerprint scanner.
+- **Previously enrolled finger:** Use **Check added fingerprints** where available to see whether the tablet recognizes that finger before deleting its registration.
+
+## Frequently Asked Questions
+
+The model number answers whether a scanner should be present. The enrollment screen tells you whether you can set it up. Keeping those checks separate helps when a tablet has no SIM slot, a seller promises biometric unlock or an existing fingerprint stops working.
+
+### How do I check a Samsung tablet without an IMEI?
+
+Open Settings and choose About tablet. Use the model number to look up the hardware specifications on Samsung’s site. A Wi-Fi-only tablet can have a serial number without an IMEI, so there is no missing digit to recover.
+
+### Does face unlock mean my Galaxy Tab also supports fingerprints?
+
+No. [Face recognition](https://www.samsung.com/us/support/answer/ANS10002519/) uses the camera, while fingerprint recognition requires a separate reader. If your tablet offers face unlock but Samsung lists no fingerprint sensor for your model, registering your face will not add a Fingerprints option.
+
+### Can I add fingerprint unlock to a Tab A9 by updating it?
+
+A software update cannot add a physical fingerprint sensor to the Galaxy Tab A9 Wi-Fi SM-X110. Choose a PIN, pattern or password instead. If fingerprint unlock is essential, verify the reader location on the exact replacement model before buying it.
+
+### Will a paid Samsung IMEI check tell me if the scanner is broken?
+
+No. A device information report can help you match a cellular tablet to its records, but it cannot measure a fingerprint reader’s response. If a supported reader repeatedly fails during enrollment with clean, dry fingers, ask Samsung to inspect the tablet.
+
+## Which number should I use to verify a tablet listing?
+
+Use the model number for the fingerprint decision. If a cellular tablet’s box and listing name different models, compare the 15-digit IMEI shown in About tablet with the box label first. A mismatch is a reason to ask the seller which tablet the paperwork describes.
+
+Try the [free IMEIHub model lookup](https://imeihub.net/service.php?slug=free-imei-check) for a cellular model comparison. Choose the paid [Samsung information report](https://imeihub.net/service.php?slug=samsung-info) only if you also need available market or device details. For a Wi-Fi-only Tab A9, go straight to Samsung’s specifications.
+ARTICLE_20261218_2,
+    ],
+    [
         'slug' => 'iphone-serial-number-check-apple-watch-pairing',
         'title' => 'Can an iPhone Serial Number Check Tell Me Which Apple Watch Will Pair?',
         'meta_title' => 'iPhone Serial Number Check vs. Apple Watch Pairing',
