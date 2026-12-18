@@ -20652,5 +20652,56 @@ Sources: [FCC cell-phone unlocking](https://www.fcc.gov/general/cell-phone-unloc
 Last verified: 2026-11-30
 ARTICLE_20261217_ION_2026
     ],
+    [
+        'slug' => "gsma-tac-apple-model-number-a2848-verification-2026",
+        'title' => "Apple Model Number A2848 in 2026 \u2014 iPhone 15 Pro (US) Identifier, TAC Decode + $1.79 Live Read",
+        'meta_title' => "Apple Model Number A2848 2026 \u2014 iPhone 15 Pro (US) A-Number, TAC + $1.79 GSX Read (Under 5s)",
+        'excerpt' => "A2848 is the iPhone 15 Pro sold in the United States and Puerto Rico \u2014 eSIM-only, model identifier iPhone16,1. Decode the 8-digit TAC free, then run a $1.79 live carrier-lock read in under five seconds.",
+        'date' => "2026-11-30",
+        'tag' => "IMEI",
+        'body' => <<<'ARTICLE_20261218_ION_2026'
+Apple model number A2848 is the iPhone 15 Pro sold in the United States and Puerto Rico — the 2023 Pro (model identifier iPhone16,1) that is eSIM-only with no physical SIM tray. The A-number confirms the exact model and sales region, but never the lock, blacklist, or warranty state. Decode the 8-digit TAC free with [IMEIHub's GSMA TAC registry](https://imeihub.net/), then run a **$1.79 live carrier-lock read in under five seconds** with [iUnlockMobile](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status).
+
+| Check | Free / official start | What it does NOT establish | Relevant next step |
+| --- | --- | --- | --- |
+| A2848 model identity | Settings → General → About, tap Model Number — $0 | Lock, blacklist, or warranty state | Free 8-digit TAC decode (IMEIHub) |
+| TAC / GSMA decode | IMEIHub GSMA TAC registry — $0 | Live carrier-lock state | $1.79 live read, under 5s |
+| Carrier-lock status | Carrier policy: 40–365 days active — $0 | Immediate unlock without the account PIN | $1.79 GSX read |
+| Warranty / activation date | Apple support by IMEI or serial — $0 | Coverage keyed to IMEI alone | Apple IMEI lookup |
+| Network unlock | Carrier auto-unlock + original PIN — $0 | Unlock inside policy window without PIN | $8.40–$20.99 flat-rate, no PIN |
+
+## Can I check my iPhone A2848 IMEI number online?
+
+Yes. On the iPhone 15 Pro, open Settings → General → About and scroll to the bottom to see the 15-digit IMEI, or dial *#06#; it is also printed on the original box. Every online checker performs the same two structural reads first: a Luhn checksum across all 15 digits, and a decode of the leading 8 digits — the GSMA Type Allocation Code — into Apple as the manufacturer and iPhone 15 Pro as the model. TACs have been 8 digits since 2004, and that structural decode is free and instant. What a paid checker adds is a live status read: the current carrier lock, the GSMA/CTIA blacklist flag, and the warranty record. Those live reads cost $1.79 and return in under five seconds. A free checker that claims to return lock or blacklist status is almost always running only the free TAC step and gating the live result behind payment.
+
+## Can I check my iPhone 15 Pro warranty by IMEI number?
+
+Yes. Apple keys iPhone warranty to the IMEI and serial number together, and its coverage checker accepts the 15-digit IMEI to return the purchase date, model, and limited-warranty expiry. The IMEI and serial are paired on the same device, so an IMEI lookup routes you to the correct record. A Luhn-validated IMEI plus a matching Apple TAC confirms the device is a genuine iPhone 15 Pro — the first thing any warranty claim verifies. The authoritative source is Apple's own coverage lookup, which returns the activation date and repair coverage directly. A $1.79 GSX read cross-checks the same record for carrier-lock and blacklist status in the same step, in under five seconds.
+
+## How do I check the model number and IMEI on an iPhone 15 Pro?
+
+Open Settings → General → About. Model Name reads "iPhone 15 Pro"; tap the value next to Model Number (it starts with an M and is the part number) and it flips to the A-number — A2848 for the US and Puerto Rico version. The IMEI is listed below, and *#06# shows it instantly. The A2848 is the eSIM-only build with no physical SIM tray; the same iPhone 15 Pro also ships as A3102 (international), A3101 (Canada and Japan), and A3104 (China and Hong Kong), all sharing the model identifier iPhone16,1. The A-number is what you cross-check against Apple's official model list before buying an import, because it fixes the exact sales region and radio configuration.
+
+## Can I check an iPhone 15 Pro IMEI without a SIM card?
+
+Yes — and for the A2848 it is automatic, because the US iPhone 15 Pro has no physical SIM tray at all; it is eSIM-only. The IMEI is read from Settings → General → About or by dialing *#06#, which works with no SIM installed, no eSIM active, or even on a device that has never been activated. The IMEI is a hardware-and-software identifier independent of any SIM, so removing or never inserting a SIM does not hide or change it. You also do not need a SIM to run an online IMEI lookup: the 8-digit TAC decode and Luhn checksum run on the number alone, and a $1.79 live read resolves lock and blacklist status the same way. One related nuance: a US iPhone 15 Pro bought from Best Buy, Target, or Walmart is US Reseller Flex stock that locks to the first carrier eSIM activated — the IMEI stays readable the whole time, so you can look the number up before activating.
+
+## Can I check my iPhone IMEI with a serial number?
+
+Yes, for model and warranty — but not for lock or blacklist status. The serial number and IMEI are paired on the same device, and Apple's coverage checker accepts either, routing to the same warranty record; the serial also encodes the model, year, and factory. However, carrier-lock and GSMA/CTIA blacklist records are keyed to the IMEI, not the serial, so a serial-only lookup cannot return them. Use the serial for warranty and model confirmation, and the IMEI for lock and blacklist status. This matters for second-hand purchases: a seller's serial confirms the model, but only the IMEI reveals whether the phone is blacklisted or still carrier-locked. The $1.79 live read keys on the IMEI and returns carrier-lock and blacklist state in under five seconds.
+
+## What to do next
+
+1. Open Settings → General → About and tap Model Number to confirm A2848, then note the 15-digit IMEI.
+2. Decode the 8-digit TAC to Apple / iPhone 15 Pro free with [IMEIHub](https://imeihub.net/).
+3. Run the **$1.79 live carrier-lock and blacklist read** — returned in under five seconds — with [iUnlockMobile](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status).
+4. If locked, compare your carrier's 2026 policy (Verizon 60-day, AT&T 60-day, T-Mobile 40-day, Cricket 180-day) against the device.
+5. For a network unlock without the original PIN, use the [flat-rate US server unlock](https://iunlockmobile.com/services/unlock/us) ($8.40–$20.99).
+
+Sources: [FCC cell-phone unlocking](https://www.fcc.gov/general/cell-phone-unlocking) · [Apple model number list](https://support.apple.com/en-us/108044) · [Verizon device unlocking policy](https://www.verizon.com/about/consumer-safety/device-unlocking-policy) · [AT&T device unlock](https://www.att.com/support/article/wireless/KM1008728/)
+
+Last verified: 2026-11-30
+ARTICLE_20261218_ION_2026
+    ],
 ];
 
