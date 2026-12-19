@@ -16559,5 +16559,176 @@ Registering on ceir.gov.mm takes less than ten minutes. The alternative — a pe
 MD,
     ],
 
-];
+    [
+        'slug'    => 'fake-phone-check-senegal-imei-original-or-copy',
+        'title'   => 'Fake Phone Check Senegal: Original or Copy? (2026)',
+        'meta_title' => 'Fake Phone Check Senegal: Original or Copy? · imeihub',
+        'excerpt' => 'Buying a phone in Dakar? Learn how to spot a fake iPhone or Samsung copy in Senegal using the IMEI, *#06# and a free online check in 5 minutes.',
+        'date'    => '2026-12-19',
+        'tag'     => 'Guide',
+        'body'    => <<<MD
+## How to Check if a Phone Is Original or a Copy in Senegal
 
+Walk through **Colobane**, **Sandaga** or the phone stalls around **HLM** in Dakar and you will see the same thing: rows of iPhones and Samsung Galaxy phones at prices that look too good to be true. Many are genuine used devices arriving from France, Italy, Spain or the Gulf. But a real share of them are **copies** (*répliques*, *téléphones copiés*) — Android clones dressed up to look like an iPhone 15 Pro or a Galaxy S24 Ultra.
+
+The good news: a fake phone almost always gives itself away through its **IMEI number**. This guide shows you, step by step, how to tell an original phone from a copy before you hand over your FCFA — whether you are buying at a market stall, from a seller on Facebook Marketplace or WhatsApp, or receiving a phone sent by family abroad.
+
+**Quick answer:** Dial **\*#06#**, compare the IMEI on screen with the IMEI in Settings, on the SIM tray and on the box, then run the number through a [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check). If the brand and model returned do not match the phone in your hand, it is a copy or a modified device. Walk away.
+
+---
+
+## Why Fake Phones Are a Real Problem in Senegal
+
+Senegal has one of the most active second-hand phone markets in West Africa. Devices come in through diaspora remittances, informal importers and resellers who buy lots of used phones in Europe and Asia. That volume creates room for three kinds of problem phones:
+
+| Problem type | What it is | How common in markets | Main risk to you |
+|---|---|---|---|
+| **Full copy / clone** | A cheap Android phone styled to look like an iPhone or Galaxy flagship | Common at low price points | You pay flagship money for a budget device |
+| **Refurbished with fake parts** | A genuine phone with a non-original screen, battery or housing | Very common | Poor battery life, failing screen, no resale value |
+| **Genuine but blacklisted** | A real phone reported lost or stolen abroad | Regular | It may stop working on mobile networks or be locked to the owner's account |
+| **Cloned / altered IMEI** | Any phone whose IMEI was changed to hide its identity | Less common but serious | Network problems and possible legal trouble |
+
+The **ARTP** (Autorité de Régulation des Télécommunications et des Postes), Senegal's telecom regulator, works with operators such as **Orange (Sonatel)**, **Yas (formerly Free Senegal)** and **Expresso** on device identification. Across West Africa, regulators are moving toward IMEI registers that can block non-compliant or stolen devices. Whatever the enforcement timeline in Senegal, a phone with a fake or duplicated IMEI is the first kind of device such a system is designed to catch.
+
+---
+
+## Step 1: Read the IMEI the Right Way (*#06#)
+
+Never trust an IMEI printed on a sticker or written on a receipt alone. Read it from the phone itself:
+
+- **Step 1:** Open the phone dialer and type **\*#06#**. The IMEI (15 digits) appears instantly. Dual-SIM phones show **two IMEIs**.
+- **Step 2:** Go to **Settings → General → About** (iPhone) or **Settings → About phone → Status** (Samsung/Android) and confirm the same number.
+- **Step 3:** Pull out the **SIM tray**. On iPhones, the IMEI is laser-etched on the tray. Compare it.
+- **Step 4:** Check the **box** label if the seller has one.
+
+**All four must match exactly.** A mismatch is the single strongest warning sign of a copy, a replaced logic board or a tampered device.
+
+> **Tip from the field:** Many clones respond to \*#06# with an IMEI that looks valid but belongs to a completely different brand, or with a string of zeros or repeated digits (for example 000000000000000 or 123456789012345). Either is an instant red flag.
+
+---
+
+## Step 2: Run a Free IMEI Check and Compare the Model
+
+This is where most copies fail. Every genuine IMEI starts with an 8-digit **TAC (Type Allocation Code)** assigned by the GSMA to a specific manufacturer and model. A clone builder cannot easily get a TAC that matches the device they are imitating, so they reuse random or borrowed numbers.
+
+- Enter the IMEI into the [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check).
+- Look at the **brand** and **model name** returned.
+- Compare them with what the seller claims and what the phone shows in Settings.
+
+| What the check returns | What it means | What to do |
+|---|---|---|
+| Same brand and model as the phone | IMEI is consistent with the device | Continue to Steps 3–5 |
+| Different brand (e.g. a Chinese OEM for a "Samsung") | Copy or clone | Do not buy |
+| Same brand, different model (e.g. iPhone 11 for an "iPhone 14 Pro") | Rebuilt or relabelled phone | Do not buy, or pay only for the real model |
+| Invalid / not found | Fake or altered IMEI | Do not buy |
+
+Want to understand the structure behind this? Read our explainer on [TAC vs IMEI](https://imeihub.net/article.php?slug=tac-vs-imei).
+
+---
+
+## Step 3: Physical Checks That Expose a Copy in 2 Minutes
+
+You do not need tools. Use these checks at the stall:
+
+**For an "iPhone":**
+- Open **Settings → General → About**. A real iPhone shows a model number (for example *MTxx3ZD/A* or *A2848*) and an iOS version. Clones often show Android-style menus hidden behind an iOS skin.
+- Open the **App Store**. Copies frequently redirect to Google Play or a fake store.
+- Say **"Hey Siri"** or hold the side button. Clones have no real Siri.
+- Check **Face ID** setup. Most copies cannot run it at all.
+- Look for **Lightning vs USB-C**: iPhone 15 and newer use USB-C; iPhone 14 and older use Lightning. A "14 Pro" with USB-C is suspicious.
+
+**For a "Samsung Galaxy":**
+- Dial **\*#0\*#** to open Samsung's hardware test menu. Copies usually do nothing.
+- Open **Settings → About phone → Software information** and check for **One UI**.
+- Try to sign in to a **Samsung account**, and check that **Samsung Pay / Wallet** or **Secure Folder** appear where expected.
+- Check storage under **Settings → Battery and device care → Storage**. Clones often claim 512GB but show far less real storage.
+
+**For any phone:**
+- Install a hardware info app (CPU-Z, AIDA64). A "Snapdragon 8 Gen 3" flagship that reports a low-end MediaTek chip is a copy.
+- Compare **weight and build**. Copies are often lighter, with flimsy buttons and misaligned cameras.
+
+---
+
+## Step 4: Check the Phone Is Not Stolen or Blacklisted
+
+A phone can be 100% original and still be a bad buy. Many phones on the Dakar used market came from Europe, and a share of them were reported **lost or stolen** there before being resold.
+
+- Run a [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) to see if the IMEI is on the **GSMA blacklist** in any connected country.
+- For an iPhone, check **Find My / Activation Lock** with an [iCloud Status Check](https://imeihub.net/service.php?slug=apple-icloud-status). A phone that is locked to someone else's Apple ID cannot be reset and used normally.
+- For Samsung, a [Samsung Info Check](https://imeihub.net/service.php?slug=samsung-info) confirms model, region and warranty details.
+
+A clean blacklist result plus a consistent model is the minimum standard before paying for any used flagship.
+
+---
+
+## Step 5: Ask the Seller These Questions
+
+Honest sellers have no problem with these:
+
+- **"Can you dial \*#06# for me now?"** — Refusal is a red flag.
+- **"Is it signed out of iCloud / Samsung account?"** — Ask them to show it in Settings.
+- **"Where did it come from?"** — Diaspora phones often come with a European box or invoice.
+- **"Can I put my Orange / Yas / Expresso SIM in and make a call?"** — Confirms the phone is not network-locked and connects normally.
+- **"Will you give me a written receipt with the IMEI on it?"** — Protects you if the phone turns out to be stolen.
+
+---
+
+## Original vs Copy: Price Sanity Check
+
+Prices change with the market, but a rule holds everywhere: **if a "flagship" costs less than half the usual used price in Dakar, assume it is a copy until the IMEI proves otherwise.**
+
+| Claimed model | Typical warning sign | Most likely reality |
+|---|---|---|
+| iPhone 15 / 16 Pro Max | Very low price, "brand new, no box" | Android clone or refurbished older model |
+| Galaxy S24 / S25 Ultra | No S Pen response, wrong One UI version | Clone or relabelled mid-range phone |
+| Any phone with "1TB" at a low price | Storage test shows 32–64GB real | Clone with spoofed storage |
+| "Factory unlocked" with no IMEI on tray | Tray blank or IMEI does not match | Replaced parts or stolen device |
+
+---
+
+## Bringing a Phone Into Senegal From Abroad
+
+If family in France, Italy or Spain is sending you a phone, ask them to:
+
+- Send you the **IMEI** (from \*#06#) **before** they ship it, so you can run a free check in advance.
+- **Sign out** of iCloud or the Google/Samsung account and remove Find My.
+- Keep the **purchase invoice**, which helps with customs and with proving ownership.
+- Check that the phone is **carrier-unlocked** so your Senegalese SIM will work. See our guide on [how to check an IMEI](https://imeihub.net/article.php?slug=how-to-check-imei).
+
+---
+
+## Frequently Asked Questions
+
+**Q: Can a fake phone have a real IMEI?**
+A: Yes. Some clones copy a real IMEI from a genuine device. That is why you must compare the **model returned by the check** with the phone in your hand. A copied iPhone IMEI on an Android clone will return "Apple iPhone", but the phone will fail the physical checks in Step 3 (no real App Store, no Face ID, wrong menus).
+
+**Q: Is it illegal to use a phone with a fake IMEI in Senegal?**
+A: Altering or cloning an IMEI is treated as a serious offence in most jurisdictions, and operators can refuse service to devices with invalid identifiers. Even if enforcement is uneven today, a fake-IMEI phone is a bad investment: it can lose network access at any time.
+
+**Q: The seller says the IMEI check is "not working for this model". What does that mean?**
+A: Every genuine phone sold on the world market has a TAC registered with the GSMA. An IMEI that returns no result is almost always invalid or altered. Do not buy.
+
+**Q: Does an IMEI check work for phones bought in Senegal from Orange or Yas shops?**
+A: Yes. Phones sold through official operator shops and authorised dealers are normally genuine, but you can still run a free check to confirm the model and warranty details in seconds.
+
+**Q: How much does an IMEI check cost?**
+A: The basic [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) costs nothing. Deeper reports, such as the worldwide blacklist and iCloud status, are paid checks that cost far less than losing the price of a fake phone.
+
+---
+
+## Check Before You Pay: 5-Minute Checklist
+
+- Dial **\*#06#** and match the IMEI in Settings, on the tray and on the box
+- Run the [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) and confirm brand and model
+- Do the 2-minute physical tests (App Store, Siri/Face ID, \*#0\*#, hardware info app)
+- Run the [WorldWide Blacklist Check](https://imeihub.net/service.php?slug=blacklist)
+- Confirm iCloud or Samsung account sign-out
+- Test your Orange, Yas or Expresso SIM with a real call
+- Get a written receipt with the IMEI
+
+In Dakar's busy phone markets, five minutes of checking is the difference between a great deal and an expensive copy. Check the IMEI first, then pay.
+MD,
+    ],
+
+
+];
