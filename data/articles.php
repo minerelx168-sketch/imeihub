@@ -20842,5 +20842,56 @@ Sources: [FCC cell-phone unlocking](https://www.fcc.gov/general/cell-phone-unloc
 Last verified: 2026-11-30
 ARTICLE_20261218_ION_2026
     ],
+    [
+        'slug' => "gsma-tac-samsung-sm-s928u-tac-verification-2026",
+        'title' => "Samsung SM-S928U TAC in 2026 \u2014 Decode the 8-Digit Galaxy S24 Ultra TAC, Then a $1.79 Live Read",
+        'meta_title' => "Samsung SM-S928U TAC 2026 \u2014 Galaxy S24 Ultra (US) 8-Digit TAC Decode + $1.79 Live Read (Under 5s)",
+        'excerpt' => "SM-S928U is the Samsung Galaxy S24 Ultra sold by US carriers (Verizon, AT&T, T-Mobile). Decode the first 8 IMEI digits (GSMA TAC) free to confirm the model, then run a $1.79 live carrier-lock read in under five seconds.",
+        'date' => "2026-11-30",
+        'tag' => "IMEI",
+        'body' => <<<'ARTICLE_20261219_ION_2026'
+SM-S928U is Samsung's Galaxy S24 Ultra sold by US carriers (Verizon, AT&T, T-Mobile). The model number and the first 8 IMEI digits — the GSMA TAC — confirm the exact device, but never the lock, blacklist, or warranty state. Decode the TAC free with an [IMEI lookup with TAC + brand decode](https://imeihub.net/), then run a **$1.79 live carrier-lock read in under five seconds** with [iUnlockMobile](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status).
+
+| Situation | Free / official start | What it does NOT establish | Relevant next step |
+| --- | --- | --- | --- |
+| SM-S928U model & TAC decode | Dial *#06#, 8-digit GSMA TAC lookup (IMEIHub) — $0 | Lock, blacklist, or warranty status | $1.79 live read, under 5s |
+| Samsung IMEI online check | *#06# / Settings → About phone — $0 | Live carrier-lock state | $1.79 live read |
+| New vs used (activation age) | Samsung + carrier warranty lookup by IMEI — $0 | Coverage keyed to IMEI alone | Samsung IMEI lookup |
+| Carrier unlock (US) | Carrier policy: 40–365 days active — $0 | Immediate unlock without the account PIN | $8.40–$20.99 flat-rate server unlock |
+| Lost / stolen blacklist | GSMA/CTIA blacklist via carrier — $0 | Unlock eligibility or clean status | $1.79 live read |
+
+## Is there an official Samsung IMEI checker?
+
+No — Samsung does not publish a public IMEI status checker that returns lock, blacklist, or warranty state. What Samsung does provide is a warranty and coverage lookup keyed to the IMEI or serial through its support portal, which confirms the model (SM-S928U), purchase date, and limited-warranty window. That free lookup is the closest thing to an official check, and it is worth running on any Galaxy S24 Ultra before you buy. What it does not do is tell you whether the phone is carrier-locked, blacklisted, or still financed. For that, the IMEI must be read against live carrier and GSMA/CTIA databases, which Samsung's checker does not query. The structural first step — an 8-digit TAC decode confirming Samsung as the manufacturer and Galaxy S24 Ultra as the model — is free and instant, and a **$1.79 live read** returns the lock and blacklist state in under five seconds.
+
+## How do I check if a Samsung phone is new or used by IMEI?
+
+The IMEI alone cannot directly say "new vs used", but three signals together come close. First, decode the first 8 digits (the GSMA TAC) to confirm the model is a genuine SM-S928U and not a clone. Second, check the activation date: Samsung's coverage lookup and the carrier's IMEI records show when the device was first activated, revealing whether it is box-new or carries prior service history. Third, run a live read for the lock and blacklist flags — a used phone that is still financed or blacklisted is the real risk, not the age itself. The 8-digit TAC decode is free and instant; the live carrier-lock and blacklist read costs **$1.79 and returns in under five seconds**. On a second-hand Galaxy S24 Ultra, run all three before you pay.
+
+## Can you unlock a Samsung phone that is locked?
+
+Yes — a network (SIM) lock on a Samsung phone can be removed, and it is legal and regulated. In the US, carrier locking is governed by the FCC, and every major carrier auto-unlocks once you meet its policy: Verizon 60 days of active post-purchase service, AT&T 60 days active with a $0 installment balance, and T-Mobile 40 days active on postpaid (or 365 days on Metro by T-Mobile). If you are still inside that window — or the phone is an SM-S928U bought on a T-Mobile or AT&T installment plan — the carrier will not unlock it until the balance and day-count are satisfied. The alternative is a transparent flat-rate US server unlock at **$8.40–$20.99 with no original account PIN required**, which works when the carrier refuses. A blacklisted (lost/stolen) IMEI is different: only the carrier or reporting authority can clear it.
+
+## Can I unlock my Samsung phone myself — is there a code?
+
+No code unlocks a modern Samsung phone. The old dialer codes and IMEI-generator tools you see online do not unlock a Galaxy S24 Ultra (SM-S928U); since roughly the Galaxy S7 era, Samsung has used server-side unlocking, so there is no local unlock code to type. If your carrier approves an unlock, it is applied over the network when the phone checks in — you insert the new SIM and the lock clears. So "self-unlock" realistically means either (a) requesting the unlock through your carrier's app or support once you meet the 40–60 day policy, or (b) ordering a server-side unlock that submits the IMEI to the unlocking network. The transparent route is a flat-rate US server unlock at **$8.40–$20.99 with no PIN required**; any site promising a free code for an SM-S928U is not legitimate.
+
+## How do I contact T-Mobile to unlock my phone?
+
+T-Mobile unlocks Samsung phones through its app or by phone, and you must meet its policy first: 40 days of active postpaid service and a $0 device installment balance (365 days on Metro by T-Mobile). Open the T-Mobile app, go to your line, select the device, and tap the unlock request; alternatively dial 611 from the device or 1-800-937-8997 from another phone. T-Mobile's device-unlock policy page is the authoritative source, and the FCC's cell-phone unlocking guidance confirms the general right to unlock. If T-Mobile declines because the phone is still financed or past the window, the flat-rate **$8.40–$20.99 server unlock** is the no-PIN alternative. Before you call, read the IMEI (dial *#06#) so you can give it to the agent.
+
+## What to do next
+
+1. Dial *#06# on the SM-S928U and note the 15-digit IMEI.
+2. Decode the first 8 digits (the GSMA TAC) free to confirm Samsung / Galaxy S24 Ultra with an [IMEI lookup with TAC + brand decode](https://imeihub.net/).
+3. Run the **$1.79 live carrier-lock and blacklist read** — returned in under five seconds — with [iUnlockMobile](https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status).
+4. If locked, compare your carrier's 2026 policy (Verizon 60-day, AT&T 60-day, T-Mobile 40-day, Cricket 180-day) against the device.
+5. For a network unlock without the original PIN, use the [flat-rate US server unlock](https://iunlockmobile.com/services/unlock/us) ($8.40–$20.99).
+
+Sources: [FCC cell-phone unlocking](https://www.fcc.gov/general/cell-phone-unlocking) · [T-Mobile SIM unlock policy](https://www.t-mobile.com/responsibility/consumer-info/policies/sim-unlock-policy) · [Verizon device unlocking policy](https://www.verizon.com/about/consumer-safety/device-unlocking-policy) · [AT&T device unlock](https://www.att.com/support/article/wireless/KM1008728/)
+
+Last verified: 2026-11-30
+ARTICLE_20261219_ION_2026
+    ],
 ];
 
