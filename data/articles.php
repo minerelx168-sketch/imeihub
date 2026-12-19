@@ -8,6 +8,182 @@ declare(strict_types=1);
 
 return [
     [
+        'slug'    => 'pta-tax-google-pixel-pakistan-dirbs-imei-check',
+        'title'   => 'PTA Tax on Google Pixel in Pakistan: DIRBS & IMEI Guide',
+        'meta_title' => 'PTA Tax on Google Pixel 8, 9 & 10 in Pakistan (2026) · imeihub',
+        'excerpt' => 'Buying a non-PTA Google Pixel in Pakistan? Check DIRBS status, both IMEIs, carrier lock and blacklist before you pay PTA tax or the seller.',
+        'date'    => '2026-12-18',
+        'tag'     => 'Guide',
+        'body'    => <<<'MD'
+## Why Google Pixel Buyers in Pakistan Need This Guide
+
+Google does not sell the Pixel officially in Pakistan. Almost every Pixel 8, Pixel 9 and Pixel 10 you see on OLX, in Hafeez Centre (Lahore), Saddar (Karachi) or Blue Area (Islamabad) arrived as an **imported used phone**, usually from the US, UK or the Gulf. That means every one of them has to go through the **PTA Device Identification, Registration and Blocking System (DIRBS)** before it works on a Pakistani SIM, and someone has to pay the **PTA tax** (customs duty, sales tax and withholding tax collected through DIRBS).
+
+Pixels are also the phones most likely to hide three problems that a DIRBS check alone **will not show**:
+
+- **US carrier locks** (Verizon, T-Mobile, AT&T variants).
+- **Blacklisting abroad** for theft, loss or unpaid instalments.
+- **"Patched" or cloned IMEIs** sold as "PTA approved".
+
+This guide covers how the tax is calculated, what the reported rates were in 2026, and the 5-minute IMEI routine to run before you hand over cash.
+
+## Step 1: Find Both IMEIs on Your Pixel
+
+Every Pixel since the Pixel 3 has **two IMEIs**: one for the physical SIM slot and one for the eSIM. DIRBS registration and every IMEI check needs the correct number, so record both.
+
+- **Dial code:** open the Phone app and dial `*#06#`. Both IMEIs appear on screen.
+- **Settings:** go to **Settings → About phone → IMEI** (and **IMEI (SIM slot 2)**).
+- **Box / SIM tray:** useful for comparison, but never trust the box alone. Used Pixels are often sold with a replacement box.
+
+**Red flag:** if the IMEI under `*#06#` does not match **Settings → About phone**, or the second IMEI is missing or shows zeros, the phone may have been repaired with a non-original board or tampered with. Walk away.
+
+## Step 2: Check PTA / DIRBS Status
+
+PTA offers three official ways to check whether an IMEI is already registered:
+
+| Method | How | What You See |
+|---|---|---|
+| **SMS** | Send the 15-digit IMEI to **8484** | Compliant / Valid, Non-compliant, or Blocked |
+| **DIRBS web** | Enter the IMEI at `dirbs.pta.gov.pk` | Device status, brand, model |
+| **DVS app** | PTA's Device Verification System app (Android / iOS) | Same status as the web checker |
+
+How to read the result:
+
+- **"Valid" / "Compliant"** means the IMEI is registered. The phone works on Jazz, Zong, Telenor/Ufone and Onic SIMs without a deadline.
+- **"Non-compliant" / "Pay tax"** means the phone is **not PTA-approved**. It will typically work for a temporary grace period after a SIM is first used in it, then get blocked unless tax is paid.
+- **"Blocked"** means the IMEI was blocked locally (for example, reported stolen in Pakistan). Do not buy it.
+
+**Check both IMEIs.** A seller can show you a "Compliant" result for IMEI 1 while IMEI 2 belongs to a different, unregistered handset. Both numbers must match the model you are holding.
+
+## Step 3: Understand How PTA Tax on Pixels Is Calculated
+
+The PTA tax is not one flat fee. It depends on:
+
+- **The customs value of the model in US dollars**, set by FBR and the Directorate General of Customs Valuation.
+- **Whether you register on a passport or a CNIC.** Overseas Pakistanis and visitors registering on a **passport** pay a lower rate than residents registering on a **CNIC**.
+- **The dollar exchange rate** on the day the PSID (payment slip) is generated.
+
+### 2026 Customs Value Changes for Used Pixels
+
+In 2026, FBR revised the customs valuation for **62 used phone models**, including Pixels, twice:
+
+| Model (used) | January 2026 Value | April 2026 Value |
+|---|---|---|
+| Pixel 9 Pro XL | $260 | $348 |
+| Pixel 9 Pro | $195 | $290 |
+| Pixel 9 | $150 | $215 |
+| Pixel 8 Pro | $188 | $215 |
+| Pixel 8a | $98 | $120 |
+
+Source: valuation rulings reported by Dawn, The Express Tribune and ProPakistani in January and April 2026. These rulings apply to **commercial imports** of used phones that were activated at least six months before export, regardless of grade.
+
+### Reported PTA Tax on Pixel 9 Series (After the April 2026 Increase)
+
+| Model | Passport | CNIC |
+|---|---|---|
+| Pixel 9 | ~Rs. 24,836 | ~Rs. 27,297 |
+| Pixel 9 Pro | ~Rs. 28,616 | ~Rs. 31,077 |
+| Pixel 9 Pro XL | ~Rs. 31,539 | ~Rs. 34,000 |
+
+**Pixel 10 series:** published estimates for the Pixel 10, 10 Pro and 10 Pro XL vary widely, and we could not confirm an official customs value. Some sites quote figures several times higher than the Pixel 9's. Do **not** rely on a blog figure for a Pixel 10. Generate the exact amount inside DIRBS before you agree a price with the seller.
+
+**Important:** FBR revises valuations several times a year. Treat every table on this page (and on any other site) as indicative. The only binding number is the one shown on **your PSID** in DIRBS.
+
+## Step 4: Pay the Tax Through DIRBS (Non-PTA Pixel)
+
+- Open the **DIRBS Device Registration System** (`dirbs.pta.gov.pk/drs`) and create an account with your CNIC or passport.
+- Choose **Individual registration** and enter **both IMEIs** of the Pixel, plus the brand and model.
+- DIRBS generates a **PSID** showing the exact tax due.
+- Pay the PSID through internet banking, a mobile banking app, JazzCash/Easypaisa where supported, or at a bank branch.
+- Wait for the confirmation, then re-check the IMEI by SMS to **8484**. The status should change to **Compliant**.
+
+Common mistakes that waste money:
+
+- **Paying tax on a carrier-locked Pixel.** PTA approval does not unlock a Verizon or T-Mobile Pixel. You will have paid tax on a phone that still rejects Pakistani SIMs.
+- **Paying tax on a phone blacklisted abroad.** The tax is not refunded if you later find the phone was stolen or is under a finance dispute.
+- **Registering on the wrong document.** Overseas Pakistanis and visitors should compare the passport rate (and PTA's temporary registration option for visitors) before paying on a CNIC.
+
+## Step 5: The Pixel-Specific Checks DIRBS Does Not Do
+
+DIRBS only knows about **Pakistan**. It cannot tell you whether a US-imported Pixel is locked to a carrier, still on a payment plan, or reported stolen in another country. This is where most Pixel buyers in Pakistan lose money.
+
+### 5a. Carrier Lock Check
+
+US carriers sell Pixels that are locked to their network:
+
+- **Verizon Pixels** are locked for a period after activation and use a separate unlock process.
+- **T-Mobile / AT&T Pixels** often stay locked until the device is paid off and the carrier approves an unlock.
+
+**Quick test on the spot:** go to **Settings → System → Developer options** (tap Build number seven times to enable it). If **OEM unlocking** is **greyed out**, the phone is very likely a carrier variant. Then insert your own Jazz or Zong SIM: a locked Pixel will show **"SIM not supported"** or ask for a network unlock PIN.
+
+### 5b. Model, Warranty and Country of Purchase
+
+Run the IMEI through our [Google Pixel Info check](https://imeihub.net/service.php?slug=pixel-info). It returns the model, warranty status and **country of purchase**, which helps you spot:
+
+- A "Pixel 9 Pro" that is really a Pixel 9 with a modified About screen.
+- A "UK model" that was actually sold by a US carrier.
+- Warranty dates that do not match the seller's story ("bought last month in Dubai").
+
+### 5c. Worldwide Blacklist Check
+
+Many Pixels arrive in Pakistan **precisely because** they are blacklisted in the US or UK and no longer work there. Not every foreign blacklist blocks the phone on Pakistani networks, but a blacklisted IMEI is strong evidence of theft or unpaid finance, and it destroys resale value.
+
+Run a [Worldwide Blacklist Check](https://imeihub.net/service.php?slug=blacklist) on **both IMEIs** before you pay.
+
+### 5d. Free TAC / Model Check
+
+Start with the [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check). It decodes the **Type Allocation Code (TAC)**, the first 8 digits of the IMEI, and confirms the manufacturer and model. If the free check returns a different brand or an unknown TAC, the IMEI is probably cloned or "patched". No amount of PTA tax will fix that.
+
+## "PTA Approved" Pixel Scams to Watch For
+
+| Seller Claim | What It Usually Means | How to Verify |
+|---|---|---|
+| "PTA approved, box pack" | IMEI may be copied from a different, legitimately registered phone | Compare `*#06#` with DIRBS result + free TAC check |
+| "Patch approved / CPID" | Software-altered IMEI. Illegal, and PTA can block it at any time | TAC check shows mismatch or unknown device |
+| "Factory unlocked US model" | Often a locked carrier Pixel | OEM unlocking greyed out = carrier variant |
+| "Tax already paid, just transfer" | DIRBS registration is tied to IMEI, not owner. Confirm with 8484 | Send IMEI to 8484 yourself, on your own phone |
+| "Works on all SIMs, 60 days left" | Non-PTA phone inside its grace period | DIRBS shows Non-compliant |
+
+## Pre-Purchase Checklist for a Used Pixel in Pakistan
+
+- Dial `*#06#` and record **both IMEIs**.
+- Confirm both IMEIs match **Settings → About phone**.
+- Send each IMEI to **8484** from **your** phone and note the status.
+- Run the [Free IMEI Check](https://imeihub.net/service.php?slug=free-imei-check) to confirm the TAC and model.
+- Run the [Google Pixel Info check](https://imeihub.net/service.php?slug=pixel-info) for model, warranty and country.
+- Run the [Worldwide Blacklist Check](https://imeihub.net/service.php?slug=blacklist).
+- Insert your own SIM and confirm it gets signal (lock test).
+- Check that **OEM unlocking** is not greyed out.
+- If non-PTA, generate the PSID in DIRBS **before** agreeing the final price, and subtract the tax.
+
+## Frequently Asked Questions
+
+### Can I use a non-PTA Pixel in Pakistan without paying tax?
+Only temporarily. A non-compliant IMEI keeps working for a limited grace period after a local SIM is first used in it, then the networks block it. Wi-Fi keeps working, but calls, SMS and mobile data stop.
+
+### Is the PTA tax on a Pixel lower on a passport?
+Yes. Registration on a passport has consistently been cheaper than on a CNIC in published 2026 figures. The exact gap depends on the model's customs value.
+
+### Does paying PTA tax unlock a carrier-locked Pixel?
+No. PTA registration and carrier unlocking are separate. Check the lock first, then pay the tax.
+
+### Why are Pixel 10 PTA tax figures so different on different websites?
+The Pixel 10 series is newer, and published estimates use different assumed customs values. Always use the PSID amount that DIRBS generates for your IMEI.
+
+### Can a Pixel blacklisted in the US work in Pakistan?
+Sometimes it does, because not all foreign blacklists are shared with Pakistani networks. That is exactly why such phones are exported. Treat a foreign blacklist hit as a reason to walk away, not as a bargain.
+
+## Related Guides
+
+- [IMEI Check by Country](https://imeihub.net/article/imei-check-by-country)
+- [Google Pixel Warranty Check by IMEI](https://imeihub.net/article/imei-checker-online-google-pixel-warranty)
+- [TAC vs IMEI: What the First 8 Digits Tell You](https://imeihub.net/article/tac-vs-imei)
+- [How to Check a Stolen or Blacklisted Phone](https://imeihub.net/article/how-to-check-stolen-blacklisted-phone-imei)
+
+**Bottom line:** in Pakistan, a Pixel is only a good deal once three things are clear. It is not locked, not blacklisted abroad, and the PTA tax is already in the price. Spend five minutes and a few rupees on IMEI checks before you spend Rs. 25,000 or more on tax for the wrong phone.
+MD,
+    ],
+    [
         'slug' => 'best-free-imei-checker-comparison-2026',
         'title' => 'Best Free IMEI Checkers in 2026: imeihub vs IMEI.info, iFreeiCloud, Swappa & Apple',
         'meta_title' => 'Best Free IMEI Checkers 2026: Side-by-Side Comparison',
