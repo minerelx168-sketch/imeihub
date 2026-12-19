@@ -8,6 +8,145 @@ declare(strict_types=1);
 
 return [
     [
+        'slug' => 'iphone-imei-check-no-service-other-line-during-calls',
+        'title' => 'iPhone IMEI Check: Why Does My Other Line Lose Service During Calls?',
+        'meta_title' => 'iPhone IMEI Check: No Service on Line 2 During Calls',
+        'excerpt' => 'If your second iPhone line goes straight to voicemail only during calls, test Wi-Fi Calling and data switching before ordering an IMEI report.',
+        'date' => '2026-12-19',
+        'tag' => 'Apple',
+        'body' => <<<'ARTICLE_20261219_1'
+An iPhone IMEI check cannot explain why your second line shows No Service only while the first is on a call. If both numbers work again when you hang up, check Wi-Fi Calling on the receiving line and whether the line making the call can use cellular data.
+
+**Key takeaways**
+
+- **Test the timing:** Call each number while the iPhone is idle, then repeat with the other line busy.
+- **Check the receiving number:** Open Settings > Cellular, select that line and look for Wi-Fi Calling.
+- **Check the data line:** Open Settings > Cellular > Cellular Data > Allow Cellular Data Switching.
+- **Keep the identifiers separate:** Neither a free model lookup nor a paid SIM Lock report measures call availability. You can run the call test without a 15-digit IMEI.
+
+## Why does one iPhone number go straight to voicemail while the other is busy?
+
+Dual SIM lets both numbers wait for calls, but the iPhone uses only one cellular data network at a time. During a call, the second number may need Wi-Fi Calling to stay reachable. Without that connection, its calls can go to voicemail without a missed-call alert.
+
+**Example:** Personal is your data line. You call a client from Work. A family member calls Personal and reaches your greeting. A minute later, after you hang up, Personal rings normally. The useful clue is that Work was busy when Personal stopped ringing.
+
+[Apple’s Dual SIM guide](https://support.apple.com/en-us/109317) distinguishes this situation from Call Waiting. A second call to **Work** while you are talking on **Work** tests Call Waiting. A call to **Personal** during that same conversation tests whether your other number is reachable.
+
+## How do I test both lines without changing my eSIMs?
+
+Keep both plans installed and change one condition at a time. Start on a reliable Wi-Fi connection, note which number normally supplies data, then test calls in both directions. Record the number being called as well as the one already in use.
+
+**1. Establish a baseline.** Ask someone to call Personal and Work separately while you are off the phone. If one never rings, follow [Apple’s Dual SIM troubleshooting steps](https://support.apple.com/en-us/109322) before testing simultaneous calls.
+
+**2. Test the receiving line.** Check whether its carrier supports Wi-Fi Calling and whether it is enabled for that number. Start a call on Work, then ask a different caller to ring Personal. Swap the roles and repeat.
+
+**3. Check which line is using data.** If the outgoing call uses the line you did not select for data, Apple says to enable **Allow Cellular Data Switching** to receive calls on the other number. Check data charges with both providers before allowing a switch.
+
+| What happens | What to check next |
+| --- | --- |
+| Personal fails only while Work is busy | Wi-Fi Calling on Personal and data access for Work |
+| Work fails only while Personal is busy | Wi-Fi Calling on Work and data access for Personal |
+| A second call to the same number fails | Call Waiting on that number |
+| One number fails even when idle | Whether that line is turned on and active with its carrier |
+
+## Frequently Asked Questions
+
+A missed call on a Dual SIM iPhone is easiest to investigate when you know exactly which number the caller dialed. Ask for the time of the call and compare it with your active conversation before assuming the phone rejected a SIM.
+
+### Does No Service during a call mean IMEI2 is blacklisted?
+
+No. A temporary change that ends when you hang up does not establish an IMEI block. If the line also fails when the phone is idle, ask the carrier to check the line and confirm which equipment identifier it sees.
+
+### Why did my caller leave a voicemail without a missed call appearing?
+
+Apple explains that when the second line is unavailable during a call, its carrier can take a voicemail if the mailbox is set up. The iPhone may never receive the incoming call, so you might see no missed-call notification.
+
+### Should I turn on Call Waiting for both numbers?
+
+Call Waiting can help when another person calls the number you are already using. It does not keep the other number connected. For calls between different lines, check Wi-Fi Calling support on the receiving number and the cellular data selection.
+
+### Do I need to buy a report for both IMEIs?
+
+No. Buying two reports will not reproduce a call or show whether a carrier enabled Wi-Fi Calling. If support asks for a specific IMEI, use [Apple’s identifier instructions](https://support.apple.com/en-us/108037) and copy the requested number from Settings > General > About.
+
+## When is an IMEI lookup useful for a second line?
+
+Use an IMEI lookup when you need to identify the handset or investigate a carrier restriction before adding another network. If both lines already ring independently, give the carrier your call test results first. Include the time, the busy number and the number that failed.
+
+Compare the model with the [free IMEIHub lookup](https://imeihub.net/service.php?slug=free-imei-check). For a separate lock question, check Carrier Lock under Settings > General > About. If you cannot access the phone, the [paid Apple SIM Lock report](https://imeihub.net/service.php?slug=apple-sim-lock) checks that restriction. It cannot unlock the device or change call routing.
+ARTICLE_20261219_1,
+    ],
+    [
+        'slug' => 't-mobile-imei-check-blurry-video-fast-speed-test',
+        'title' => 'T-Mobile IMEI Check Passed: Why Is Video Blurry on Fast 5G?',
+        'meta_title' => 'T-Mobile IMEI Check: Why Fast 5G Can Show Blurry Video',
+        'excerpt' => 'A compatible phone can still stream in SD. Compare the same clip on Wi-Fi and T-Mobile, check YouTube settings and find out what your line allows.',
+        'date' => '2026-12-19',
+        'tag' => 'Carrier',
+        'body' => <<<'ARTICLE_20261219_2'
+Passing a T-Mobile IMEI check means your phone is compatible with the network. It does not guarantee HD video. A fast speed test and a blurry stream can coexist because T-Mobile may optimize video under your plan, and your app can choose a lower resolution on mobile data.
+
+**Key takeaways**
+
+- **Device:** Dial `*#06#` on a supported phone or look in Settings for the 15-digit IMEI. Use it for compatibility questions.
+- **App:** In YouTube on Android, open your profile picture > Settings > Video quality preferences. Compare mobile networks with Wi-Fi.
+- **Plan:** Ask which streaming quality is enabled on the specific line. Neither a free model check nor a paid blacklist report shows that setting.
+
+## Why can a speed test look fast while a video stays blurry?
+
+A speed test measures the connection to a test server. The video player requests a separate stream and can change its quality as it plays. T-Mobile also describes adjusting the delivery rate of traffic it identifies as video, depending on the plan and enabled features.
+
+For example, imagine that a speed test shows **120 Mbps** but the player shows **480p**. The first number measures data transferred per second. The second describes the picture resolution. Neither tells you which quality the app requested or what your line includes.
+
+[T-Mobile’s network policy](https://www.t-mobile.com/responsibility/consumer-info/policies/internet-service) describes plans with standard-definition optimization and others with higher video options. A higher option may need activation. The 5G symbol alone tells you nothing about whether that feature is active.
+
+## How do I tell an app setting from a T-Mobile plan limit?
+
+Play the same recorded clip on the same phone using two connections. Pick a clip that offers HD, compare the player settings on each network and change only one preference before testing again. A second streaming app helps narrow down a problem that persists.
+
+**1. Confirm the source.** On Wi-Fi supplied by another provider, open a YouTube video and tap Settings > Quality. Look under Advanced, if available, for an HD option such as 1080p. If the upload only offers low resolutions, choose a different clip.
+
+**2. Repeat on T-Mobile.** Turn off Wi-Fi, make sure T-Mobile supplies mobile data, and replay the same section. Note the selected quality and whether playback pauses. Avoid using a downloaded copy, which would test the saved file instead.
+
+**3. Check the app preference.** Follow [YouTube’s Android quality guide](https://support.google.com/youtube/answer/91449?hl=en). If mobile networks use Data Saver, try Higher picture quality for a short comparison. It can use more data. Restore your original preference afterward if needed.
+
+**4. Compare another app.** Pick a second service where your subscription includes HD. If both apps consistently look worse on cellular, check the line’s video feature with T-Mobile before replacing the phone.
+
+| Test result | Likely next step |
+| --- | --- |
+| Only one upload lacks HD on both networks | Check the available source resolution |
+| Changing Data Saver clears the picture | Review that app’s mobile preference |
+| Several apps look soft only on T-Mobile | Confirm the line’s video allowance and activation |
+| Video stalls and ordinary downloads slow down together | Test another location or time before blaming a video limit |
+
+## Frequently Asked Questions
+
+The most useful detail to give support is what changed between tests. Include the app, the clip, the network and the quality shown in the player. A speed test screenshot alone cannot distinguish a mobile data preference from a streaming feature on your line.
+
+### Does a fully compatible T-Mobile result include HD streaming?
+
+No. [T-Mobile’s bring-your-own-phone checker](https://www.t-mobile.com/resources/bring-your-own-phone) evaluates the device for network use. Streaming quality also depends on the line’s plan, enabled features, the original video and the playback app. A compatible result does not activate any video option.
+
+### Why does my video look fine on Wi-Fi but blurry on mobile data?
+
+YouTube can save different quality preferences for Wi-Fi and mobile networks. Compare those preferences first. If they match, try the same clip in the same location and check whether other streaming services also lose detail on mobile data.
+
+### Will choosing 1080p force T-Mobile to deliver HD?
+
+No. Selecting a resolution changes what the player requests, not your wireless plan. If the connection cannot sustain the requested stream, playback may pause. Compare a short section at two quality levels and note whether the sharper version buffers.
+
+### Should I pay for a blacklist check if only streaming looks bad?
+
+No. A blacklist report checks for a reported device block. It cannot tell you why a working data connection delivers a low-resolution stream. If calls and downloads work normally, start with playback settings and the video feature on your line.
+
+## What should I check before switching phones for better video?
+
+Keep the current phone for the comparison. If a setting fixes playback, a replacement would solve the wrong problem. If multiple apps still show poor quality only on mobile data, ask T-Mobile which video option is active on that number and whether it requires activation.
+
+Considering another handset? Use the [free IMEIHub model check](https://imeihub.net/service.php?slug=free-imei-check) to compare the listing with the model associated with the IMEI, then check compatibility with T-Mobile. Reserve a [paid blacklist report](https://imeihub.net/service.php?slug=blacklist) for a separate question about a reported block.
+ARTICLE_20261219_2,
+    ],
+    [
         'slug' => 'icloud-imei-check-erase-pending',
         'title' => 'Can an iCloud IMEI Check Tell If My iPhone Erase Is Still Pending?',
         'meta_title' => 'iCloud IMEI Check vs. Erase Pending on iPhone',
